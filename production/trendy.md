@@ -34,3 +34,4 @@
 ## Уже вышло (тема | какой ролик подсказал)
 - Японский поезд ушёл на 20 секунд раньше, компания извинилась (Tsukuba Express, 14.11.2017) | популярный сюжет шортсов про Японию; факты по NPR, AFP, Bloomberg
 - Почему окна в самолёте круглые: квадратные окна «Кометы», катастрофы 1954, испытание в баке с водой, трещина от угла окна | популярные шортсы «why airplane windows are round» (Mental Floss, TIME, HowStuffWorks, NZ Herald «the alarming reason plane windows were changed»); факты: TIME, HowStuffWorks, AeroXplorer
+- Почему нельзя пощекотать себя: мозг (мозжечок) заранее предсказывает своё прикосновение и приглушает его; опыт в Лондоне с «машиной для щекотки» — с задержкой в долю секунды становится щекотно | популярные шортсы и статьи «why can't you tickle yourself»; факты: Live Science, IFLScience (Blakemore, UCL), Britannica
