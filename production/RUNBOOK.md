@@ -1,6 +1,6 @@
 # Ежедневная выкладка — инструкция для запуска по расписанию
 
-Хозяин поручил Claude каждый день самому делать и выкладывать мультики в TikTok, без согласования:
+Хозяин поручил Claude каждый день самому делать и выкладывать мультики в TikTok и YouTube Shorts (одно и то же видео в обе сети, в одно время), без согласования:
 - 08:00 МСК — серия «Было дело»
 - 14:00 МСК — серия «Темноты»
 - 20:00 МСК — серия «Было дело»
@@ -33,10 +33,13 @@
 ## Публикация
 1. Положи mp4 в репозиторий: `temnota/temnota_NN_slug.mp4` или `bylo_delo/YYYY-MM-DD_slug.mp4`. Коммит, `git push`.
 2. Проверь ссылку: `curl -I https://raw.githubusercontent.com/okanngalip-bit/videos/main/<путь>` должен вернуть 200.
-3. Buffer: организация «My organization» (id 6b1735ce4f6a0e1c608d004d), канал TikTok galip.okann (id 6b17366c5ead0a865d4d3e6f).
+3. Buffer: организация «My organization» (id 6b1735ce4f6a0e1c608d004d). Публикуй ДВА поста с одним и тем же видео:
+   - TikTok galip.okann (channelId 6b17366c5ead0a865d4d3e6f);
+   - YouTube Shorts, канал Millioner’s (channelId 6b175b155ead0a865d5029f0): metadata.youtube = {type: "short", title: "<название> #shorts" (до 100 символов), categoryId: "1", madeForKids: false, privacy: "public"}; в text первым хештегом #shorts.
+   - Теги Buffer (tagIds): «Темнота» = 6b175b461242f3bd97fcd187, «Было дело» = 6b175b46a74ac76df79b9c04.
    - create_post: schedulingType automatic, assets[{video:{url: raw-ссылка, metadata:{title}}}], metadata.tiktok.title, text = описание + хештеги.
    - Если до нужного времени (08:00 / 14:00 / 20:00 МСК) ещё больше 5 минут, ставь mode customScheduled и dueAt с +03:00. Иначе — shareNow.
-4. Через пару минут проверь get_post: status sent и externalLink. Если status error — прочитай ошибку, исправь и попробуй ещё раз один раз.
+4. Через пару минут проверь get_post у обоих постов: status sent и externalLink. Если status error — прочитай ошибку, исправь и попробуй ещё раз один раз.
 5. Допиши строку в production/log.md, обнови библию, запушь (правило 3).
 
 ## Описание поста
