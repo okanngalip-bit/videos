@@ -3,7 +3,7 @@
 Здесь лежат мультики для TikTok (galip.okann) и всё нужное для их ежедневного производства.
 
 - production/RUNBOOK.md — как сделать и выложить серию. Начинай отсюда.
-- production/temnota.md, production/bylo_delo.md — библии сериалов: стиль, голоса, уже вышедшие серии.
+- production/temnota.md, production/bylo_delo.md, production/trendy.md — библии сериалов: стиль, голоса, уже вышедшие серии.
 - production/log.md — журнал публикаций. Проверяй его, чтобы не повторяться.
 - tools/ — скрипты рендера и звука (образец: серия 10 «Темноты»).
 

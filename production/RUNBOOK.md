@@ -4,6 +4,7 @@
 - 08:00 МСК — серия «Было дело»
 - 14:00 МСК — серия «Темноты»
 - 20:00 МСК — серия «Было дело»
+- 11:00 и 22:00 МСК — «Тренды»: свой мультик по идее чужого популярного ролика (production/trendy.md)
 
 Каждый запуск делает ровно ОДНУ серию, указанную в задаче.
 
@@ -20,7 +21,7 @@
 
 ## Подготовка
 1. Подключи репозиторий okanngalip-bit/videos с правом push (add_repo) и склонируй его (`git clone --depth 1`).
-2. Прочитай этот файл, production/log.md и библию нужного сериала: production/temnota.md или production/bylo_delo.md.
+2. Прочитай этот файл, production/log.md и библию нужного сериала: production/temnota.md, production/bylo_delo.md или production/trendy.md.
 3. Пример рабочего кода (рисовка, свет, субтитры, сведение звука) — tools/temnota_ep10/. Ставь `pip install --break-system-packages pycairo`, если пакета нет.
 
 ## Производство
@@ -31,14 +32,14 @@
 5. Итоговый файл до 30 МБ, H.264 + AAC, 1080×1920. Около 4 Мбит/с видео на ~50 сек.
 
 ## Публикация
-1. Положи mp4 в репозиторий: `temnota/temnota_NN_slug.mp4` или `bylo_delo/YYYY-MM-DD_slug.mp4`. Коммит, `git push`.
+1. Положи mp4 в репозиторий: `temnota/temnota_NN_slug.mp4`, `bylo_delo/YYYY-MM-DD_slug.mp4` или `trendy/YYYY-MM-DD_HHMM_slug.mp4`. Коммит, `git push`.
 2. Проверь ссылку: `curl -I https://raw.githubusercontent.com/okanngalip-bit/videos/main/<путь>` должен вернуть 200.
 3. Buffer: организация «My organization» (id 6b1735ce4f6a0e1c608d004d). Публикуй ДВА поста с одним и тем же видео:
    - TikTok galip.okann (channelId 6b17366c5ead0a865d4d3e6f);
    - YouTube Shorts, канал Millioner’s (channelId 6b175b155ead0a865d5029f0): metadata.youtube = {type: "short", title: "<название> #shorts" (до 100 символов), categoryId: "1", madeForKids: false, privacy: "public"}; в text первым хештегом #shorts.
-   - Теги Buffer (tagIds): «Темнота» = 6b175b461242f3bd97fcd187, «Было дело» = 6b175b46a74ac76df79b9c04.
+   - Теги Buffer (tagIds): «Темнота» = 6b175b461242f3bd97fcd187, «Было дело» = 6b175b46a74ac76df79b9c04, «Тренды» = 6b175dc6fefd84487b2c7e00.
    - create_post: schedulingType automatic, assets[{video:{url: raw-ссылка, metadata:{title}}}], metadata.tiktok.title, text = описание + хештеги.
-   - Если до нужного времени (08:00 / 14:00 / 20:00 МСК) ещё больше 5 минут, ставь mode customScheduled и dueAt с +03:00. Иначе — shareNow.
+   - Если до нужного времени (08:00 / 11:00 / 14:00 / 20:00 / 22:00 МСК) ещё больше 5 минут, ставь mode customScheduled и dueAt с +03:00. Иначе — shareNow.
 4. Через пару минут проверь get_post у обоих постов: status sent и externalLink. Если status error — прочитай ошибку, исправь и попробуй ещё раз один раз.
 5. Допиши строку в production/log.md, обнови библию, запушь (правило 3).
 
