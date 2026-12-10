@@ -1,0 +1,574 @@
+{
+"words": [
+{
+"text": "А",
+"type": "word",
+"start": 0.08,
+"end": 0.12
+},
+{
+"text": "вы",
+"type": "word",
+"start": 0.16,
+"end": 0.24
+},
+{
+"text": "знали,",
+"type": "word",
+"start": 0.28,
+"end": 0.5
+},
+{
+"text": "что",
+"type": "word",
+"start": 0.56,
+"end": 0.68
+},
+{
+"text": "самая",
+"type": "word",
+"start": 0.74,
+"end": 1.02
+},
+{
+"text": "короткая",
+"type": "word",
+"start": 1.06,
+"end": 1.48
+},
+{
+"text": "война",
+"type": "word",
+"start": 1.52,
+"end": 1.78
+},
+{
+"text": "в",
+"type": "word",
+"start": 1.8,
+"end": 1.82
+},
+{
+"text": "истории",
+"type": "word",
+"start": 1.88,
+"end": 2.24
+},
+{
+"text": "была",
+"type": "word",
+"start": 2.3,
+"end": 2.48
+},
+{
+"text": "короче",
+"type": "word",
+"start": 2.52,
+"end": 2.8
+},
+{
+"text": "школьного",
+"type": "word",
+"start": 2.88,
+"end": 3.32
+},
+{
+"text": "урока?",
+"type": "word",
+"start": 3.38,
+"end": 3.76
+},
+{
+"text": "Нет?",
+"type": "word",
+"start": 4.04,
+"end": 4.26
+},
+{
+"text": "Тогда",
+"type": "word",
+"start": 4.58,
+"end": 4.78
+},
+{
+"text": "слушайте.",
+"type": "word",
+"start": 4.82,
+"end": 5.22
+},
+{
+"text": "Занзибар,",
+"type": "word",
+"start": 5.5,
+"end": 6.02
+},
+{
+"text": "август",
+"type": "word",
+"start": 6.32,
+"end": 6.6
+},
+{
+"text": "тысяча",
+"type": "word",
+"start": 6.66,
+"end": 6.98
+},
+{
+"text": "восемьсот",
+"type": "word",
+"start": 7.01,
+"end": 7.58
+},
+{
+"text": "девяносто",
+"type": "word",
+"start": 7.7,
+"end": 8.14
+},
+{
+"text": "шестого.",
+"type": "word",
+"start": 8.19,
+"end": 8.66
+},
+{
+"text": "Умирает",
+"type": "word",
+"start": 9.02,
+"end": 9.38
+},
+{
+"text": "султан,",
+"type": "word",
+"start": 9.44,
+"end": 9.88
+},
+{
+"text": "и",
+"type": "word",
+"start": 10.18,
+"end": 10.22
+},
+{
+"text": "его",
+"type": "word",
+"start": 10.3,
+"end": 10.48
+},
+{
+"text": "родственник",
+"type": "word",
+"start": 10.54,
+"end": 11.06
+},
+{
+"text": "Халид",
+"type": "word",
+"start": 11.12,
+"end": 11.46
+},
+{
+"text": "тут",
+"type": "word",
+"start": 11.6,
+"end": 11.72
+},
+{
+"text": "же",
+"type": "word",
+"start": 11.74,
+"end": 11.82
+},
+{
+"text": "занимает",
+"type": "word",
+"start": 11.86,
+"end": 12.26
+},
+{
+"text": "дворец.",
+"type": "word",
+"start": 12.32,
+"end": 12.68
+},
+{
+"text": "Британцы",
+"type": "word",
+"start": 13.04,
+"end": 13.46
+},
+{
+"text": "против:",
+"type": "word",
+"start": 13.52,
+"end": 13.86
+},
+{
+"text": "Уходи",
+"type": "word",
+"start": 14.26,
+"end": 14.6
+},
+{
+"text": "до",
+"type": "word",
+"start": 14.64,
+"end": 14.72
+},
+{
+"text": "девяти",
+"type": "word",
+"start": 14.76,
+"end": 15.04
+},
+{
+"text": "утра.",
+"type": "word",
+"start": 15.1,
+"end": 15.34
+},
+{
+"text": "А",
+"type": "word",
+"start": 15.72,
+"end": 15.76
+},
+{
+"text": "Халид",
+"type": "word",
+"start": 15.8,
+"end": 16.02
+},
+{
+"text": "отвечает:",
+"type": "word",
+"start": 16.059,
+"end": 16.58
+},
+{
+"text": "Флаг",
+"type": "word",
+"start": 17.02,
+"end": 17.28
+},
+{
+"text": "не",
+"type": "word",
+"start": 17.32,
+"end": 17.4
+},
+{
+"text": "спустим,",
+"type": "word",
+"start": 17.44,
+"end": 17.86
+},
+{
+"text": "и",
+"type": "word",
+"start": 18.1,
+"end": 18.14
+},
+{
+"text": "стрелять",
+"type": "word",
+"start": 18.22,
+"end": 18.6
+},
+{
+"text": "вы",
+"type": "word",
+"start": 18.64,
+"end": 18.7
+},
+{
+"text": "не",
+"type": "word",
+"start": 18.72,
+"end": 18.82
+},
+{
+"text": "станете.",
+"type": "word",
+"start": 18.9,
+"end": 19.36
+},
+{
+"text": "Ровно",
+"type": "word",
+"start": 19.78,
+"end": 20.02
+},
+{
+"text": "в",
+"type": "word",
+"start": 20.06,
+"end": 20.08
+},
+{
+"text": "девять",
+"type": "word",
+"start": 20.16,
+"end": 20.46
+},
+{
+"text": "британские",
+"type": "word",
+"start": 20.52,
+"end": 21.1
+},
+{
+"text": "корабли",
+"type": "word",
+"start": 21.16,
+"end": 21.5
+},
+{
+"text": "открывают",
+"type": "word",
+"start": 21.54,
+"end": 22.04
+},
+{
+"text": "огонь.",
+"type": "word",
+"start": 22.1,
+"end": 22.4
+},
+{
+"text": "Через",
+"type": "word",
+"start": 22.76,
+"end": 22.96
+},
+{
+"text": "пару",
+"type": "word",
+"start": 23.04,
+"end": 23.2
+},
+{
+"text": "минут",
+"type": "word",
+"start": 23.26,
+"end": 23.52
+},
+{
+"text": "Халид",
+"type": "word",
+"start": 23.56,
+"end": 23.82
+},
+{
+"text": "убегает",
+"type": "word",
+"start": 23.88,
+"end": 24.34
+},
+{
+"text": "через",
+"type": "word",
+"start": 24.4,
+"end": 24.62
+},
+{
+"text": "чёрный",
+"type": "word",
+"start": 24.7,
+"end": 25.0
+},
+{
+"text": "ход,",
+"type": "word",
+"start": 25.06,
+"end": 25.3
+},
+{
+"text": "его",
+"type": "word",
+"start": 25.78,
+"end": 25.94
+},
+{
+"text": "королевская",
+"type": "word",
+"start": 25.98,
+"end": 26.56
+},
+{
+"text": "яхта",
+"type": "word",
+"start": 26.72,
+"end": 26.96
+},
+{
+"text": "идёт",
+"type": "word",
+"start": 27.04,
+"end": 27.28
+},
+{
+"text": "ко",
+"type": "word",
+"start": 27.32,
+"end": 27.4
+},
+{
+"text": "дну,",
+"type": "word",
+"start": 27.46,
+"end": 27.68
+},
+{
+"text": "а",
+"type": "word",
+"start": 28.1,
+"end": 28.14
+},
+{
+"text": "минут",
+"type": "word",
+"start": 28.2,
+"end": 28.5
+},
+{
+"text": "через",
+"type": "word",
+"start": 28.58,
+"end": 28.84
+},
+{
+"text": "сорок",
+"type": "word",
+"start": 28.9,
+"end": 29.2
+},
+{
+"text": "флаг",
+"type": "word",
+"start": 29.26,
+"end": 29.46
+},
+{
+"text": "над",
+"type": "word",
+"start": 29.52,
+"end": 29.64
+},
+{
+"text": "дворцом",
+"type": "word",
+"start": 29.7,
+"end": 30.1
+},
+{
+"text": "спущен.",
+"type": "word",
+"start": 30.18,
+"end": 30.68
+},
+{
+"text": "Война",
+"type": "word",
+"start": 31.24,
+"end": 31.5
+},
+{
+"text": "окончена.",
+"type": "word",
+"start": 31.56,
+"end": 32.08
+},
+{
+"text": "Потери",
+"type": "word",
+"start": 32.38,
+"end": 32.7
+},
+{
+"text": "британцев?",
+"type": "word",
+"start": 32.74,
+"end": 33.26
+},
+{
+"text": "один",
+"type": "word",
+"start": 33.62,
+"end": 33.82
+},
+{
+"text": "раненый",
+"type": "word",
+"start": 33.88,
+"end": 34.18
+},
+{
+"text": "моряк,",
+"type": "word",
+"start": 34.22,
+"end": 34.56
+},
+{
+"text": "а",
+"type": "word",
+"start": 34.86,
+"end": 34.9
+},
+{
+"text": "Халид",
+"type": "word",
+"start": 34.96,
+"end": 35.24
+},
+{
+"text": "прятался",
+"type": "word",
+"start": 35.28,
+"end": 35.66
+},
+{
+"text": "в",
+"type": "word",
+"start": 35.7,
+"end": 35.74
+},
+{
+"text": "германском",
+"type": "word",
+"start": 35.78,
+"end": 36.24
+},
+{
+"text": "консульстве.",
+"type": "word",
+"start": 36.32,
+"end": 36.88
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 37.16,
+"end": 37.28
+},
+{
+"text": "такое",
+"type": "word",
+"start": 37.32,
+"end": 37.6
+},
+{
+"text": "было",
+"type": "word",
+"start": 37.64,
+"end": 37.82
+},
+{
+"text": "дело.",
+"type": "word",
+"start": 37.88,
+"end": 38.14
+}
+]
+}
