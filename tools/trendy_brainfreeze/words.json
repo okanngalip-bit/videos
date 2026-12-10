@@ -1,0 +1,448 @@
+{
+"words": [
+{
+"text": "Ешь",
+"type": "word",
+"start": 0.16,
+"end": 0.28
+},
+{
+"text": "мороженое",
+"type": "word",
+"start": 0.32,
+"end": 0.88
+},
+{
+"text": "и",
+"type": "word",
+"start": 1.32,
+"end": 1.36
+},
+{
+"text": "вдруг",
+"type": "word",
+"start": 1.4,
+"end": 1.64
+},
+{
+"text": "лоб",
+"type": "word",
+"start": 1.7,
+"end": 1.86
+},
+{
+"text": "пронзает",
+"type": "word",
+"start": 1.9,
+"end": 2.32
+},
+{
+"text": "боль.",
+"type": "word",
+"start": 2.38,
+"end": 2.58
+},
+{
+"text": "Но",
+"type": "word",
+"start": 2.86,
+"end": 2.94
+},
+{
+"text": "холод-то",
+"type": "word",
+"start": 2.98,
+"end": 3.32
+},
+{
+"text": "во",
+"type": "word",
+"start": 3.34,
+"end": 3.42
+},
+{
+"text": "рту!",
+"type": "word",
+"start": 3.44,
+"end": 3.7
+},
+{
+"text": "Ледяное",
+"type": "word",
+"start": 4.08,
+"end": 4.52
+},
+{
+"text": "бьёт",
+"type": "word",
+"start": 4.54,
+"end": 4.76
+},
+{
+"text": "по",
+"type": "word",
+"start": 4.8,
+"end": 4.86
+},
+{
+"text": "нёбу.",
+"type": "word",
+"start": 4.9,
+"end": 5.18
+},
+{
+"text": "Сосуды",
+"type": "word",
+"start": 5.56,
+"end": 5.86
+},
+{
+"text": "там",
+"type": "word",
+"start": 5.9,
+"end": 6.04
+},
+{
+"text": "сжимаются,",
+"type": "word",
+"start": 6.08,
+"end": 6.6
+},
+{
+"text": "а",
+"type": "word",
+"start": 6.68,
+"end": 6.72
+},
+{
+"text": "потом",
+"type": "word",
+"start": 6.78,
+"end": 7.0
+},
+{
+"text": "резко",
+"type": "word",
+"start": 7.04,
+"end": 7.28
+},
+{
+"text": "расширяются.",
+"type": "word",
+"start": 7.32,
+"end": 7.96
+},
+{
+"text": "Нерв",
+"type": "word",
+"start": 8.3,
+"end": 8.5
+},
+{
+"text": "лица",
+"type": "word",
+"start": 8.54,
+"end": 8.8
+},
+{
+"text": "поднимает",
+"type": "word",
+"start": 8.86,
+"end": 9.3
+},
+{
+"text": "тревогу,",
+"type": "word",
+"start": 9.34,
+"end": 9.74
+},
+{
+"text": "а",
+"type": "word",
+"start": 10.0,
+"end": 10.04
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 10.12,
+"end": 10.4
+},
+{
+"text": "путает",
+"type": "word",
+"start": 10.44,
+"end": 10.8
+},
+{
+"text": "адрес",
+"type": "word",
+"start": 10.9,
+"end": 11.22
+},
+{
+"text": "и",
+"type": "word",
+"start": 11.26,
+"end": 11.32
+},
+{
+"text": "шлёт",
+"type": "word",
+"start": 11.38,
+"end": 11.62
+},
+{
+"text": "боль",
+"type": "word",
+"start": 11.68,
+"end": 11.86
+},
+{
+"text": "в",
+"type": "word",
+"start": 11.9,
+"end": 11.94
+},
+{
+"text": "лоб.",
+"type": "word",
+"start": 11.98,
+"end": 12.24
+},
+{
+"text": "Поворот:",
+"type": "word",
+"start": 12.78,
+"end": 13.18
+},
+{
+"text": "сам",
+"type": "word",
+"start": 13.48,
+"end": 13.68
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 13.72,
+"end": 14.0
+},
+{
+"text": "боли",
+"type": "word",
+"start": 14.08,
+"end": 14.32
+},
+{
+"text": "не",
+"type": "word",
+"start": 14.36,
+"end": 14.46
+},
+{
+"text": "чувствует.",
+"type": "word",
+"start": 14.52,
+"end": 14.98
+},
+{
+"text": "В",
+"type": "word",
+"start": 15.3,
+"end": 15.34
+},
+{
+"text": "Гарварде",
+"type": "word",
+"start": 15.4,
+"end": 15.86
+},
+{
+"text": "люди",
+"type": "word",
+"start": 15.9,
+"end": 16.1
+},
+{
+"text": "пили",
+"type": "word",
+"start": 16.2,
+"end": 16.4
+},
+{
+"text": "ледяную",
+"type": "word",
+"start": 16.44,
+"end": 16.88
+},
+{
+"text": "воду",
+"type": "word",
+"start": 16.92,
+"end": 17.16
+},
+{
+"text": "через",
+"type": "word",
+"start": 17.2,
+"end": 17.44
+},
+{
+"text": "трубочку",
+"type": "word",
+"start": 17.5,
+"end": 17.94
+},
+{
+"text": "и",
+"type": "word",
+"start": 18.34,
+"end": 18.38
+},
+{
+"text": "артерия",
+"type": "word",
+"start": 18.44,
+"end": 18.94
+},
+{
+"text": "в",
+"type": "word",
+"start": 19.0,
+"end": 19.04
+},
+{
+"text": "мозге",
+"type": "word",
+"start": 19.1,
+"end": 19.6
+},
+{
+"text": "вдруг",
+"type": "word",
+"start": 19.68,
+"end": 19.96
+},
+{
+"text": "расширялась.",
+"type": "word",
+"start": 20.02,
+"end": 20.72
+},
+{
+"text": "Сузилась",
+"type": "word",
+"start": 21.14,
+"end": 21.64
+},
+{
+"text": "боль",
+"type": "word",
+"start": 21.96,
+"end": 22.16
+},
+{
+"text": "прошла.",
+"type": "word",
+"start": 22.18,
+"end": 22.58
+},
+{
+"text": "Похоже,",
+"type": "word",
+"start": 22.94,
+"end": 23.26
+},
+{
+"text": "так",
+"type": "word",
+"start": 23.32,
+"end": 23.46
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 23.54,
+"end": 23.8
+},
+{
+"text": "греет",
+"type": "word",
+"start": 23.96,
+"end": 24.28
+},
+{
+"text": "себя.",
+"type": "word",
+"start": 24.32,
+"end": 24.58
+},
+{
+"text": "Спасение:",
+"type": "word",
+"start": 25.0,
+"end": 25.48
+},
+{
+"text": "прижми",
+"type": "word",
+"start": 25.82,
+"end": 26.18
+},
+{
+"text": "язык",
+"type": "word",
+"start": 26.24,
+"end": 26.54
+},
+{
+"text": "к",
+"type": "word",
+"start": 26.58,
+"end": 26.62
+},
+{
+"text": "нёбу.",
+"type": "word",
+"start": 26.66,
+"end": 26.96
+},
+{
+"text": "А",
+"type": "word",
+"start": 27.32,
+"end": 27.36
+},
+{
+"text": "тебя",
+"type": "word",
+"start": 27.4,
+"end": 27.56
+},
+{
+"text": "часто",
+"type": "word",
+"start": 27.62,
+"end": 27.84
+},
+{
+"text": "так",
+"type": "word",
+"start": 27.88,
+"end": 28.02
+},
+{
+"text": "морозит?",
+"type": "word",
+"start": 28.06,
+"end": 28.48
+},
+{
+"text": "Пиши!",
+"type": "word",
+"start": 28.78,
+"end": 29.16
+}
+]
+}
