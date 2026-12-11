@@ -1,0 +1,760 @@
+{
+"words": [
+{
+"text": "Вышел",
+"type": "word",
+"start": 0.08,
+"end": 0.36
+},
+{
+"text": "на",
+"type": "word",
+"start": 0.42,
+"end": 0.48
+},
+{
+"text": "солнце",
+"type": "word",
+"start": 0.56,
+"end": 0.88
+},
+{
+"text": "и",
+"type": "word",
+"start": 1.2,
+"end": 1.24
+},
+{
+"text": "сразу",
+"type": "word",
+"start": 1.3,
+"end": 1.56
+},
+{
+"text": "чихнул?",
+"type": "word",
+"start": 1.6,
+"end": 1.94
+},
+{
+"text": "Это",
+"type": "word",
+"start": 2.4,
+"end": 2.52
+},
+{
+"text": "не",
+"type": "word",
+"start": 2.54,
+"end": 2.6
+},
+{
+"text": "аллергия.",
+"type": "word",
+"start": 2.64,
+"end": 3.1
+},
+{
+"text": "Так",
+"type": "word",
+"start": 3.46,
+"end": 3.58
+},
+{
+"text": "устроен",
+"type": "word",
+"start": 3.62,
+"end": 3.92
+},
+{
+"text": "примерно",
+"type": "word",
+"start": 3.96,
+"end": 4.3
+},
+{
+"text": "каждый",
+"type": "word",
+"start": 4.34,
+"end": 4.6
+},
+{
+"text": "четвёртый",
+"type": "word",
+"start": 4.66,
+"end": 5.04
+},
+{
+"text": "человек.",
+"type": "word",
+"start": 5.1,
+"end": 5.5
+},
+{
+"text": "Ещё",
+"type": "word",
+"start": 5.9,
+"end": 6.04
+},
+{
+"text": "Аристотель",
+"type": "word",
+"start": 6.08,
+"end": 6.5
+},
+{
+"text": "гадал,",
+"type": "word",
+"start": 6.54,
+"end": 6.8
+},
+{
+"text": "почему",
+"type": "word",
+"start": 7.12,
+"end": 7.36
+},
+{
+"text": "от",
+"type": "word",
+"start": 7.38,
+"end": 7.46
+},
+{
+"text": "солнца",
+"type": "word",
+"start": 7.5,
+"end": 7.74
+},
+{
+"text": "тянет",
+"type": "word",
+"start": 7.78,
+"end": 8.02
+},
+{
+"text": "чихать.",
+"type": "word",
+"start": 8.08,
+"end": 8.42
+},
+{
+"text": "Он",
+"type": "word",
+"start": 8.62,
+"end": 8.68
+},
+{
+"text": "решил,",
+"type": "word",
+"start": 8.74,
+"end": 8.98
+},
+{
+"text": "что",
+"type": "word",
+"start": 9.06,
+"end": 9.2
+},
+{
+"text": "солнце",
+"type": "word",
+"start": 9.24,
+"end": 9.48
+},
+{
+"text": "просто",
+"type": "word",
+"start": 9.56,
+"end": 9.82
+},
+{
+"text": "греет",
+"type": "word",
+"start": 9.86,
+"end": 10.1
+},
+{
+"text": "нос.",
+"type": "word",
+"start": 10.16,
+"end": 10.38
+},
+{
+"text": "Почти",
+"type": "word",
+"start": 10.7,
+"end": 11.0
+},
+{
+"text": "через",
+"type": "word",
+"start": 11.06,
+"end": 11.28
+},
+{
+"text": "две",
+"type": "word",
+"start": 11.34,
+"end": 11.46
+},
+{
+"text": "тысячи",
+"type": "word",
+"start": 11.56,
+"end": 11.9
+},
+{
+"text": "лет",
+"type": "word",
+"start": 11.94,
+"end": 12.1
+},
+{
+"text": "Фрэнсис",
+"type": "word",
+"start": 12.16,
+"end": 12.44
+},
+{
+"text": "Бэкон",
+"type": "word",
+"start": 12.5,
+"end": 12.74
+},
+{
+"text": "проверил:",
+"type": "word",
+"start": 12.76,
+"end": 13.16
+},
+{
+"text": "вышел",
+"type": "word",
+"start": 13.56,
+"end": 13.8
+},
+{
+"text": "на",
+"type": "word",
+"start": 13.84,
+"end": 13.9
+},
+{
+"text": "солнце",
+"type": "word",
+"start": 13.94,
+"end": 14.2
+},
+{
+"text": "с",
+"type": "word",
+"start": 14.26,
+"end": 14.32
+},
+{
+"text": "закрытыми",
+"type": "word",
+"start": 14.38,
+"end": 14.78
+},
+{
+"text": "глазами",
+"type": "word",
+"start": 14.82,
+"end": 15.22
+},
+{
+"text": "и",
+"type": "word",
+"start": 15.5,
+"end": 15.54
+},
+{
+"text": "не",
+"type": "word",
+"start": 15.58,
+"end": 15.66
+},
+{
+"text": "чихнул.",
+"type": "word",
+"start": 15.7,
+"end": 16.059
+},
+{
+"text": "Значит,",
+"type": "word",
+"start": 16.3,
+"end": 16.58
+},
+{
+"text": "виноваты",
+"type": "word",
+"start": 16.64,
+"end": 16.96
+},
+{
+"text": "глаза.",
+"type": "word",
+"start": 17.02,
+"end": 17.3
+},
+{
+"text": "Учёные",
+"type": "word",
+"start": 17.58,
+"end": 17.88
+},
+{
+"text": "думают,",
+"type": "word",
+"start": 17.92,
+"end": 18.18
+},
+{
+"text": "что",
+"type": "word",
+"start": 18.26,
+"end": 18.38
+},
+{
+"text": "в",
+"type": "word",
+"start": 18.42,
+"end": 18.46
+},
+{
+"text": "голове",
+"type": "word",
+"start": 18.5,
+"end": 18.76
+},
+{
+"text": "перепутались",
+"type": "word",
+"start": 18.82,
+"end": 19.3
+},
+{
+"text": "провода.",
+"type": "word",
+"start": 19.32,
+"end": 19.68
+},
+{
+"text": "Глаз",
+"type": "word",
+"start": 19.96,
+"end": 20.2
+},
+{
+"text": "видит",
+"type": "word",
+"start": 20.24,
+"end": 20.48
+},
+{
+"text": "яркий",
+"type": "word",
+"start": 20.6,
+"end": 20.8
+},
+{
+"text": "свет",
+"type": "word",
+"start": 20.88,
+"end": 21.14
+},
+{
+"text": "и",
+"type": "word",
+"start": 21.18,
+"end": 21.22
+},
+{
+"text": "шлёт",
+"type": "word",
+"start": 21.28,
+"end": 21.48
+},
+{
+"text": "сигнал,",
+"type": "word",
+"start": 21.52,
+"end": 21.86
+},
+{
+"text": "а",
+"type": "word",
+"start": 21.98,
+"end": 22.0
+},
+{
+"text": "соседний",
+"type": "word",
+"start": 22.06,
+"end": 22.44
+},
+{
+"text": "нерв,",
+"type": "word",
+"start": 22.5,
+"end": 22.7
+},
+{
+"text": "который",
+"type": "word",
+"start": 22.76,
+"end": 23.0
+},
+{
+"text": "отвечает",
+"type": "word",
+"start": 23.02,
+"end": 23.4
+},
+{
+"text": "за",
+"type": "word",
+"start": 23.44,
+"end": 23.5
+},
+{
+"text": "нос,",
+"type": "word",
+"start": 23.56,
+"end": 23.72
+},
+{
+"text": "принимает",
+"type": "word",
+"start": 23.88,
+"end": 24.28
+},
+{
+"text": "его",
+"type": "word",
+"start": 24.32,
+"end": 24.42
+},
+{
+"text": "на",
+"type": "word",
+"start": 24.44,
+"end": 24.5
+},
+{
+"text": "свой",
+"type": "word",
+"start": 24.54,
+"end": 24.7
+},
+{
+"text": "счёт,",
+"type": "word",
+"start": 24.74,
+"end": 24.98
+},
+{
+"text": "и",
+"type": "word",
+"start": 25.26,
+"end": 25.3
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 25.34,
+"end": 25.6
+},
+{
+"text": "командует:",
+"type": "word",
+"start": 25.64,
+"end": 26.02
+},
+{
+"text": "Чихай!",
+"type": "word",
+"start": 26.12,
+"end": 26.46
+},
+{
+"text": "А",
+"type": "word",
+"start": 26.72,
+"end": 26.74
+},
+{
+"text": "теперь",
+"type": "word",
+"start": 26.78,
+"end": 27.0
+},
+{
+"text": "самое",
+"type": "word",
+"start": 27.06,
+"end": 27.28
+},
+{
+"text": "смешное.",
+"type": "word",
+"start": 27.32,
+"end": 27.7
+},
+{
+"text": "По-английски",
+"type": "word",
+"start": 27.98,
+"end": 28.5
+},
+{
+"text": "чих",
+"type": "word",
+"start": 28.56,
+"end": 28.72
+},
+{
+"text": "звучит",
+"type": "word",
+"start": 28.8,
+"end": 29.12
+},
+{
+"text": "ачу.",
+"type": "word",
+"start": 29.34,
+"end": 29.64
+},
+{
+"text": "И",
+"type": "word",
+"start": 30.0,
+"end": 30.06
+},
+{
+"text": "учёные",
+"type": "word",
+"start": 30.12,
+"end": 30.48
+},
+{
+"text": "подобрали",
+"type": "word",
+"start": 30.52,
+"end": 30.94
+},
+{
+"text": "длинное",
+"type": "word",
+"start": 31.02,
+"end": 31.32
+},
+{
+"text": "научное",
+"type": "word",
+"start": 31.38,
+"end": 31.72
+},
+{
+"text": "название",
+"type": "word",
+"start": 31.76,
+"end": 32.119
+},
+{
+"text": "так,",
+"type": "word",
+"start": 32.18,
+"end": 32.36
+},
+{
+"text": "чтобы",
+"type": "word",
+"start": 32.52,
+"end": 32.72
+},
+{
+"text": "первые",
+"type": "word",
+"start": 32.759,
+"end": 33.06
+},
+{
+"text": "буквы",
+"type": "word",
+"start": 33.12,
+"end": 33.38
+},
+{
+"text": "сложились",
+"type": "word",
+"start": 33.42,
+"end": 33.9
+},
+{
+"text": "в",
+"type": "word",
+"start": 33.92,
+"end": 33.94
+},
+{
+"text": "слово",
+"type": "word",
+"start": 34.02,
+"end": 34.26
+},
+{
+"text": "ачу.",
+"type": "word",
+"start": 34.38,
+"end": 34.72
+},
+{
+"text": "И",
+"type": "word",
+"start": 35.12,
+"end": 35.2
+},
+{
+"text": "это",
+"type": "word",
+"start": 35.26,
+"end": 35.4
+},
+{
+"text": "передаётся",
+"type": "word",
+"start": 35.44,
+"end": 35.88
+},
+{
+"text": "по",
+"type": "word",
+"start": 35.92,
+"end": 35.96
+},
+{
+"text": "наследству.",
+"type": "word",
+"start": 36.0,
+"end": 36.48
+},
+{
+"text": "Если",
+"type": "word",
+"start": 36.82,
+"end": 37.0
+},
+{
+"text": "мама",
+"type": "word",
+"start": 37.04,
+"end": 37.28
+},
+{
+"text": "или",
+"type": "word",
+"start": 37.32,
+"end": 37.42
+},
+{
+"text": "папа",
+"type": "word",
+"start": 37.46,
+"end": 37.66
+},
+{
+"text": "чихают",
+"type": "word",
+"start": 37.7,
+"end": 38.0
+},
+{
+"text": "на",
+"type": "word",
+"start": 38.04,
+"end": 38.1
+},
+{
+"text": "солнце,",
+"type": "word",
+"start": 38.16,
+"end": 38.48
+},
+{
+"text": "шанс",
+"type": "word",
+"start": 38.76,
+"end": 39.0
+},
+{
+"text": "пятьдесят",
+"type": "word",
+"start": 39.24,
+"end": 39.64
+},
+{
+"text": "на",
+"type": "word",
+"start": 39.68,
+"end": 39.72
+},
+{
+"text": "пятьдесят.",
+"type": "word",
+"start": 39.78,
+"end": 40.2
+},
+{
+"text": "А",
+"type": "word",
+"start": 40.32,
+"end": 40.34
+},
+{
+"text": "ты",
+"type": "word",
+"start": 40.38,
+"end": 40.44
+},
+{
+"text": "чихаешь",
+"type": "word",
+"start": 40.48,
+"end": 40.74
+},
+{
+"text": "на",
+"type": "word",
+"start": 40.78,
+"end": 40.82
+},
+{
+"text": "солнце?",
+"type": "word",
+"start": 40.86,
+"end": 41.08
+},
+{
+"text": "Пиши",
+"type": "word",
+"start": 41.34,
+"end": 41.5
+},
+{
+"text": "в",
+"type": "word",
+"start": 41.54,
+"end": 41.56
+},
+{
+"text": "комментариях.",
+"type": "word",
+"start": 41.6,
+"end": 42.08
+}
+]
+}
