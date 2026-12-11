@@ -1,0 +1,658 @@
+{
+"words": [
+{
+"text": "Ик!",
+"type": "word",
+"start": 0.08,
+"end": 0.26
+},
+{
+"text": "Почему",
+"type": "word",
+"start": 0.54,
+"end": 0.8
+},
+{
+"text": "мы",
+"type": "word",
+"start": 0.84,
+"end": 0.9
+},
+{
+"text": "вообще",
+"type": "word",
+"start": 0.92,
+"end": 1.16
+},
+{
+"text": "икаем?",
+"type": "word",
+"start": 1.22,
+"end": 1.54
+},
+{
+"text": "Под",
+"type": "word",
+"start": 1.9,
+"end": 2.02
+},
+{
+"text": "лёгкими",
+"type": "word",
+"start": 2.06,
+"end": 2.4
+},
+{
+"text": "живёт",
+"type": "word",
+"start": 2.42,
+"end": 2.64
+},
+{
+"text": "большая",
+"type": "word",
+"start": 2.68,
+"end": 3.02
+},
+{
+"text": "мышца",
+"type": "word",
+"start": 3.06,
+"end": 3.34
+},
+{
+"text": "—",
+"type": "word",
+"start": 3.58,
+"end": 3.58
+},
+{
+"text": "диафрагма.",
+"type": "word",
+"start": 3.64,
+"end": 4.22
+},
+{
+"text": "Обычно",
+"type": "word",
+"start": 4.54,
+"end": 4.86
+},
+{
+"text": "она",
+"type": "word",
+"start": 4.9,
+"end": 5.02
+},
+{
+"text": "спокойно",
+"type": "word",
+"start": 5.06,
+"end": 5.46
+},
+{
+"text": "качает",
+"type": "word",
+"start": 5.5,
+"end": 5.82
+},
+{
+"text": "воздух,",
+"type": "word",
+"start": 5.86,
+"end": 6.16
+},
+{
+"text": "но",
+"type": "word",
+"start": 6.48,
+"end": 6.54
+},
+{
+"text": "иногда",
+"type": "word",
+"start": 6.58,
+"end": 6.86
+},
+{
+"text": "её",
+"type": "word",
+"start": 6.9,
+"end": 7.0
+},
+{
+"text": "что-то",
+"type": "word",
+"start": 7.06,
+"end": 7.28
+},
+{
+"text": "дёргает:",
+"type": "word",
+"start": 7.34,
+"end": 7.76
+},
+{
+"text": "еда",
+"type": "word",
+"start": 8.18,
+"end": 8.4
+},
+{
+"text": "залпом,",
+"type": "word",
+"start": 8.48,
+"end": 8.88
+},
+{
+"text": "газировка,",
+"type": "word",
+"start": 9.1,
+"end": 9.64
+},
+{
+"text": "смех.",
+"type": "word",
+"start": 9.92,
+"end": 10.24
+},
+{
+"text": "Диафрагма",
+"type": "word",
+"start": 10.56,
+"end": 11.02
+},
+{
+"text": "делает",
+"type": "word",
+"start": 11.06,
+"end": 11.32
+},
+{
+"text": "резкий",
+"type": "word",
+"start": 11.36,
+"end": 11.62
+},
+{
+"text": "вдох,",
+"type": "word",
+"start": 11.66,
+"end": 11.92
+},
+{
+"text": "а",
+"type": "word",
+"start": 12.24,
+"end": 12.28
+},
+{
+"text": "голосовые",
+"type": "word",
+"start": 12.34,
+"end": 12.74
+},
+{
+"text": "связки",
+"type": "word",
+"start": 12.8,
+"end": 13.14
+},
+{
+"text": "тут",
+"type": "word",
+"start": 13.36,
+"end": 13.48
+},
+{
+"text": "же",
+"type": "word",
+"start": 13.5,
+"end": 13.58
+},
+{
+"text": "захлопываются.",
+"type": "word",
+"start": 13.62,
+"end": 14.26
+},
+{
+"text": "Воздух",
+"type": "word",
+"start": 14.6,
+"end": 14.88
+},
+{
+"text": "врезается",
+"type": "word",
+"start": 14.9,
+"end": 15.32
+},
+{
+"text": "в",
+"type": "word",
+"start": 15.34,
+"end": 15.36
+},
+{
+"text": "закрытую",
+"type": "word",
+"start": 15.4,
+"end": 15.78
+},
+{
+"text": "дверь —",
+"type": "word",
+"start": 15.82,
+"end": 16.04
+},
+{
+"text": "Ик!",
+"type": "word",
+"start": 16.48,
+"end": 16.64
+},
+{
+"text": "Но",
+"type": "word",
+"start": 17.18,
+"end": 17.24
+},
+{
+"text": "зачем",
+"type": "word",
+"start": 17.28,
+"end": 17.54
+},
+{
+"text": "телу",
+"type": "word",
+"start": 17.6,
+"end": 17.8
+},
+{
+"text": "эта",
+"type": "word",
+"start": 17.84,
+"end": 17.98
+},
+{
+"text": "глупость?",
+"type": "word",
+"start": 18.02,
+"end": 18.42
+},
+{
+"text": "Поворот:",
+"type": "word",
+"start": 18.74,
+"end": 19.08
+},
+{
+"text": "Возможно,",
+"type": "word",
+"start": 19.34,
+"end": 19.72
+},
+{
+"text": "это",
+"type": "word",
+"start": 19.8,
+"end": 19.96
+},
+{
+"text": "привет",
+"type": "word",
+"start": 19.98,
+"end": 20.28
+},
+{
+"text": "от",
+"type": "word",
+"start": 20.34,
+"end": 20.42
+},
+{
+"text": "наших",
+"type": "word",
+"start": 20.46,
+"end": 20.74
+},
+{
+"text": "предков",
+"type": "word",
+"start": 20.78,
+"end": 21.16
+},
+{
+"text": "из",
+"type": "word",
+"start": 21.2,
+"end": 21.3
+},
+{
+"text": "воды.",
+"type": "word",
+"start": 21.34,
+"end": 21.64
+},
+{
+"text": "Головастик",
+"type": "word",
+"start": 22.06,
+"end": 22.54
+},
+{
+"text": "делает",
+"type": "word",
+"start": 22.6,
+"end": 22.9
+},
+{
+"text": "похожий",
+"type": "word",
+"start": 22.94,
+"end": 23.34
+},
+{
+"text": "рывок —",
+"type": "word",
+"start": 23.38,
+"end": 23.72
+},
+{
+"text": "гонит",
+"type": "word",
+"start": 23.96,
+"end": 24.22
+},
+{
+"text": "воду",
+"type": "word",
+"start": 24.28,
+"end": 24.5
+},
+{
+"text": "через",
+"type": "word",
+"start": 24.54,
+"end": 24.78
+},
+{
+"text": "жабры",
+"type": "word",
+"start": 24.84,
+"end": 25.12
+},
+{
+"text": "и",
+"type": "word",
+"start": 25.36,
+"end": 25.38
+},
+{
+"text": "не",
+"type": "word",
+"start": 25.42,
+"end": 25.48
+},
+{
+"text": "пускает",
+"type": "word",
+"start": 25.54,
+"end": 25.9
+},
+{
+"text": "её",
+"type": "word",
+"start": 25.94,
+"end": 26.08
+},
+{
+"text": "в",
+"type": "word",
+"start": 26.12,
+"end": 26.14
+},
+{
+"text": "лёгкие.",
+"type": "word",
+"start": 26.2,
+"end": 26.62
+},
+{
+"text": "А",
+"type": "word",
+"start": 27.14,
+"end": 27.18
+},
+{
+"text": "ещё",
+"type": "word",
+"start": 27.24,
+"end": 27.4
+},
+{
+"text": "малыши",
+"type": "word",
+"start": 27.46,
+"end": 27.84
+},
+{
+"text": "икают",
+"type": "word",
+"start": 27.9,
+"end": 28.18
+},
+{
+"text": "ещё",
+"type": "word",
+"start": 28.24,
+"end": 28.4
+},
+{
+"text": "до",
+"type": "word",
+"start": 28.44,
+"end": 28.5
+},
+{
+"text": "рождения,",
+"type": "word",
+"start": 28.54,
+"end": 28.98
+},
+{
+"text": "в",
+"type": "word",
+"start": 29.04,
+"end": 29.08
+},
+{
+"text": "животе",
+"type": "word",
+"start": 29.12,
+"end": 29.42
+},
+{
+"text": "у",
+"type": "word",
+"start": 29.46,
+"end": 29.48
+},
+{
+"text": "мамы.",
+"type": "word",
+"start": 29.56,
+"end": 29.82
+},
+{
+"text": "Учёные",
+"type": "word",
+"start": 30.2,
+"end": 30.54
+},
+{
+"text": "думают:",
+"type": "word",
+"start": 30.58,
+"end": 30.86
+},
+{
+"text": "так",
+"type": "word",
+"start": 31.02,
+"end": 31.16
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 31.24,
+"end": 31.54
+},
+{
+"text": "учится",
+"type": "word",
+"start": 31.62,
+"end": 31.98
+},
+{
+"text": "чувствовать",
+"type": "word",
+"start": 32.02,
+"end": 32.5
+},
+{
+"text": "мышцу",
+"type": "word",
+"start": 32.54,
+"end": 32.84
+},
+{
+"text": "дыхания.",
+"type": "word",
+"start": 32.88,
+"end": 33.34
+},
+{
+"text": "А",
+"type": "word",
+"start": 33.64,
+"end": 33.66
+},
+{
+"text": "рекорд",
+"type": "word",
+"start": 33.7,
+"end": 34.06
+},
+{
+"text": "поставил",
+"type": "word",
+"start": 34.1,
+"end": 34.48
+},
+{
+"text": "американец",
+"type": "word",
+"start": 34.52,
+"end": 35.04
+},
+{
+"text": "Чарльз",
+"type": "word",
+"start": 35.08,
+"end": 35.42
+},
+{
+"text": "Осборн:",
+"type": "word",
+"start": 35.62,
+"end": 36.0
+},
+{
+"text": "Он",
+"type": "word",
+"start": 36.2,
+"end": 36.28
+},
+{
+"text": "икал",
+"type": "word",
+"start": 36.34,
+"end": 36.56
+},
+{
+"text": "шестьдесят",
+"type": "word",
+"start": 36.62,
+"end": 37.1
+},
+{
+"text": "восемь",
+"type": "word",
+"start": 37.14,
+"end": 37.38
+},
+{
+"text": "лет",
+"type": "word",
+"start": 37.42,
+"end": 37.56
+},
+{
+"text": "подряд!",
+"type": "word",
+"start": 37.6,
+"end": 37.94
+},
+{
+"text": "А",
+"type": "word",
+"start": 38.06,
+"end": 38.12
+},
+{
+"text": "как",
+"type": "word",
+"start": 38.18,
+"end": 38.3
+},
+{
+"text": "ты",
+"type": "word",
+"start": 38.34,
+"end": 38.38
+},
+{
+"text": "останавливаешь",
+"type": "word",
+"start": 38.42,
+"end": 38.98
+},
+{
+"text": "икоту?",
+"type": "word",
+"start": 39.02,
+"end": 39.3
+},
+{
+"text": "Пиши",
+"type": "word",
+"start": 39.48,
+"end": 39.68
+},
+{
+"text": "в",
+"type": "word",
+"start": 39.7,
+"end": 39.74
+},
+{
+"text": "комментариях!",
+"type": "word",
+"start": 39.78,
+"end": 40.32
+}
+]
+}
