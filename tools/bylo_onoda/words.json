@@ -1,0 +1,586 @@
+{
+"words": [
+{
+"text": "А",
+"type": "word",
+"start": 0.0,
+"end": 0.074
+},
+{
+"text": "вы",
+"type": "word",
+"start": 0.137,
+"end": 0.222
+},
+{
+"text": "знали,",
+"type": "word",
+"start": 0.264,
+"end": 0.57
+},
+{
+"text": "что",
+"type": "word",
+"start": 0.602,
+"end": 0.728
+},
+{
+"text": "один",
+"type": "word",
+"start": 0.792,
+"end": 1.003
+},
+{
+"text": "японский",
+"type": "word",
+"start": 1.066,
+"end": 1.446
+},
+{
+"text": "солдат",
+"type": "word",
+"start": 1.488,
+"end": 1.784
+},
+{
+"text": "воевал",
+"type": "word",
+"start": 1.836,
+"end": 2.153
+},
+{
+"text": "ещё",
+"type": "word",
+"start": 2.259,
+"end": 2.544
+},
+{
+"text": "двадцать",
+"type": "word",
+"start": 2.617,
+"end": 2.997
+},
+{
+"text": "девять",
+"type": "word",
+"start": 3.018,
+"end": 3.293
+},
+{
+"text": "лет",
+"type": "word",
+"start": 3.345,
+"end": 3.494
+},
+{
+"text": "после",
+"type": "word",
+"start": 3.546,
+"end": 3.768
+},
+{
+"text": "конца",
+"type": "word",
+"start": 3.81,
+"end": 4.064
+},
+{
+"text": "войны?",
+"type": "word",
+"start": 4.116,
+"end": 4.506
+},
+{
+"text": "Нет?",
+"type": "word",
+"start": 4.728,
+"end": 5.151
+},
+{
+"text": "Тогда",
+"type": "word",
+"start": 5.288,
+"end": 5.552
+},
+{
+"text": "слушайте.",
+"type": "word",
+"start": 5.584,
+"end": 6.048
+},
+{
+"text": "Сорок",
+"type": "word",
+"start": 6.206,
+"end": 6.555
+},
+{
+"text": "четвёртый",
+"type": "word",
+"start": 6.607,
+"end": 7.029
+},
+{
+"text": "год.",
+"type": "word",
+"start": 7.072,
+"end": 7.377
+},
+{
+"text": "Лейтенант",
+"type": "word",
+"start": 7.599,
+"end": 8.064
+},
+{
+"text": "Хироо",
+"type": "word",
+"start": 8.116,
+"end": 8.517
+},
+{
+"text": "Онода",
+"type": "word",
+"start": 8.592,
+"end": 8.993
+},
+{
+"text": "получает",
+"type": "word",
+"start": 9.035,
+"end": 9.467
+},
+{
+"text": "приказ:",
+"type": "word",
+"start": 9.51,
+"end": 10.058
+},
+{
+"text": "не",
+"type": "word",
+"start": 10.216,
+"end": 10.396
+},
+{
+"text": "сдаваться.",
+"type": "word",
+"start": 10.428,
+"end": 11.061
+},
+{
+"text": "Никогда.",
+"type": "word",
+"start": 11.219,
+"end": 11.926
+},
+{
+"text": "Война",
+"type": "word",
+"start": 12.222,
+"end": 12.539
+},
+{
+"text": "кончается,",
+"type": "word",
+"start": 12.602,
+"end": 13.235
+},
+{
+"text": "с",
+"type": "word",
+"start": 13.256,
+"end": 13.277
+},
+{
+"text": "неба",
+"type": "word",
+"start": 13.341,
+"end": 13.52
+},
+{
+"text": "летят",
+"type": "word",
+"start": 13.552,
+"end": 13.805
+},
+{
+"text": "листовки:",
+"type": "word",
+"start": 13.847,
+"end": 14.407
+},
+{
+"text": "«Япония",
+"type": "word",
+"start": 14.513,
+"end": 15.135
+},
+{
+"text": "сдалась!»",
+"type": "word",
+"start": 15.167,
+"end": 15.758
+},
+{
+"text": "А",
+"type": "word",
+"start": 15.948,
+"end": 16.011
+},
+{
+"text": "Онода",
+"type": "word",
+"start": 16.095,
+"end": 16.381
+},
+{
+"text": "решает:",
+"type": "word",
+"start": 16.413,
+"end": 16.835
+},
+{
+"text": "«Уловка",
+"type": "word",
+"start": 16.887,
+"end": 17.341
+},
+{
+"text": "врага».",
+"type": "word",
+"start": 17.373,
+"end": 17.795
+},
+{
+"text": "И",
+"type": "word",
+"start": 18.091,
+"end": 18.154
+},
+{
+"text": "прячется",
+"type": "word",
+"start": 18.217,
+"end": 18.565
+},
+{
+"text": "в",
+"type": "word",
+"start": 18.597,
+"end": 18.618
+},
+{
+"text": "джунглях",
+"type": "word",
+"start": 18.661,
+"end": 18.977
+},
+{
+"text": "филиппинского",
+"type": "word",
+"start": 19.009,
+"end": 19.495
+},
+{
+"text": "острова.",
+"type": "word",
+"start": 19.557,
+"end": 19.98
+},
+{
+"text": "Год,",
+"type": "word",
+"start": 20.202,
+"end": 20.476
+},
+{
+"text": "десять,",
+"type": "word",
+"start": 20.497,
+"end": 20.825
+},
+{
+"text": "двадцать",
+"type": "word",
+"start": 20.855,
+"end": 21.205
+},
+{
+"text": "лет.",
+"type": "word",
+"start": 21.246,
+"end": 21.531
+},
+{
+"text": "В",
+"type": "word",
+"start": 21.721,
+"end": 21.764
+},
+{
+"text": "семьдесят",
+"type": "word",
+"start": 21.827,
+"end": 22.249
+},
+{
+"text": "четвёртом",
+"type": "word",
+"start": 22.302,
+"end": 22.735
+},
+{
+"text": "его",
+"type": "word",
+"start": 22.776,
+"end": 22.883
+},
+{
+"text": "находит",
+"type": "word",
+"start": 22.914,
+"end": 23.199
+},
+{
+"text": "путешественник,",
+"type": "word",
+"start": 23.231,
+"end": 23.854
+},
+{
+"text": "который",
+"type": "word",
+"start": 23.875,
+"end": 24.149
+},
+{
+"text": "искал",
+"type": "word",
+"start": 24.191,
+"end": 24.508
+},
+{
+"text": "Оноду,",
+"type": "word",
+"start": 24.624,
+"end": 25.046
+},
+{
+"text": "панду",
+"type": "word",
+"start": 25.088,
+"end": 25.479
+},
+{
+"text": "и",
+"type": "word",
+"start": 25.669,
+"end": 25.711
+},
+{
+"text": "снежного",
+"type": "word",
+"start": 25.753,
+"end": 26.08
+},
+{
+"text": "человека.",
+"type": "word",
+"start": 26.123,
+"end": 26.629
+},
+{
+"text": "Именно",
+"type": "word",
+"start": 26.672,
+"end": 26.915
+},
+{
+"text": "в",
+"type": "word",
+"start": 26.935,
+"end": 26.956
+},
+{
+"text": "таком",
+"type": "word",
+"start": 26.999,
+"end": 27.199
+},
+{
+"text": "порядке.",
+"type": "word",
+"start": 27.242,
+"end": 27.695
+},
+{
+"text": "Но",
+"type": "word",
+"start": 27.991,
+"end": 28.128
+},
+{
+"text": "Онода",
+"type": "word",
+"start": 28.181,
+"end": 28.476
+},
+{
+"text": "сдастся",
+"type": "word",
+"start": 28.497,
+"end": 28.845
+},
+{
+"text": "только",
+"type": "word",
+"start": 28.898,
+"end": 29.131
+},
+{
+"text": "по",
+"type": "word",
+"start": 29.173,
+"end": 29.246
+},
+{
+"text": "приказу",
+"type": "word",
+"start": 29.278,
+"end": 29.637
+},
+{
+"text": "командира.",
+"type": "word",
+"start": 29.679,
+"end": 30.271
+},
+{
+"text": "И",
+"type": "word",
+"start": 30.461,
+"end": 30.514
+},
+{
+"text": "знаете,",
+"type": "word",
+"start": 30.576,
+"end": 30.841
+},
+{
+"text": "кого",
+"type": "word",
+"start": 30.862,
+"end": 31.02
+},
+{
+"text": "привезли?",
+"type": "word",
+"start": 31.052,
+"end": 31.547
+},
+{
+"text": "Его",
+"type": "word",
+"start": 31.896,
+"end": 32.107
+},
+{
+"text": "старого",
+"type": "word",
+"start": 32.139,
+"end": 32.435
+},
+{
+"text": "майора,",
+"type": "word",
+"start": 32.487,
+"end": 32.804
+},
+{
+"text": "который",
+"type": "word",
+"start": 32.825,
+"end": 33.099
+},
+{
+"text": "давно",
+"type": "word",
+"start": 33.142,
+"end": 33.363
+},
+{
+"text": "торговал",
+"type": "word",
+"start": 33.415,
+"end": 33.785
+},
+{
+"text": "книгами.",
+"type": "word",
+"start": 33.838,
+"end": 34.334
+},
+{
+"text": "Майор",
+"type": "word",
+"start": 34.524,
+"end": 34.798
+},
+{
+"text": "читает",
+"type": "word",
+"start": 34.873,
+"end": 35.21
+},
+{
+"text": "приказ,",
+"type": "word",
+"start": 35.253,
+"end": 35.706
+},
+{
+"text": "и",
+"type": "word",
+"start": 35.791,
+"end": 35.854
+},
+{
+"text": "война",
+"type": "word",
+"start": 35.906,
+"end": 36.171
+},
+{
+"text": "окончена.",
+"type": "word",
+"start": 36.202,
+"end": 36.825
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 36.867,
+"end": 37.025
+},
+{
+"text": "такое",
+"type": "word",
+"start": 37.046,
+"end": 37.289
+},
+{
+"text": "было",
+"type": "word",
+"start": 37.321,
+"end": 37.511
+},
+{
+"text": "дело.",
+"type": "word",
+"start": 37.553,
+"end": 38.081
+}
+]
+}
