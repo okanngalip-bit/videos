@@ -1,0 +1,790 @@
+{
+"words": [
+{
+"text": "Хрусь",
+"type": "word",
+"start": 0.12,
+"end": 0.56
+},
+{
+"text": "—",
+"type": "word",
+"start": 0.68,
+"end": 0.68
+},
+{
+"text": "знакомый",
+"type": "word",
+"start": 0.74,
+"end": 1.12
+},
+{
+"text": "звук.",
+"type": "word",
+"start": 1.2,
+"end": 1.52
+},
+{
+"text": "А",
+"type": "word",
+"start": 1.64,
+"end": 1.68
+},
+{
+"text": "что",
+"type": "word",
+"start": 1.74,
+"end": 1.84
+},
+{
+"text": "в",
+"type": "word",
+"start": 1.88,
+"end": 1.9
+},
+{
+"text": "этот",
+"type": "word",
+"start": 1.94,
+"end": 2.12
+},
+{
+"text": "момент",
+"type": "word",
+"start": 2.16,
+"end": 2.44
+},
+{
+"text": "творится",
+"type": "word",
+"start": 2.5,
+"end": 2.86
+},
+{
+"text": "у",
+"type": "word",
+"start": 2.9,
+"end": 2.92
+},
+{
+"text": "тебя",
+"type": "word",
+"start": 2.98,
+"end": 3.16
+},
+{
+"text": "в",
+"type": "word",
+"start": 3.2,
+"end": 3.26
+},
+{
+"text": "пальце?",
+"type": "word",
+"start": 3.3,
+"end": 3.68
+},
+{
+"text": "Между",
+"type": "word",
+"start": 3.9,
+"end": 4.14
+},
+{
+"text": "косточками",
+"type": "word",
+"start": 4.2,
+"end": 4.7
+},
+{
+"text": "сустава",
+"type": "word",
+"start": 4.74,
+"end": 5.14
+},
+{
+"text": "есть",
+"type": "word",
+"start": 5.24,
+"end": 5.42
+},
+{
+"text": "капсула",
+"type": "word",
+"start": 5.46,
+"end": 5.88
+},
+{
+"text": "со",
+"type": "word",
+"start": 5.94,
+"end": 6.0
+},
+{
+"text": "скользкой",
+"type": "word",
+"start": 6.06,
+"end": 6.44
+},
+{
+"text": "жидкостью,",
+"type": "word",
+"start": 6.5,
+"end": 7.02
+},
+{
+"text": "а",
+"type": "word",
+"start": 7.3,
+"end": 7.34
+},
+{
+"text": "в",
+"type": "word",
+"start": 7.38,
+"end": 7.42
+},
+{
+"text": "этой",
+"type": "word",
+"start": 7.46,
+"end": 7.64
+},
+{
+"text": "жидкости",
+"type": "word",
+"start": 7.68,
+"end": 8.1
+},
+{
+"text": "растворён",
+"type": "word",
+"start": 8.14,
+"end": 8.54
+},
+{
+"text": "газ,",
+"type": "word",
+"start": 8.62,
+"end": 8.82
+},
+{
+"text": "прямо",
+"type": "word",
+"start": 8.92,
+"end": 9.14
+},
+{
+"text": "как",
+"type": "word",
+"start": 9.18,
+"end": 9.3
+},
+{
+"text": "в",
+"type": "word",
+"start": 9.34,
+"end": 9.4
+},
+{
+"text": "газировке.",
+"type": "word",
+"start": 9.44,
+"end": 9.98
+},
+{
+"text": "Тянешь",
+"type": "word",
+"start": 10.26,
+"end": 10.62
+},
+{
+"text": "палец,",
+"type": "word",
+"start": 10.68,
+"end": 11.02
+},
+{
+"text": "косточки",
+"type": "word",
+"start": 11.3,
+"end": 11.72
+},
+{
+"text": "расходятся,",
+"type": "word",
+"start": 11.76,
+"end": 12.32
+},
+{
+"text": "давление",
+"type": "word",
+"start": 12.4,
+"end": 12.82
+},
+{
+"text": "падает,",
+"type": "word",
+"start": 12.92,
+"end": 13.26
+},
+{
+"text": "и",
+"type": "word",
+"start": 13.34,
+"end": 13.4
+},
+{
+"text": "газ",
+"type": "word",
+"start": 13.48,
+"end": 13.66
+},
+{
+"text": "резко",
+"type": "word",
+"start": 13.74,
+"end": 14.0
+},
+{
+"text": "собирается",
+"type": "word",
+"start": 14.04,
+"end": 14.48
+},
+{
+"text": "в",
+"type": "word",
+"start": 14.52,
+"end": 14.56
+},
+{
+"text": "пузырь.",
+"type": "word",
+"start": 14.6,
+"end": 14.9
+},
+{
+"text": "Хрусь.",
+"type": "word",
+"start": 15.18,
+"end": 15.5
+},
+{
+"text": "В",
+"type": "word",
+"start": 15.86,
+"end": 15.9
+},
+{
+"text": "2015-м",
+"type": "word",
+"start": 16.1,
+"end": 17.14
+},
+{
+"text": "канадские",
+"type": "word",
+"start": 17.2,
+"end": 17.66
+},
+{
+"text": "учёные",
+"type": "word",
+"start": 17.74,
+"end": 18.16
+},
+{
+"text": "тянули",
+"type": "word",
+"start": 18.22,
+"end": 18.5
+},
+{
+"text": "человеку",
+"type": "word",
+"start": 18.56,
+"end": 18.92
+},
+{
+"text": "палец",
+"type": "word",
+"start": 18.96,
+"end": 19.22
+},
+{
+"text": "прямо",
+"type": "word",
+"start": 19.28,
+"end": 19.48
+},
+{
+"text": "в",
+"type": "word",
+"start": 19.52,
+"end": 19.56
+},
+{
+"text": "томографе",
+"type": "word",
+"start": 19.6,
+"end": 20.08
+},
+{
+"text": "и",
+"type": "word",
+"start": 20.36,
+"end": 20.4
+},
+{
+"text": "впервые",
+"type": "word",
+"start": 20.44,
+"end": 20.84
+},
+{
+"text": "засняли,",
+"type": "word",
+"start": 20.9,
+"end": 21.28
+},
+{
+"text": "как",
+"type": "word",
+"start": 21.36,
+"end": 21.48
+},
+{
+"text": "с",
+"type": "word",
+"start": 21.52,
+"end": 21.56
+},
+{
+"text": "хрустом",
+"type": "word",
+"start": 21.64,
+"end": 21.96
+},
+{
+"text": "появляется",
+"type": "word",
+"start": 22.04,
+"end": 22.52
+},
+{
+"text": "пузырь.",
+"type": "word",
+"start": 22.56,
+"end": 22.88
+},
+{
+"text": "Хотя",
+"type": "word",
+"start": 23.18,
+"end": 23.38
+},
+{
+"text": "спор,",
+"type": "word",
+"start": 23.42,
+"end": 23.64
+},
+{
+"text": "что",
+"type": "word",
+"start": 23.72,
+"end": 23.86
+},
+{
+"text": "именно",
+"type": "word",
+"start": 23.94,
+"end": 24.22
+},
+{
+"text": "щёлкает,",
+"type": "word",
+"start": 24.32,
+"end": 24.72
+},
+{
+"text": "идёт",
+"type": "word",
+"start": 24.84,
+"end": 25.04
+},
+{
+"text": "до",
+"type": "word",
+"start": 25.06,
+"end": 25.14
+},
+{
+"text": "сих",
+"type": "word",
+"start": 25.18,
+"end": 25.34
+},
+{
+"text": "пор.",
+"type": "word",
+"start": 25.4,
+"end": 25.58
+},
+{
+"text": "Газу",
+"type": "word",
+"start": 25.98,
+"end": 26.24
+},
+{
+"text": "нужно",
+"type": "word",
+"start": 26.3,
+"end": 26.52
+},
+{
+"text": "время,",
+"type": "word",
+"start": 26.58,
+"end": 26.82
+},
+{
+"text": "чтобы",
+"type": "word",
+"start": 26.9,
+"end": 27.12
+},
+{
+"text": "снова",
+"type": "word",
+"start": 27.18,
+"end": 27.44
+},
+{
+"text": "раствориться.",
+"type": "word",
+"start": 27.48,
+"end": 28.06
+},
+{
+"text": "Поэтому",
+"type": "word",
+"start": 28.28,
+"end": 28.56
+},
+{
+"text": "тот",
+"type": "word",
+"start": 28.6,
+"end": 28.72
+},
+{
+"text": "же",
+"type": "word",
+"start": 28.76,
+"end": 28.88
+},
+{
+"text": "палец",
+"type": "word",
+"start": 28.92,
+"end": 29.18
+},
+{
+"text": "хрустнет",
+"type": "word",
+"start": 29.24,
+"end": 29.58
+},
+{
+"text": "только",
+"type": "word",
+"start": 29.62,
+"end": 29.84
+},
+{
+"text": "минут",
+"type": "word",
+"start": 29.88,
+"end": 30.12
+},
+{
+"text": "через",
+"type": "word",
+"start": 30.18,
+"end": 30.38
+},
+{
+"text": "двадцать.",
+"type": "word",
+"start": 30.42,
+"end": 30.8
+},
+{
+"text": "А",
+"type": "word",
+"start": 31.02,
+"end": 31.06
+},
+{
+"text": "вредно",
+"type": "word",
+"start": 31.1,
+"end": 31.38
+},
+{
+"text": "ли",
+"type": "word",
+"start": 31.42,
+"end": 31.5
+},
+{
+"text": "это?",
+"type": "word",
+"start": 31.56,
+"end": 31.72
+},
+{
+"text": "Американский",
+"type": "word",
+"start": 32.06,
+"end": 32.52
+},
+{
+"text": "врач",
+"type": "word",
+"start": 32.56,
+"end": 32.8
+},
+{
+"text": "Дональд",
+"type": "word",
+"start": 32.98,
+"end": 33.28
+},
+{
+"text": "Унгер",
+"type": "word",
+"start": 33.48,
+"end": 33.74
+},
+{
+"text": "проверил",
+"type": "word",
+"start": 33.84,
+"end": 34.2
+},
+{
+"text": "на",
+"type": "word",
+"start": 34.22,
+"end": 34.3
+},
+{
+"text": "себе.",
+"type": "word",
+"start": 34.36,
+"end": 34.62
+},
+{
+"text": "Больше",
+"type": "word",
+"start": 34.94,
+"end": 35.18
+},
+{
+"text": "шестидесяти",
+"type": "word",
+"start": 35.24,
+"end": 35.86
+},
+{
+"text": "лет",
+"type": "word",
+"start": 35.92,
+"end": 36.1
+},
+{
+"text": "он",
+"type": "word",
+"start": 36.34,
+"end": 36.42
+},
+{
+"text": "хрустел",
+"type": "word",
+"start": 36.48,
+"end": 36.82
+},
+{
+"text": "пальцами",
+"type": "word",
+"start": 36.94,
+"end": 37.32
+},
+{
+"text": "только",
+"type": "word",
+"start": 37.36,
+"end": 37.6
+},
+{
+"text": "на",
+"type": "word",
+"start": 37.64,
+"end": 37.7
+},
+{
+"text": "левой",
+"type": "word",
+"start": 37.76,
+"end": 37.98
+},
+{
+"text": "руке.",
+"type": "word",
+"start": 38.02,
+"end": 38.34
+},
+{
+"text": "Правую",
+"type": "word",
+"start": 38.64,
+"end": 38.94
+},
+{
+"text": "не",
+"type": "word",
+"start": 38.98,
+"end": 39.06
+},
+{
+"text": "трогал.",
+"type": "word",
+"start": 39.12,
+"end": 39.5
+},
+{
+"text": "Итог:",
+"type": "word",
+"start": 39.7,
+"end": 39.98
+},
+{
+"text": "артрита",
+"type": "word",
+"start": 40.24,
+"end": 40.62
+},
+{
+"text": "нет",
+"type": "word",
+"start": 40.66,
+"end": 40.8
+},
+{
+"text": "ни",
+"type": "word",
+"start": 40.84,
+"end": 40.9
+},
+{
+"text": "на",
+"type": "word",
+"start": 40.94,
+"end": 41.0
+},
+{
+"text": "одной.",
+"type": "word",
+"start": 41.06,
+"end": 41.36
+},
+{
+"text": "За",
+"type": "word",
+"start": 41.56,
+"end": 41.62
+},
+{
+"text": "этот",
+"type": "word",
+"start": 41.66,
+"end": 41.82
+},
+{
+"text": "опыт",
+"type": "word",
+"start": 41.88,
+"end": 42.06
+},
+{
+"text": "ему",
+"type": "word",
+"start": 42.12,
+"end": 42.24
+},
+{
+"text": "дали",
+"type": "word",
+"start": 42.28,
+"end": 42.46
+},
+{
+"text": "Шнобелевскую",
+"type": "word",
+"start": 42.52,
+"end": 43.06
+},
+{
+"text": "премию.",
+"type": "word",
+"start": 43.1,
+"end": 43.4
+},
+{
+"text": "А",
+"type": "word",
+"start": 43.62,
+"end": 43.66
+},
+{
+"text": "ты",
+"type": "word",
+"start": 43.7,
+"end": 43.78
+},
+{
+"text": "хрустишь",
+"type": "word",
+"start": 43.82,
+"end": 44.16
+},
+{
+"text": "пальцами?",
+"type": "word",
+"start": 44.22,
+"end": 44.58
+},
+{
+"text": "Пиши",
+"type": "word",
+"start": 44.82,
+"end": 45.02
+},
+{
+"text": "в",
+"type": "word",
+"start": 45.06,
+"end": 45.08
+},
+{
+"text": "комментариях.",
+"type": "word",
+"start": 45.12,
+"end": 45.7
+}
+]
+}
