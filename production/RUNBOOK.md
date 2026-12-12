@@ -38,7 +38,8 @@
    - TikTok galip.okann (channelId 6b17366c5ead0a865d4d3e6f);
    - YouTube Shorts, канал Millioner’s (channelId 6b175b155ead0a865d5029f0): metadata.youtube = {type: "short", title: "<название> #shorts" (до 100 символов), categoryId: "1", madeForKids: false, privacy: "public"}; в text первым хештегом #shorts.
    - Теги Buffer (tagIds): «Темнота» = 6b175b461242f3bd97fcd187, «Было дело» = 6b175b46a74ac76df79b9c04, «Тренды» = 6b175dc6fefd84487b2c7e00.
-   - create_post: schedulingType automatic, assets[{video:{url: raw-ссылка, metadata:{title}}}], metadata.tiktok.title, text = описание + хештеги.
+   - Видео сначала загрузи в Buffer: upload_asset(url: raw-ссылка) → id (если status processing — жди через list_assets). Одно id годится для обоих постов.
+   - create_post: schedulingType automatic, assets[{video:{id, metadata:{title}}}], metadata.tiktok.title, text = описание + хештеги.
    - Если до нужного времени (08:00 / 11:00 / 14:00 / 20:00 / 22:00 МСК) ещё больше 5 минут, ставь mode customScheduled и dueAt с +03:00. Иначе — shareNow.
 4. Через пару минут проверь get_post у обоих постов: status sent и externalLink. Если status error — прочитай ошибку, исправь и попробуй ещё раз один раз.
 5. Допиши строку в production/log.md, обнови библию, запушь (правило 3).
