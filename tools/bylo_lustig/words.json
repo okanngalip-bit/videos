@@ -1,0 +1,676 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.14
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.26
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.3,
+      "end": 0.56
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.62,
+      "end": 0.72
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.76,
+      "end": 1.16
+    },
+    {
+      "text": "Эйфелеву",
+      "type": "word",
+      "start": 1.22,
+      "end": 1.58
+    },
+    {
+      "text": "башню",
+      "type": "word",
+      "start": 1.62,
+      "end": 1.9
+    },
+    {
+      "text": "продали",
+      "type": "word",
+      "start": 1.94,
+      "end": 2.26
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 2.3,
+      "end": 2.36
+    },
+    {
+      "text": "металлолом?",
+      "type": "word",
+      "start": 2.4,
+      "end": 2.92
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 3.22,
+      "end": 3.46
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 3.76,
+      "end": 3.98
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 4.019,
+      "end": 4.42
+    },
+    {
+      "text": "Париж,",
+      "type": "word",
+      "start": 4.58,
+      "end": 4.9
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 5.16,
+      "end": 5.56
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 5.6,
+      "end": 6.06
+    },
+    {
+      "text": "двадцать",
+      "type": "word",
+      "start": 6.24,
+      "end": 6.62
+    },
+    {
+      "text": "пятый",
+      "type": "word",
+      "start": 6.66,
+      "end": 6.9
+    },
+    {
+      "text": "год.",
+      "type": "word",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "text": "Мошенник",
+      "type": "word",
+      "start": 7.5,
+      "end": 7.98
+    },
+    {
+      "text": "Виктор",
+      "type": "word",
+      "start": 8.02,
+      "end": 8.3
+    },
+    {
+      "text": "Люстиг",
+      "type": "word",
+      "start": 8.36,
+      "end": 8.66
+    },
+    {
+      "text": "читает",
+      "type": "word",
+      "start": 8.72,
+      "end": 9.04
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 9.08,
+      "end": 9.1
+    },
+    {
+      "text": "газете:",
+      "type": "word",
+      "start": 9.14,
+      "end": 9.56
+    },
+    {
+      "text": "башня",
+      "type": "word",
+      "start": 9.92,
+      "end": 10.2
+    },
+    {
+      "text": "ветшает,",
+      "type": "word",
+      "start": 10.24,
+      "end": 10.64
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 10.86,
+      "end": 10.9
+    },
+    {
+      "text": "ремонт",
+      "type": "word",
+      "start": 10.94,
+      "end": 11.18
+    },
+    {
+      "text": "стоит",
+      "type": "word",
+      "start": 11.24,
+      "end": 11.44
+    },
+    {
+      "text": "огромных",
+      "type": "word",
+      "start": 11.48,
+      "end": 11.82
+    },
+    {
+      "text": "денег.",
+      "type": "word",
+      "start": 11.9,
+      "end": 12.22
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 12.42,
+      "end": 12.46
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 12.48,
+      "end": 12.5
+    },
+    {
+      "text": "него",
+      "type": "word",
+      "start": 12.54,
+      "end": 12.7
+    },
+    {
+      "text": "созревает",
+      "type": "word",
+      "start": 12.76,
+      "end": 13.22
+    },
+    {
+      "text": "план.",
+      "type": "word",
+      "start": 13.26,
+      "end": 13.56
+    },
+    {
+      "text": "Он",
+      "type": "word",
+      "start": 13.84,
+      "end": 13.9
+    },
+    {
+      "text": "подделывает",
+      "type": "word",
+      "start": 13.96,
+      "end": 14.48
+    },
+    {
+      "text": "бланки",
+      "type": "word",
+      "start": 14.52,
+      "end": 14.8
+    },
+    {
+      "text": "министерства,",
+      "type": "word",
+      "start": 14.84,
+      "end": 15.4
+    },
+    {
+      "text": "называет",
+      "type": "word",
+      "start": 15.58,
+      "end": 15.88
+    },
+    {
+      "text": "себя",
+      "type": "word",
+      "start": 15.92,
+      "end": 16.1
+    },
+    {
+      "text": "важным",
+      "type": "word",
+      "start": 16.16,
+      "end": 16.46
+    },
+    {
+      "text": "чиновником",
+      "type": "word",
+      "start": 16.52,
+      "end": 16.98
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 17.24,
+      "end": 17.28
+    },
+    {
+      "text": "зовет",
+      "type": "word",
+      "start": 17.34,
+      "end": 17.6
+    },
+    {
+      "text": "крупных",
+      "type": "word",
+      "start": 17.64,
+      "end": 17.9
+    },
+    {
+      "text": "торговцев",
+      "type": "word",
+      "start": 17.94,
+      "end": 18.32
+    },
+    {
+      "text": "металлом",
+      "type": "word",
+      "start": 18.38,
+      "end": 18.8
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 18.84,
+      "end": 18.86
+    },
+    {
+      "text": "шикарный",
+      "type": "word",
+      "start": 18.9,
+      "end": 19.36
+    },
+    {
+      "text": "отель",
+      "type": "word",
+      "start": 19.42,
+      "end": 19.72
+    },
+    {
+      "text": "\"Крион\":",
+      "type": "word",
+      "start": 19.98,
+      "end": 20.42
+    },
+    {
+      "text": "\"Господа",
+      "type": "word",
+      "start": 20.7,
+      "end": 21.02
+    },
+    {
+      "text": "башню",
+      "type": "word",
+      "start": 21.08,
+      "end": 21.36
+    },
+    {
+      "text": "снесут.",
+      "type": "word",
+      "start": 21.4,
+      "end": 21.78
+    },
+    {
+      "text": "Семь",
+      "type": "word",
+      "start": 22.06,
+      "end": 22.24
+    },
+    {
+      "text": "тысяч",
+      "type": "word",
+      "start": 22.32,
+      "end": 22.54
+    },
+    {
+      "text": "тонн",
+      "type": "word",
+      "start": 22.62,
+      "end": 22.78
+    },
+    {
+      "text": "железа.",
+      "type": "word",
+      "start": 22.82,
+      "end": 23.18
+    },
+    {
+      "text": "Только",
+      "type": "word",
+      "start": 23.46,
+      "end": 23.66
+    },
+    {
+      "text": "тсс,",
+      "type": "word",
+      "start": 23.7,
+      "end": 24.04
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 24.14,
+      "end": 24.26
+    },
+    {
+      "text": "государственная",
+      "type": "word",
+      "start": 24.28,
+      "end": 24.86
+    },
+    {
+      "text": "тайна\".",
+      "type": "word",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "text": "Торговец",
+      "type": "word",
+      "start": 25.56,
+      "end": 26
+    },
+    {
+      "text": "Андре",
+      "type": "word",
+      "start": 26.04,
+      "end": 26.22
+    },
+    {
+      "text": "Пуассон",
+      "type": "word",
+      "start": 26.3,
+      "end": 26.66
+    },
+    {
+      "text": "так",
+      "type": "word",
+      "start": 26.74,
+      "end": 26.9
+    },
+    {
+      "text": "хочет",
+      "type": "word",
+      "start": 26.94,
+      "end": 27.18
+    },
+    {
+      "text": "эту",
+      "type": "word",
+      "start": 27.22,
+      "end": 27.36
+    },
+    {
+      "text": "сделку,",
+      "type": "word",
+      "start": 27.4,
+      "end": 27.74
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 27.82,
+      "end": 27.92
+    },
+    {
+      "text": "дает",
+      "type": "word",
+      "start": 27.96,
+      "end": 28.22
+    },
+    {
+      "text": "чиновнику",
+      "type": "word",
+      "start": 28.44,
+      "end": 29
+    },
+    {
+      "text": "еще",
+      "type": "word",
+      "start": 29.12,
+      "end": 29.32
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 29.36,
+      "end": 29.42
+    },
+    {
+      "text": "взятку.",
+      "type": "word",
+      "start": 29.46,
+      "end": 29.86
+    },
+    {
+      "text": "Люстиг",
+      "type": "word",
+      "start": 30.14,
+      "end": 30.42
+    },
+    {
+      "text": "берет",
+      "type": "word",
+      "start": 30.46,
+      "end": 30.66
+    },
+    {
+      "text": "деньги",
+      "type": "word",
+      "start": 30.72,
+      "end": 31
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 31.1,
+      "end": 31.14
+    },
+    {
+      "text": "сразу",
+      "type": "word",
+      "start": 31.2,
+      "end": 31.5
+    },
+    {
+      "text": "уезжает",
+      "type": "word",
+      "start": 31.56,
+      "end": 31.9
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 31.94,
+      "end": 31.98
+    },
+    {
+      "text": "Австрию,",
+      "type": "word",
+      "start": 32.02,
+      "end": 32.34
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 32.68,
+      "end": 32.72
+    },
+    {
+      "text": "Пуассону",
+      "type": "word",
+      "start": 32.78,
+      "end": 33.22
+    },
+    {
+      "text": "так",
+      "type": "word",
+      "start": 33.26,
+      "end": 33.4
+    },
+    {
+      "text": "стыдно,",
+      "type": "word",
+      "start": 33.44,
+      "end": 33.72
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 33.78,
+      "end": 33.88
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 33.92,
+      "end": 33.98
+    },
+    {
+      "text": "даже",
+      "type": "word",
+      "start": 34.02,
+      "end": 34.2
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 34.24,
+      "end": 34.32
+    },
+    {
+      "text": "идет",
+      "type": "word",
+      "start": 34.34,
+      "end": 34.58
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 34.62,
+      "end": 34.68
+    },
+    {
+      "text": "полицию.",
+      "type": "word",
+      "start": 34.72,
+      "end": 35.16
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 35.5,
+      "end": 35.54
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 35.58,
+      "end": 35.8
+    },
+    {
+      "text": "полгода",
+      "type": "word",
+      "start": 35.84,
+      "end": 36.28
+    },
+    {
+      "text": "Люстиг",
+      "type": "word",
+      "start": 36.52,
+      "end": 36.82
+    },
+    {
+      "text": "возвращается,",
+      "type": "word",
+      "start": 36.86,
+      "end": 37.46
+    },
+    {
+      "text": "чтобы",
+      "type": "word",
+      "start": 37.52,
+      "end": 37.72
+    },
+    {
+      "text": "продать",
+      "type": "word",
+      "start": 37.76,
+      "end": 38.04
+    },
+    {
+      "text": "башню",
+      "type": "word",
+      "start": 38.08,
+      "end": 38.4
+    },
+    {
+      "text": "еще",
+      "type": "word",
+      "start": 38.48,
+      "end": 38.7
+    },
+    {
+      "text": "раз.",
+      "type": "word",
+      "start": 38.74,
+      "end": 38.9
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 39.16,
+      "end": 39.3
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 39.34,
+      "end": 39.64
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 39.68,
+      "end": 39.84
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 39.9,
+      "end": 40.12
+    }
+  ]
+}
