@@ -1,0 +1,646 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.12
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.26
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.3,
+      "end": 0.52
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.6,
+      "end": 0.72
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 0.76,
+      "end": 0.84
+    },
+    {
+      "text": "\"Титанике\"",
+      "type": "word",
+      "start": 0.9,
+      "end": 1.42
+    },
+    {
+      "text": "был",
+      "type": "word",
+      "start": 1.5,
+      "end": 1.62
+    },
+    {
+      "text": "пекарь,",
+      "type": "word",
+      "start": 1.74,
+      "end": 2.02
+    },
+    {
+      "text": "который,",
+      "type": "word",
+      "start": 2.1,
+      "end": 2.38
+    },
+    {
+      "text": "по",
+      "type": "word",
+      "start": 2.46,
+      "end": 2.5
+    },
+    {
+      "text": "легенде,",
+      "type": "word",
+      "start": 2.54,
+      "end": 2.88
+    },
+    {
+      "text": "спасся",
+      "type": "word",
+      "start": 2.98,
+      "end": 3.38
+    },
+    {
+      "text": "благодаря",
+      "type": "word",
+      "start": 3.42,
+      "end": 3.82
+    },
+    {
+      "text": "выпивке?",
+      "type": "word",
+      "start": 3.86,
+      "end": 4.3
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 4.62,
+      "end": 4.84
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.34
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 5.38,
+      "end": 5.8
+    },
+    {
+      "text": "Апрель",
+      "type": "word",
+      "start": 6.04,
+      "end": 6.54
+    },
+    {
+      "text": "1912-го,",
+      "type": "word",
+      "start": 6.58,
+      "end": 8.2
+    },
+    {
+      "text": "\"Титаник\"",
+      "type": "word",
+      "start": 8.62,
+      "end": 9.14
+    },
+    {
+      "text": "тонет.",
+      "type": "word",
+      "start": 9.26,
+      "end": 9.58
+    },
+    {
+      "text": "Главный",
+      "type": "word",
+      "start": 9.82,
+      "end": 10.12
+    },
+    {
+      "text": "пекарь",
+      "type": "word",
+      "start": 10.22,
+      "end": 10.56
+    },
+    {
+      "text": "Чарльз",
+      "type": "word",
+      "start": 10.64,
+      "end": 10.96
+    },
+    {
+      "text": "Джаффин",
+      "type": "word",
+      "start": 11.04,
+      "end": 11.44
+    },
+    {
+      "text": "отправляет",
+      "type": "word",
+      "start": 11.5,
+      "end": 11.98
+    },
+    {
+      "text": "своих",
+      "type": "word",
+      "start": 12.04,
+      "end": 12.24
+    },
+    {
+      "text": "пекарей",
+      "type": "word",
+      "start": 12.3,
+      "end": 12.7
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 12.74,
+      "end": 12.78
+    },
+    {
+      "text": "хлебом",
+      "type": "word",
+      "start": 12.86,
+      "end": 13.2
+    },
+    {
+      "text": "к",
+      "type": "word",
+      "start": 13.26,
+      "end": 13.3
+    },
+    {
+      "text": "шлюпкам",
+      "type": "word",
+      "start": 13.38,
+      "end": 13.78
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 14.02,
+      "end": 14.08
+    },
+    {
+      "text": "сажает",
+      "type": "word",
+      "start": 14.14,
+      "end": 14.54
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 14.6,
+      "end": 14.62
+    },
+    {
+      "text": "них",
+      "type": "word",
+      "start": 14.68,
+      "end": 14.84
+    },
+    {
+      "text": "женщин",
+      "type": "word",
+      "start": 14.92,
+      "end": 15.34
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 15.38,
+      "end": 15.44
+    },
+    {
+      "text": "детей.",
+      "type": "word",
+      "start": 15.48,
+      "end": 15.86
+    },
+    {
+      "text": "Ему",
+      "type": "word",
+      "start": 16.26,
+      "end": 16.379
+    },
+    {
+      "text": "положено",
+      "type": "word",
+      "start": 16.44,
+      "end": 16.8
+    },
+    {
+      "text": "место",
+      "type": "word",
+      "start": 16.84,
+      "end": 17.08
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 17.12,
+      "end": 17.14
+    },
+    {
+      "text": "шлюпке,",
+      "type": "word",
+      "start": 17.22,
+      "end": 17.54
+    },
+    {
+      "text": "но",
+      "type": "word",
+      "start": 17.88,
+      "end": 17.94
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 17.96,
+      "end": 18.04
+    },
+    {
+      "text": "отказывается.",
+      "type": "word",
+      "start": 18.08,
+      "end": 18.72
+    },
+    {
+      "text": "Вместо",
+      "type": "word",
+      "start": 19,
+      "end": 19.26
+    },
+    {
+      "text": "этого",
+      "type": "word",
+      "start": 19.32,
+      "end": 19.56
+    },
+    {
+      "text": "идет",
+      "type": "word",
+      "start": 19.62,
+      "end": 19.84
+    },
+    {
+      "text": "к",
+      "type": "word",
+      "start": 19.86,
+      "end": 19.9
+    },
+    {
+      "text": "себе",
+      "type": "word",
+      "start": 19.94,
+      "end": 20.2
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 20.24,
+      "end": 20.28
+    },
+    {
+      "text": "выпивает",
+      "type": "word",
+      "start": 20.32,
+      "end": 20.7
+    },
+    {
+      "text": "стаканчик",
+      "type": "word",
+      "start": 20.76,
+      "end": 21.26
+    },
+    {
+      "text": "крепкого,",
+      "type": "word",
+      "start": 21.4,
+      "end": 21.82
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 22.06,
+      "end": 22.1
+    },
+    {
+      "text": "потом",
+      "type": "word",
+      "start": 22.14,
+      "end": 22.34
+    },
+    {
+      "text": "швыряет",
+      "type": "word",
+      "start": 22.42,
+      "end": 22.74
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 22.8,
+      "end": 22.9
+    },
+    {
+      "text": "борт",
+      "type": "word",
+      "start": 22.94,
+      "end": 23.16
+    },
+    {
+      "text": "полсотни",
+      "type": "word",
+      "start": 23.2,
+      "end": 23.62
+    },
+    {
+      "text": "шезлонгов,",
+      "type": "word",
+      "start": 23.68,
+      "end": 24.14
+    },
+    {
+      "text": "чтобы",
+      "type": "word",
+      "start": 24.2,
+      "end": 24.4
+    },
+    {
+      "text": "людям",
+      "type": "word",
+      "start": 24.44,
+      "end": 24.68
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 24.74,
+      "end": 24.9
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 24.94,
+      "end": 25
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 25.04,
+      "end": 25.16
+    },
+    {
+      "text": "держаться.",
+      "type": "word",
+      "start": 25.2,
+      "end": 25.68
+    },
+    {
+      "text": "Корма",
+      "type": "word",
+      "start": 26.04,
+      "end": 26.3
+    },
+    {
+      "text": "уходит",
+      "type": "word",
+      "start": 26.34,
+      "end": 26.7
+    },
+    {
+      "text": "под",
+      "type": "word",
+      "start": 26.74,
+      "end": 26.88
+    },
+    {
+      "text": "воду,",
+      "type": "word",
+      "start": 26.94,
+      "end": 27.16
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 27.46,
+      "end": 27.48
+    },
+    {
+      "text": "Джаффин",
+      "type": "word",
+      "start": 27.52,
+      "end": 27.82
+    },
+    {
+      "text": "держится",
+      "type": "word",
+      "start": 27.92,
+      "end": 28.32
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 28.36,
+      "end": 28.44
+    },
+    {
+      "text": "ней",
+      "type": "word",
+      "start": 28.48,
+      "end": 28.6
+    },
+    {
+      "text": "до",
+      "type": "word",
+      "start": 28.64,
+      "end": 28.72
+    },
+    {
+      "text": "последнего.",
+      "type": "word",
+      "start": 28.74,
+      "end": 29.26
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 29.56,
+      "end": 29.58
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 29.62,
+      "end": 29.84
+    },
+    {
+      "text": "сколько",
+      "type": "word",
+      "start": 29.9,
+      "end": 30.12
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 30.16,
+      "end": 30.24
+    },
+    {
+      "text": "провел",
+      "type": "word",
+      "start": 30.28,
+      "end": 30.58
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 30.62,
+      "end": 30.64
+    },
+    {
+      "text": "ледяной",
+      "type": "word",
+      "start": 30.68,
+      "end": 31.02
+    },
+    {
+      "text": "воде?",
+      "type": "word",
+      "start": 31.06,
+      "end": 31.32
+    },
+    {
+      "text": "По",
+      "type": "word",
+      "start": 31.62,
+      "end": 31.66
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 31.72,
+      "end": 31.84
+    },
+    {
+      "text": "словам,",
+      "type": "word",
+      "start": 31.88,
+      "end": 32.18
+    },
+    {
+      "text": "около",
+      "type": "word",
+      "start": 32.34,
+      "end": 32.58
+    },
+    {
+      "text": "двух",
+      "type": "word",
+      "start": 32.64,
+      "end": 32.8
+    },
+    {
+      "text": "часов.",
+      "type": "word",
+      "start": 32.88,
+      "end": 33.28
+    },
+    {
+      "text": "Вытащили",
+      "type": "word",
+      "start": 33.56,
+      "end": 34
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 34.04,
+      "end": 34.18
+    },
+    {
+      "text": "живым.",
+      "type": "word",
+      "start": 34.24,
+      "end": 34.56
+    },
+    {
+      "text": "Жаловался",
+      "type": "word",
+      "start": 34.84,
+      "end": 35.28
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 35.32,
+      "end": 35.42
+    },
+    {
+      "text": "только",
+      "type": "word",
+      "start": 35.46,
+      "end": 35.66
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 35.7,
+      "end": 35.76
+    },
+    {
+      "text": "распухшие",
+      "type": "word",
+      "start": 35.8,
+      "end": 36.34
+    },
+    {
+      "text": "ноги.",
+      "type": "word",
+      "start": 36.38,
+      "end": 36.62
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 36.84,
+      "end": 36.94
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 36.98,
+      "end": 37.26
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 37.3,
+      "end": 37.48
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 37.52,
+      "end": 37.76
+    }
+  ]
+}
