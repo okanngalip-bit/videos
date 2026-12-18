@@ -1,0 +1,706 @@
+{
+  "words": [
+    {
+      "text": "Видишь",
+      "type": "word",
+      "start": 0,
+      "end": 0.383
+    },
+    {
+      "text": "иногда",
+      "type": "word",
+      "start": 0.406,
+      "end": 0.639
+    },
+    {
+      "text": "прозрачных",
+      "type": "word",
+      "start": 0.697,
+      "end": 1.219
+    },
+    {
+      "text": "червячков",
+      "type": "word",
+      "start": 1.265,
+      "end": 1.753
+    },
+    {
+      "text": "перед",
+      "type": "word",
+      "start": 1.811,
+      "end": 1.974
+    },
+    {
+      "text": "глазами?",
+      "type": "word",
+      "start": 2.02,
+      "end": 2.601
+    },
+    {
+      "text": "Они",
+      "type": "word",
+      "start": 2.775,
+      "end": 2.949
+    },
+    {
+      "text": "настоящие.",
+      "type": "word",
+      "start": 2.984,
+      "end": 3.704
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 3.762,
+      "end": 3.82
+    },
+    {
+      "text": "плавают",
+      "type": "word",
+      "start": 3.889,
+      "end": 4.203
+    },
+    {
+      "text": "прямо",
+      "type": "word",
+      "start": 4.249,
+      "end": 4.493
+    },
+    {
+      "text": "внутри",
+      "type": "word",
+      "start": 4.516,
+      "end": 4.795
+    },
+    {
+      "text": "твоего",
+      "type": "word",
+      "start": 4.818,
+      "end": 5.05
+    },
+    {
+      "text": "глаза.",
+      "type": "word",
+      "start": 5.085,
+      "end": 5.48
+    },
+    {
+      "text": "Глаз",
+      "type": "word",
+      "start": 5.55,
+      "end": 5.828
+    },
+    {
+      "text": "заполнен",
+      "type": "word",
+      "start": 5.886,
+      "end": 6.304
+    },
+    {
+      "text": "прозрачным",
+      "type": "word",
+      "start": 6.362,
+      "end": 6.908
+    },
+    {
+      "text": "гелем.",
+      "type": "word",
+      "start": 6.966,
+      "end": 7.361
+    },
+    {
+      "text": "С",
+      "type": "word",
+      "start": 7.535,
+      "end": 7.605
+    },
+    {
+      "text": "годами",
+      "type": "word",
+      "start": 7.674,
+      "end": 7.976
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 8.011,
+      "end": 8.139
+    },
+    {
+      "text": "волокна",
+      "type": "word",
+      "start": 8.185,
+      "end": 8.603
+    },
+    {
+      "text": "слипаются",
+      "type": "word",
+      "start": 8.661,
+      "end": 9.183
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 9.207,
+      "end": 9.242
+    },
+    {
+      "text": "комочки.",
+      "type": "word",
+      "start": 9.288,
+      "end": 9.822
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 10.031,
+      "end": 10.321
+    },
+    {
+      "text": "падает",
+      "type": "word",
+      "start": 10.379,
+      "end": 10.693
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 10.739,
+      "end": 10.797
+    },
+    {
+      "text": "них,",
+      "type": "word",
+      "start": 10.844,
+      "end": 11.099
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 11.273,
+      "end": 11.32
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 11.378,
+      "end": 11.424
+    },
+    {
+      "text": "сетчатке",
+      "type": "word",
+      "start": 11.459,
+      "end": 11.854
+    },
+    {
+      "text": "появляется",
+      "type": "word",
+      "start": 11.889,
+      "end": 12.318
+    },
+    {
+      "text": "тень.",
+      "type": "word",
+      "start": 12.365,
+      "end": 12.701
+    },
+    {
+      "text": "Её",
+      "type": "word",
+      "start": 12.876,
+      "end": 13.027
+    },
+    {
+      "text": "ты",
+      "type": "word",
+      "start": 13.073,
+      "end": 13.154
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 13.189,
+      "end": 13.212
+    },
+    {
+      "text": "видишь.",
+      "type": "word",
+      "start": 13.259,
+      "end": 13.7
+    },
+    {
+      "text": "Попробуй",
+      "type": "word",
+      "start": 13.781,
+      "end": 14.176
+    },
+    {
+      "text": "посмотреть",
+      "type": "word",
+      "start": 14.222,
+      "end": 14.629
+    },
+    {
+      "text": "прямо",
+      "type": "word",
+      "start": 14.664,
+      "end": 14.884
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 14.907,
+      "end": 14.965
+    },
+    {
+      "text": "червячка,",
+      "type": "word",
+      "start": 15.012,
+      "end": 15.546
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 15.592,
+      "end": 15.65
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 15.72,
+      "end": 15.813
+    },
+    {
+      "text": "удирает!",
+      "type": "word",
+      "start": 15.871,
+      "end": 16.44
+    },
+    {
+      "text": "Гель",
+      "type": "word",
+      "start": 16.614,
+      "end": 16.881
+    },
+    {
+      "text": "качается",
+      "type": "word",
+      "start": 16.916,
+      "end": 17.357
+    },
+    {
+      "text": "вслед",
+      "type": "word",
+      "start": 17.38,
+      "end": 17.636
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 17.682,
+      "end": 17.74
+    },
+    {
+      "text": "глазом.",
+      "type": "word",
+      "start": 17.775,
+      "end": 18.228
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 18.309,
+      "end": 18.379
+    },
+    {
+      "text": "теперь",
+      "type": "word",
+      "start": 18.425,
+      "end": 18.657
+    },
+    {
+      "text": "поворот.",
+      "type": "word",
+      "start": 18.681,
+      "end": 19.099
+    },
+    {
+      "text": "Взгляни",
+      "type": "word",
+      "start": 19.122,
+      "end": 19.516
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 19.551,
+      "end": 19.609
+    },
+    {
+      "text": "голубое",
+      "type": "word",
+      "start": 19.656,
+      "end": 20.027
+    },
+    {
+      "text": "небо,",
+      "type": "word",
+      "start": 20.062,
+      "end": 20.318
+    },
+    {
+      "text": "только",
+      "type": "word",
+      "start": 20.352,
+      "end": 20.608
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 20.643,
+      "end": 20.701
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 20.747,
+      "end": 20.817
+    },
+    {
+      "text": "солнце.",
+      "type": "word",
+      "start": 20.863,
+      "end": 21.328
+    },
+    {
+      "text": "Заметил",
+      "type": "word",
+      "start": 21.502,
+      "end": 21.897
+    },
+    {
+      "text": "быстрые",
+      "type": "word",
+      "start": 21.966,
+      "end": 22.338
+    },
+    {
+      "text": "светлые",
+      "type": "word",
+      "start": 22.373,
+      "end": 22.744
+    },
+    {
+      "text": "точки?",
+      "type": "word",
+      "start": 22.779,
+      "end": 23.255
+    },
+    {
+      "text": "Это",
+      "type": "word",
+      "start": 23.429,
+      "end": 23.603
+    },
+    {
+      "text": "уже",
+      "type": "word",
+      "start": 23.638,
+      "end": 23.777
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 23.812,
+      "end": 23.87
+    },
+    {
+      "text": "комочки.",
+      "type": "word",
+      "start": 23.917,
+      "end": 24.451
+    },
+    {
+      "text": "Это",
+      "type": "word",
+      "start": 24.602,
+      "end": 24.799
+    },
+    {
+      "text": "твои",
+      "type": "word",
+      "start": 24.834,
+      "end": 25.066
+    },
+    {
+      "text": "белые",
+      "type": "word",
+      "start": 25.124,
+      "end": 25.414
+    },
+    {
+      "text": "кровяные",
+      "type": "word",
+      "start": 25.449,
+      "end": 25.856
+    },
+    {
+      "text": "клетки.",
+      "type": "word",
+      "start": 25.902,
+      "end": 26.401
+    },
+    {
+      "text": "Они",
+      "type": "word",
+      "start": 26.517,
+      "end": 26.749
+    },
+    {
+      "text": "бегут",
+      "type": "word",
+      "start": 26.796,
+      "end": 27.04
+    },
+    {
+      "text": "по",
+      "type": "word",
+      "start": 27.086,
+      "end": 27.144
+    },
+    {
+      "text": "сосудам",
+      "type": "word",
+      "start": 27.191,
+      "end": 27.585
+    },
+    {
+      "text": "перед",
+      "type": "word",
+      "start": 27.632,
+      "end": 27.841
+    },
+    {
+      "text": "самой",
+      "type": "word",
+      "start": 27.876,
+      "end": 28.131
+    },
+    {
+      "text": "сетчаткой.",
+      "type": "word",
+      "start": 28.178,
+      "end": 28.874
+    },
+    {
+      "text": "Красные",
+      "type": "word",
+      "start": 29.083,
+      "end": 29.478
+    },
+    {
+      "text": "клетки",
+      "type": "word",
+      "start": 29.513,
+      "end": 29.849
+    },
+    {
+      "text": "синий",
+      "type": "word",
+      "start": 29.896,
+      "end": 30.14
+    },
+    {
+      "text": "свет",
+      "type": "word",
+      "start": 30.174,
+      "end": 30.372
+    },
+    {
+      "text": "поглощают,",
+      "type": "word",
+      "start": 30.407,
+      "end": 31.138
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 31.208,
+      "end": 31.277
+    },
+    {
+      "text": "белые",
+      "type": "word",
+      "start": 31.347,
+      "end": 31.661
+    },
+    {
+      "text": "пропускают.",
+      "type": "word",
+      "start": 31.707,
+      "end": 32.462
+    },
+    {
+      "text": "Ты",
+      "type": "word",
+      "start": 32.578,
+      "end": 32.694
+    },
+    {
+      "text": "буквально",
+      "type": "word",
+      "start": 32.74,
+      "end": 33.1
+    },
+    {
+      "text": "видишь,",
+      "type": "word",
+      "start": 33.147,
+      "end": 33.425
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 33.448,
+      "end": 33.576
+    },
+    {
+      "text": "внутри",
+      "type": "word",
+      "start": 33.646,
+      "end": 33.994
+    },
+    {
+      "text": "тебя",
+      "type": "word",
+      "start": 34.041,
+      "end": 34.284
+    },
+    {
+      "text": "течёт",
+      "type": "word",
+      "start": 34.331,
+      "end": 34.621
+    },
+    {
+      "text": "кровь!",
+      "type": "word",
+      "start": 34.679,
+      "end": 35.085
+    },
+    {
+      "text": "Но",
+      "type": "word",
+      "start": 35.294,
+      "end": 35.422
+    },
+    {
+      "text": "если",
+      "type": "word",
+      "start": 35.469,
+      "end": 35.701
+    },
+    {
+      "text": "червячков",
+      "type": "word",
+      "start": 35.759,
+      "end": 36.281
+    },
+    {
+      "text": "вдруг",
+      "type": "word",
+      "start": 36.339,
+      "end": 36.572
+    },
+    {
+      "text": "стало",
+      "type": "word",
+      "start": 36.618,
+      "end": 36.862
+    },
+    {
+      "text": "много",
+      "type": "word",
+      "start": 36.908,
+      "end": 37.291
+    },
+    {
+      "text": "или",
+      "type": "word",
+      "start": 37.373,
+      "end": 37.57
+    },
+    {
+      "text": "появились",
+      "type": "word",
+      "start": 37.628,
+      "end": 38.116
+    },
+    {
+      "text": "вспышки,",
+      "type": "word",
+      "start": 38.197,
+      "end": 38.917
+    },
+    {
+      "text": "срочно",
+      "type": "word",
+      "start": 39.068,
+      "end": 39.509
+    },
+    {
+      "text": "к",
+      "type": "word",
+      "start": 39.555,
+      "end": 39.579
+    },
+    {
+      "text": "врачу.",
+      "type": "word",
+      "start": 39.648,
+      "end": 40.171
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 40.298,
+      "end": 40.368
+    },
+    {
+      "text": "ты",
+      "type": "word",
+      "start": 40.438,
+      "end": 40.507
+    },
+    {
+      "text": "видел",
+      "type": "word",
+      "start": 40.542,
+      "end": 40.774
+    },
+    {
+      "text": "своих?",
+      "type": "word",
+      "start": 40.821,
+      "end": 41.274
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 41.39,
+      "end": 41.645
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 41.68,
+      "end": 41.703
+    },
+    {
+      "text": "комментариях.",
+      "type": "word",
+      "start": 41.761,
+      "end": 42.678
+    }
+  ]
+}
