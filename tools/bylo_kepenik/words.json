@@ -1,0 +1,616 @@
+{
+ "words": [
+  {
+   "text": "А",
+   "type": "word",
+   "start": 0,
+   "end": 0.093
+  },
+  {
+   "text": "вы",
+   "type": "word",
+   "start": 0.139,
+   "end": 0.197
+  },
+  {
+   "text": "знали,",
+   "type": "word",
+   "start": 0.221,
+   "end": 0.418
+  },
+  {
+   "text": "что",
+   "type": "word",
+   "start": 0.441,
+   "end": 0.546
+  },
+  {
+   "text": "однажды",
+   "type": "word",
+   "start": 0.592,
+   "end": 0.929
+  },
+  {
+   "text": "сапожник",
+   "type": "word",
+   "start": 0.964,
+   "end": 1.382
+  },
+  {
+   "text": "ограбил",
+   "type": "word",
+   "start": 1.416,
+   "end": 1.707
+  },
+  {
+   "text": "ратушу,",
+   "type": "word",
+   "start": 1.776,
+   "end": 2.241
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 2.334,
+   "end": 2.392
+  },
+  {
+   "text": "помогали",
+   "type": "word",
+   "start": 2.438,
+   "end": 2.81
+  },
+  {
+   "text": "ему",
+   "type": "word",
+   "start": 2.833,
+   "end": 2.961
+  },
+  {
+   "text": "настоящие",
+   "type": "word",
+   "start": 2.995,
+   "end": 3.437
+  },
+  {
+   "text": "солдаты?",
+   "type": "word",
+   "start": 3.483,
+   "end": 3.947
+  },
+  {
+   "text": "Нет?",
+   "type": "word",
+   "start": 3.982,
+   "end": 4.331
+  },
+  {
+   "text": "Тогда",
+   "type": "word",
+   "start": 4.54,
+   "end": 4.748
+  },
+  {
+   "text": "слушайте.",
+   "type": "word",
+   "start": 4.783,
+   "end": 5.236
+  },
+  {
+   "text": "Германия,",
+   "type": "word",
+   "start": 5.294,
+   "end": 5.909
+  },
+  {
+   "text": "тысяча",
+   "type": "word",
+   "start": 6.037,
+   "end": 6.374
+  },
+  {
+   "text": "девятьсот",
+   "type": "word",
+   "start": 6.397,
+   "end": 6.734
+  },
+  {
+   "text": "шестой",
+   "type": "word",
+   "start": 6.792,
+   "end": 7.07
+  },
+  {
+   "text": "год.",
+   "type": "word",
+   "start": 7.117,
+   "end": 7.43
+  },
+  {
+   "text": "Бывший",
+   "type": "word",
+   "start": 7.605,
+   "end": 7.906
+  },
+  {
+   "text": "заключённый",
+   "type": "word",
+   "start": 7.941,
+   "end": 8.417
+  },
+  {
+   "text": "Вильгельм",
+   "type": "word",
+   "start": 8.452,
+   "end": 8.812
+  },
+  {
+   "text": "Фойгт",
+   "type": "word",
+   "start": 8.858,
+   "end": 9.102
+  },
+  {
+   "text": "покупает",
+   "type": "word",
+   "start": 9.149,
+   "end": 9.532
+  },
+  {
+   "text": "поношенный",
+   "type": "word",
+   "start": 9.578,
+   "end": 10.008
+  },
+  {
+   "text": "мундир",
+   "type": "word",
+   "start": 10.031,
+   "end": 10.321
+  },
+  {
+   "text": "капитана.",
+   "type": "word",
+   "start": 10.368,
+   "end": 10.937
+  },
+  {
+   "text": "Выходит",
+   "type": "word",
+   "start": 11.053,
+   "end": 11.389
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 11.436,
+   "end": 11.482
+  },
+  {
+   "text": "улицу",
+   "type": "word",
+   "start": 11.54,
+   "end": 11.842
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 11.912,
+   "end": 11.947
+  },
+  {
+   "text": "командует",
+   "type": "word",
+   "start": 12.005,
+   "end": 12.388
+  },
+  {
+   "text": "солдатам:",
+   "type": "word",
+   "start": 12.423,
+   "end": 12.875
+  },
+  {
+   "text": "«За",
+   "type": "word",
+   "start": 12.922,
+   "end": 13.154
+  },
+  {
+   "text": "мной!»",
+   "type": "word",
+   "start": 13.177,
+   "end": 13.526
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 13.642,
+   "end": 13.7
+  },
+  {
+   "text": "они",
+   "type": "word",
+   "start": 13.746,
+   "end": 13.897
+  },
+  {
+   "text": "идут!",
+   "type": "word",
+   "start": 13.92,
+   "end": 14.292
+  },
+  {
+   "text": "На",
+   "type": "word",
+   "start": 14.42,
+   "end": 14.524
+  },
+  {
+   "text": "поезде",
+   "type": "word",
+   "start": 14.57,
+   "end": 14.884
+  },
+  {
+   "text": "он",
+   "type": "word",
+   "start": 14.919,
+   "end": 14.977
+  },
+  {
+   "text": "везёт",
+   "type": "word",
+   "start": 15.023,
+   "end": 15.279
+  },
+  {
+   "text": "их",
+   "type": "word",
+   "start": 15.314,
+   "end": 15.372
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 15.43,
+   "end": 15.453
+  },
+  {
+   "text": "городок",
+   "type": "word",
+   "start": 15.511,
+   "end": 15.836
+  },
+  {
+   "text": "Кёпеник,",
+   "type": "word",
+   "start": 15.952,
+   "end": 16.405
+  },
+  {
+   "text": "занимает",
+   "type": "word",
+   "start": 16.475,
+   "end": 16.881
+  },
+  {
+   "text": "ратушу",
+   "type": "word",
+   "start": 16.951,
+   "end": 17.38
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 17.554,
+   "end": 17.647
+  },
+  {
+   "text": "арестовывает",
+   "type": "word",
+   "start": 17.694,
+   "end": 18.251
+  },
+  {
+   "text": "бургомистра.",
+   "type": "word",
+   "start": 18.309,
+   "end": 18.924
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 19.04,
+   "end": 19.098
+  },
+  {
+   "text": "полиция?",
+   "type": "word",
+   "start": 19.168,
+   "end": 19.679
+  },
+  {
+   "text": "Следит",
+   "type": "word",
+   "start": 19.772,
+   "end": 20.062
+  },
+  {
+   "text": "за",
+   "type": "word",
+   "start": 20.097,
+   "end": 20.155
+  },
+  {
+   "text": "порядком!",
+   "type": "word",
+   "start": 20.19,
+   "end": 20.666
+  },
+  {
+   "text": "Фойгт",
+   "type": "word",
+   "start": 20.712,
+   "end": 21.037
+  },
+  {
+   "text": "забирает",
+   "type": "word",
+   "start": 21.153,
+   "end": 21.513
+  },
+  {
+   "text": "всю",
+   "type": "word",
+   "start": 21.548,
+   "end": 21.711
+  },
+  {
+   "text": "кассу",
+   "type": "word",
+   "start": 21.769,
+   "end": 22.071
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 22.152,
+   "end": 22.21
+  },
+  {
+   "text": "оставляет",
+   "type": "word",
+   "start": 22.245,
+   "end": 22.628
+  },
+  {
+   "text": "расписку.",
+   "type": "word",
+   "start": 22.674,
+   "end": 23.232
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 23.301,
+   "end": 23.336
+  },
+  {
+   "text": "знаете,",
+   "type": "word",
+   "start": 23.382,
+   "end": 23.661
+  },
+  {
+   "text": "чьим",
+   "type": "word",
+   "start": 23.684,
+   "end": 23.847
+  },
+  {
+   "text": "именем",
+   "type": "word",
+   "start": 23.917,
+   "end": 24.172
+  },
+  {
+   "text": "подписался?",
+   "type": "word",
+   "start": 24.207,
+   "end": 24.869
+  },
+  {
+   "text": "Начальника",
+   "type": "word",
+   "start": 25.043,
+   "end": 25.507
+  },
+  {
+   "text": "своей",
+   "type": "word",
+   "start": 25.53,
+   "end": 25.705
+  },
+  {
+   "text": "тюрьмы!",
+   "type": "word",
+   "start": 25.739,
+   "end": 26.099
+  },
+  {
+   "text": "Солдатам",
+   "type": "word",
+   "start": 26.308,
+   "end": 26.726
+  },
+  {
+   "text": "велит",
+   "type": "word",
+   "start": 26.773,
+   "end": 26.958
+  },
+  {
+   "text": "ещё",
+   "type": "word",
+   "start": 26.993,
+   "end": 27.109
+  },
+  {
+   "text": "полчаса",
+   "type": "word",
+   "start": 27.156,
+   "end": 27.469
+  },
+  {
+   "text": "стоять",
+   "type": "word",
+   "start": 27.504,
+   "end": 27.771
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 27.806,
+   "end": 27.852
+  },
+  {
+   "text": "посту,",
+   "type": "word",
+   "start": 27.887,
+   "end": 28.282
+  },
+  {
+   "text": "а",
+   "type": "word",
+   "start": 28.398,
+   "end": 28.468
+  },
+  {
+   "text": "сам",
+   "type": "word",
+   "start": 28.503,
+   "end": 28.654
+  },
+  {
+   "text": "переодевается",
+   "type": "word",
+   "start": 28.688,
+   "end": 29.199
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 29.257,
+   "end": 29.28
+  },
+  {
+   "text": "исчезает.",
+   "type": "word",
+   "start": 29.327,
+   "end": 29.873
+  },
+  {
+   "text": "Через",
+   "type": "word",
+   "start": 29.989,
+   "end": 30.209
+  },
+  {
+   "text": "десять",
+   "type": "word",
+   "start": 30.244,
+   "end": 30.511
+  },
+  {
+   "text": "дней",
+   "type": "word",
+   "start": 30.558,
+   "end": 30.767
+  },
+  {
+   "text": "его",
+   "type": "word",
+   "start": 30.825,
+   "end": 30.987
+  },
+  {
+   "text": "поймали.",
+   "type": "word",
+   "start": 31.022,
+   "end": 31.475
+  },
+  {
+   "text": "Но",
+   "type": "word",
+   "start": 31.568,
+   "end": 31.684
+  },
+  {
+   "text": "хохотала",
+   "type": "word",
+   "start": 31.742,
+   "end": 32.16
+  },
+  {
+   "text": "вся",
+   "type": "word",
+   "start": 32.183,
+   "end": 32.299
+  },
+  {
+   "text": "страна,",
+   "type": "word",
+   "start": 32.322,
+   "end": 32.647
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 32.694,
+   "end": 32.729
+  },
+  {
+   "text": "кайзер",
+   "type": "word",
+   "start": 32.798,
+   "end": 33.065
+  },
+  {
+   "text": "его",
+   "type": "word",
+   "start": 33.112,
+   "end": 33.228
+  },
+  {
+   "text": "помиловал.",
+   "type": "word",
+   "start": 33.263,
+   "end": 33.762
+  },
+  {
+   "text": "Вот",
+   "type": "word",
+   "start": 33.797,
+   "end": 33.959
+  },
+  {
+   "text": "такое",
+   "type": "word",
+   "start": 33.994,
+   "end": 34.215
+  },
+  {
+   "text": "было",
+   "type": "word",
+   "start": 34.25,
+   "end": 34.389
+  },
+  {
+   "text": "дело.",
+   "type": "word",
+   "start": 34.424,
+   "end": 34.876
+  }
+ ]
+}
