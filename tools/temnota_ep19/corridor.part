@@ -1,0 +1,62 @@
+# ---------- corridor ----------
+CFLOOR = 1350
+
+def draw_corridor(ctx, door_x=None):
+    setc(ctx, hexc('#4f5550')); ctx.rectangle(-600, -400, 4800, CFLOOR + 400); ctx.fill()
+    setc(ctx, hexc('#3d4a47')); ctx.rectangle(-600, CFLOOR - 420, 4800, 420); ctx.fill()
+    setc(ctx, hexc('#323d3a')); ctx.rectangle(-600, CFLOOR - 426, 4800, 12); ctx.fill()
+    for (x, y, r, a) in STAINS:
+        setc(ctx, (0, 0, 0, a)); ellipse(ctx, x*2 - 300, y*0.7, r, r*0.7); ctx.fill()
+    # dead ceiling lamps
+    for x in range(-400, 4200, 520):
+        setc(ctx, hexc('#2a2d30')); rrect(ctx, x, 140, 240, 34, 8); ctx.fill()
+        setc(ctx, hexc('#3b3f44')); rrect(ctx, x + 12, 170, 216, 14, 5); ctx.fill()
+    # black windows (no sun) and lockers
+    for x in range(-300, 4200, 1040):
+        setc(ctx, hexc('#2e3134')); ctx.rectangle(x - 14, 330, 368, 418); ctx.fill()
+        setc(ctx, hexc('#07080a')); ctx.rectangle(x, 344, 340, 390); ctx.fill()
+        setc(ctx, hexc('#2e3134')); ctx.rectangle(x + 163, 344, 14, 390); ctx.fill(); ctx.rectangle(x, 530, 340, 12); ctx.fill()
+    for x0 in range(260, 4200, 1040):
+        for i in range(5):
+            xx = x0 + i*92
+            setc(ctx, hexc('#4a5a6e')); rrect(ctx, xx, CFLOOR - 560, 86, 560, 4); ctx.fill()
+            setc(ctx, hexc('#3b495a'))
+            for j in range(4): ctx.rectangle(xx + 20, CFLOOR - 530 + j*16, 46, 7); ctx.fill()
+            setc(ctx, hexc('#8a8f96')); rrect(ctx, xx + 66, CFLOOR - 330, 10, 50, 3); ctx.fill()
+    # floor
+    setc(ctx, hexc('#5c5349')); ctx.rectangle(-600, CFLOOR, 4800, 1400); ctx.fill()
+    setc(ctx, hexc('#4b443c')); ctx.set_line_width(4)
+    for i in range(-12, 50):
+        ctx.move_to(i*120, CFLOOR); ctx.line_to(i*120 + (i*120 - 540)*0.8, CFLOOR + 1200); ctx.stroke()
+    for j in range(1, 8):
+        yy = CFLOOR + (j**1.6)*24
+        ctx.move_to(-600, yy); ctx.line_to(4200, yy); ctx.stroke()
+    setc(ctx, (0, 0, 0, 0.35)); ctx.rectangle(-600, CFLOOR, 4800, 14); ctx.fill()
+
+
+GYM_X = 2900        # centre of the gym double door (corridor coordinates)
+
+def gym_doors(ctx, opn=0.0, rattle=0.0, t=0.0):
+    x0, x1, top = GYM_X - 300, GYM_X + 300, CFLOOR - 860
+    setc(ctx, hexc('#2c2824')); ctx.rectangle(x0 - 40, top - 40, x1 - x0 + 80, CFLOOR - top + 40); ctx.fill()
+    setc(ctx, hexc('#020203')); ctx.rectangle(x0, top, x1 - x0, CFLOOR - top); ctx.fill()
+    # sign
+    setc(ctx, hexc('#1d3a66')); rrect(ctx, GYM_X - 260, top - 190, 520, 110, 12); ctx.fill()
+    setc(ctx, hexc('#e8e6df')); ctx.select_font_face('DejaVu Sans', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(76); ext = ctx.text_extents('СПОРТЗАЛ')
+    ctx.move_to(GYM_X - ext.width/2 - ext.x_bearing, top - 135 - ext.height/2 - ext.y_bearing); ctx.show_text('СПОРТЗАЛ')
+    for side in (-1, 1):
+        w = 300*(1 - (0.75*opn if side == 1 else 0))
+        jit = math.sin(t*60)*4*rattle*side
+        lx = x0 if side == -1 else x1 - w
+        ctx.save(); ctx.translate(jit, 0)
+        setc(ctx, hexc('#7a3b2a')); ctx.rectangle(lx + 4, top + 4, w - 8, CFLOOR - top - 4); ctx.fill()
+        setc(ctx, hexc('#6a3323')); ctx.rectangle(lx + 30, top + 360, w - 60, 400); ctx.fill()
+        if w > 120:
+            cxw = lx + w/2
+            setc(ctx, hexc('#9aa0a6')); circle(ctx, cxw, top + 200, 74); ctx.fill()
+            setc(ctx, hexc('#030304')); circle(ctx, cxw, top + 200, 60); ctx.fill()
+            setc(ctx, hexc('#b0b4b8')); rrect(ctx, lx + 40, top + 430, w - 80, 26, 10); ctx.fill()
+        ctx.restore()
+
+
