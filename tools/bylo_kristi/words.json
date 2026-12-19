@@ -1,0 +1,628 @@
+{
+ "words": [
+  {
+   "text": "А",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "text": "вы",
+   "type": "word",
+   "start": 0.151,
+   "end": 0.197
+  },
+  {
+   "text": "знали,",
+   "type": "word",
+   "start": 0.232,
+   "end": 0.488
+  },
+  {
+   "text": "что",
+   "type": "word",
+   "start": 0.511,
+   "end": 0.627
+  },
+  {
+   "text": "однажды",
+   "type": "word",
+   "start": 0.662,
+   "end": 1.01
+  },
+  {
+   "text": "королева",
+   "type": "word",
+   "start": 1.057,
+   "end": 1.393
+  },
+  {
+   "text": "детективов",
+   "type": "word",
+   "start": 1.428,
+   "end": 1.927
+  },
+  {
+   "text": "сама",
+   "type": "word",
+   "start": 1.974,
+   "end": 2.206
+  },
+  {
+   "text": "пропала",
+   "type": "word",
+   "start": 2.252,
+   "end": 2.612
+  },
+  {
+   "text": "без",
+   "type": "word",
+   "start": 2.647,
+   "end": 2.798
+  },
+  {
+   "text": "вести?",
+   "type": "word",
+   "start": 2.856,
+   "end": 3.367
+  },
+  {
+   "text": "Нет?",
+   "type": "word",
+   "start": 3.495,
+   "end": 3.913
+  },
+  {
+   "text": "Тогда",
+   "type": "word",
+   "start": 4.04,
+   "end": 4.284
+  },
+  {
+   "text": "слушайте.",
+   "type": "word",
+   "start": 4.319,
+   "end": 4.876
+  },
+  {
+   "text": "Англия,",
+   "type": "word",
+   "start": 5.085,
+   "end": 5.573
+  },
+  {
+   "text": "ровно",
+   "type": "word",
+   "start": 5.689,
+   "end": 5.944
+  },
+  {
+   "text": "сто",
+   "type": "word",
+   "start": 5.968,
+   "end": 6.072
+  },
+  {
+   "text": "лет",
+   "type": "word",
+   "start": 6.118,
+   "end": 6.246
+  },
+  {
+   "text": "назад.",
+   "type": "word",
+   "start": 6.293,
+   "end": 6.745
+  },
+  {
+   "text": "У",
+   "type": "word",
+   "start": 6.815,
+   "end": 6.885
+  },
+  {
+   "text": "дороги",
+   "type": "word",
+   "start": 6.954,
+   "end": 7.256
+  },
+  {
+   "text": "находят",
+   "type": "word",
+   "start": 7.291,
+   "end": 7.616
+  },
+  {
+   "text": "пустую",
+   "type": "word",
+   "start": 7.663,
+   "end": 8.011
+  },
+  {
+   "text": "машину:",
+   "type": "word",
+   "start": 8.057,
+   "end": 8.638
+  },
+  {
+   "text": "фары",
+   "type": "word",
+   "start": 8.789,
+   "end": 9.079
+  },
+  {
+   "text": "горят,",
+   "type": "word",
+   "start": 9.125,
+   "end": 9.497
+  },
+  {
+   "text": "внутри",
+   "type": "word",
+   "start": 9.555,
+   "end": 9.927
+  },
+  {
+   "text": "шуба",
+   "type": "word",
+   "start": 9.996,
+   "end": 10.321
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 10.437,
+   "end": 10.495
+  },
+  {
+   "text": "чемодан.",
+   "type": "word",
+   "start": 10.565,
+   "end": 11.18
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 11.308,
+   "end": 11.366
+  },
+  {
+   "text": "хозяйки,",
+   "type": "word",
+   "start": 11.447,
+   "end": 12.063
+  },
+  {
+   "text": "Агаты",
+   "type": "word",
+   "start": 12.214,
+   "end": 12.597
+  },
+  {
+   "text": "Кристи,",
+   "type": "word",
+   "start": 12.643,
+   "end": 13.189
+  },
+  {
+   "text": "нигде",
+   "type": "word",
+   "start": 13.34,
+   "end": 13.665
+  },
+  {
+   "text": "нет!",
+   "type": "word",
+   "start": 13.735,
+   "end": 14.095
+  },
+  {
+   "text": "Её",
+   "type": "word",
+   "start": 14.245,
+   "end": 14.466
+  },
+  {
+   "text": "ищут",
+   "type": "word",
+   "start": 14.582,
+   "end": 14.873
+  },
+  {
+   "text": "тысячи",
+   "type": "word",
+   "start": 14.919,
+   "end": 15.279
+  },
+  {
+   "text": "людей.",
+   "type": "word",
+   "start": 15.314,
+   "end": 15.755
+  },
+  {
+   "text": "Сам",
+   "type": "word",
+   "start": 15.906,
+   "end": 16.162
+  },
+  {
+   "text": "автор",
+   "type": "word",
+   "start": 16.243,
+   "end": 16.51
+  },
+  {
+   "text": "Шерлока",
+   "type": "word",
+   "start": 16.579,
+   "end": 16.963
+  },
+  {
+   "text": "Холмса",
+   "type": "word",
+   "start": 17.009,
+   "end": 17.369
+  },
+  {
+   "text": "несёт",
+   "type": "word",
+   "start": 17.415,
+   "end": 17.717
+  },
+  {
+   "text": "её",
+   "type": "word",
+   "start": 17.775,
+   "end": 17.822
+  },
+  {
+   "text": "перчатку",
+   "type": "word",
+   "start": 17.88,
+   "end": 18.321
+  },
+  {
+   "text": "медиуму!",
+   "type": "word",
+   "start": 18.379,
+   "end": 18.878
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 18.913,
+   "end": 18.948
+  },
+  {
+   "text": "знаете,",
+   "type": "word",
+   "start": 18.994,
+   "end": 19.285
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 19.308,
+   "end": 19.354
+  },
+  {
+   "text": "кого",
+   "type": "word",
+   "start": 19.401,
+   "end": 19.54
+  },
+  {
+   "text": "все",
+   "type": "word",
+   "start": 19.575,
+   "end": 19.703
+  },
+  {
+   "text": "думают?",
+   "type": "word",
+   "start": 19.749,
+   "end": 20.155
+  },
+  {
+   "text": "На",
+   "type": "word",
+   "start": 20.283,
+   "end": 20.411
+  },
+  {
+   "text": "мужа:",
+   "type": "word",
+   "start": 20.469,
+   "end": 20.852
+  },
+  {
+   "text": "он",
+   "type": "word",
+   "start": 20.933,
+   "end": 21.084
+  },
+  {
+   "text": "как",
+   "type": "word",
+   "start": 21.131,
+   "end": 21.235
+  },
+  {
+   "text": "раз",
+   "type": "word",
+   "start": 21.293,
+   "end": 21.409
+  },
+  {
+   "text": "уходил",
+   "type": "word",
+   "start": 21.467,
+   "end": 21.781
+  },
+  {
+   "text": "к",
+   "type": "word",
+   "start": 21.839,
+   "end": 21.862
+  },
+  {
+   "text": "любовнице.",
+   "type": "word",
+   "start": 21.908,
+   "end": 22.686
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 22.756,
+   "end": 22.802
+  },
+  {
+   "text": "через",
+   "type": "word",
+   "start": 22.884,
+   "end": 23.116
+  },
+  {
+   "text": "одиннадцать",
+   "type": "word",
+   "start": 23.174,
+   "end": 23.662
+  },
+  {
+   "text": "дней",
+   "type": "word",
+   "start": 23.696,
+   "end": 23.94
+  },
+  {
+   "text": "Агату",
+   "type": "word",
+   "start": 24.021,
+   "end": 24.381
+  },
+  {
+   "text": "находят",
+   "type": "word",
+   "start": 24.428,
+   "end": 24.776
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 24.823,
+   "end": 24.846
+  },
+  {
+   "text": "отеле.",
+   "type": "word",
+   "start": 24.904,
+   "end": 25.357
+  },
+  {
+   "text": "Она",
+   "type": "word",
+   "start": 25.508,
+   "end": 25.717
+  },
+  {
+   "text": "спокойно",
+   "type": "word",
+   "start": 25.751,
+   "end": 26.158
+  },
+  {
+   "text": "читает",
+   "type": "word",
+   "start": 26.204,
+   "end": 26.494
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 26.541,
+   "end": 26.564
+  },
+  {
+   "text": "газете",
+   "type": "word",
+   "start": 26.622,
+   "end": 26.97
+  },
+  {
+   "text": "о",
+   "type": "word",
+   "start": 27.005,
+   "end": 27.04
+  },
+  {
+   "text": "собственном",
+   "type": "word",
+   "start": 27.063,
+   "end": 27.527
+  },
+  {
+   "text": "исчезновении!",
+   "type": "word",
+   "start": 27.585,
+   "end": 28.363
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 28.514,
+   "end": 28.572
+  },
+  {
+   "text": "под",
+   "type": "word",
+   "start": 28.642,
+   "end": 28.746
+  },
+  {
+   "text": "какой",
+   "type": "word",
+   "start": 28.793,
+   "end": 29.025
+  },
+  {
+   "text": "фамилией",
+   "type": "word",
+   "start": 29.071,
+   "end": 29.466
+  },
+  {
+   "text": "она",
+   "type": "word",
+   "start": 29.524,
+   "end": 29.698
+  },
+  {
+   "text": "там",
+   "type": "word",
+   "start": 29.745,
+   "end": 29.849
+  },
+  {
+   "text": "жила?",
+   "type": "word",
+   "start": 29.907,
+   "end": 30.232
+  },
+  {
+   "text": "Под",
+   "type": "word",
+   "start": 30.383,
+   "end": 30.534
+  },
+  {
+   "text": "фамилией",
+   "type": "word",
+   "start": 30.592,
+   "end": 30.941
+  },
+  {
+   "text": "той",
+   "type": "word",
+   "start": 30.999,
+   "end": 31.126
+  },
+  {
+   "text": "самой",
+   "type": "word",
+   "start": 31.173,
+   "end": 31.405
+  },
+  {
+   "text": "любовницы!",
+   "type": "word",
+   "start": 31.44,
+   "end": 32.113
+  },
+  {
+   "text": "Сама",
+   "type": "word",
+   "start": 32.287,
+   "end": 32.566
+  },
+  {
+   "text": "Агата",
+   "type": "word",
+   "start": 32.612,
+   "end": 32.972
+  },
+  {
+   "text": "сказала,",
+   "type": "word",
+   "start": 32.996,
+   "end": 33.355
+  },
+  {
+   "text": "что",
+   "type": "word",
+   "start": 33.379,
+   "end": 33.483
+  },
+  {
+   "text": "потеряла",
+   "type": "word",
+   "start": 33.53,
+   "end": 33.924
+  },
+  {
+   "text": "память.",
+   "type": "word",
+   "start": 33.982,
+   "end": 34.4
+  },
+  {
+   "text": "Но",
+   "type": "word",
+   "start": 34.551,
+   "end": 34.644
+  },
+  {
+   "text": "поверили",
+   "type": "word",
+   "start": 34.691,
+   "end": 35.074
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 35.109,
+   "end": 35.167
+  },
+  {
+   "text": "все.",
+   "type": "word",
+   "start": 35.201,
+   "end": 35.55
+  },
+  {
+   "text": "Вот",
+   "type": "word",
+   "start": 35.643,
+   "end": 35.794
+  },
+  {
+   "text": "такое",
+   "type": "word",
+   "start": 35.817,
+   "end": 36.061
+  },
+  {
+   "text": "было",
+   "type": "word",
+   "start": 36.095,
+   "end": 36.27
+  },
+  {
+   "text": "дело.",
+   "type": "word",
+   "start": 36.304,
+   "end": 36.873
+  }
+ ]
+}
