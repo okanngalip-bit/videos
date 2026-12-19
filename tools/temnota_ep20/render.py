@@ -1063,7 +1063,7 @@ def scene4(ctx, t):  # wide: black arms hold two shadows; only Vovan moves, and 
     begin(ctx, zoom=lerp(0.74, 0.86, k), cx=1120, cy=lerp(900, 980, k), shake=0.8, t=t)
     w = math.sin((t - a)*5.5)
     tn = smooth((t - a - 1.9)/0.4)
-    v = (GX['vovan'], FEET + 55, 1, dict(la=(lerp(40 + 10*w, 20, tn), lerp(75 + 18*w, 14, tn)), ra=(lerp(45 - 10*w, 20, tn), lerp(80 - 18*w, 14, tn)),
+    v = (GX['vovan'], FEET + 55, 1, dict(la=(lerp(12 + 8*w, 20, tn), lerp(40 + 14*w, 14, tn)), ra=(lerp(12 - 8*w, 20, tn), lerp(40 - 14*w, 14, tn)),
                                         look=(lerp(math.sin((t - a)*2.6), 0.2, tn), lerp(0, 1, tn)), lean=0.04*w*(1 - tn)))
     lit_gym(ctx, t, vov=v)
     return gym_light(ctx, t)
