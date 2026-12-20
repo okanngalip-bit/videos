@@ -1,0 +1,688 @@
+{
+"words": [
+{
+"text": "А",
+"type": "word",
+"start": 0.0,
+"end": 0.083
+},
+{
+"text": "вы",
+"type": "word",
+"start": 0.146,
+"end": 0.207
+},
+{
+"text": "знали,",
+"type": "word",
+"start": 0.238,
+"end": 0.497
+},
+{
+"text": "что",
+"type": "word",
+"start": 0.518,
+"end": 0.643
+},
+{
+"text": "однажды",
+"type": "word",
+"start": 0.674,
+"end": 1.016
+},
+{
+"text": "лётчик",
+"type": "word",
+"start": 1.068,
+"end": 1.379
+},
+{
+"text": "перелетел",
+"type": "word",
+"start": 1.421,
+"end": 1.846
+},
+{
+"text": "целый",
+"type": "word",
+"start": 1.918,
+"end": 2.188
+},
+{
+"text": "океан...",
+"type": "word",
+"start": 2.249,
+"end": 2.851
+},
+{
+"text": "по",
+"type": "word",
+"start": 2.986,
+"end": 3.121
+},
+{
+"text": "ошибке?",
+"type": "word",
+"start": 3.141,
+"end": 3.69
+},
+{
+"text": "Нет?",
+"type": "word",
+"start": 3.825,
+"end": 4.25
+},
+{
+"text": "Тогда",
+"type": "word",
+"start": 4.499,
+"end": 4.727
+},
+{
+"text": "слушайте.",
+"type": "word",
+"start": 4.758,
+"end": 5.307
+},
+{
+"text": "Тысяча",
+"type": "word",
+"start": 5.442,
+"end": 5.846
+},
+{
+"text": "девятьсот",
+"type": "word",
+"start": 5.887,
+"end": 6.312
+},
+{
+"text": "тридцать",
+"type": "word",
+"start": 6.375,
+"end": 6.769
+},
+{
+"text": "восьмой",
+"type": "word",
+"start": 6.842,
+"end": 7.194
+},
+{
+"text": "год.",
+"type": "word",
+"start": 7.256,
+"end": 7.609
+},
+{
+"text": "Дуглас",
+"type": "word",
+"start": 7.796,
+"end": 8.106
+},
+{
+"text": "Корриган",
+"type": "word",
+"start": 8.179,
+"end": 8.5
+},
+{
+"text": "мечтал",
+"type": "word",
+"start": 8.552,
+"end": 8.853
+},
+{
+"text": "долететь",
+"type": "word",
+"start": 8.915,
+"end": 9.288
+},
+{
+"text": "из",
+"type": "word",
+"start": 9.329,
+"end": 9.392
+},
+{
+"text": "Нью-Йорка",
+"type": "word",
+"start": 9.454,
+"end": 9.838
+},
+{
+"text": "до",
+"type": "word",
+"start": 9.889,
+"end": 9.952
+},
+{
+"text": "Ирландии.",
+"type": "word",
+"start": 9.993,
+"end": 10.615
+},
+{
+"text": "Но",
+"type": "word",
+"start": 10.719,
+"end": 10.832
+},
+{
+"text": "чиновники",
+"type": "word",
+"start": 10.874,
+"end": 11.288
+},
+{
+"text": "запретили:",
+"type": "word",
+"start": 11.33,
+"end": 11.942
+},
+{
+"text": "ваш",
+"type": "word",
+"start": 12.055,
+"end": 12.221
+},
+{
+"text": "самолёт",
+"type": "word",
+"start": 12.273,
+"end": 12.646
+},
+{
+"text": "развалюха!",
+"type": "word",
+"start": 12.885,
+"end": 13.694
+},
+{
+"text": "Ладно,",
+"type": "word",
+"start": 13.829,
+"end": 14.119
+},
+{
+"text": "сказал",
+"type": "word",
+"start": 14.139,
+"end": 14.42
+},
+{
+"text": "лётчик,",
+"type": "word",
+"start": 14.492,
+"end": 14.969
+},
+{
+"text": "тогда",
+"type": "word",
+"start": 15.052,
+"end": 15.228
+},
+{
+"text": "полечу",
+"type": "word",
+"start": 15.259,
+"end": 15.477
+},
+{
+"text": "домой,",
+"type": "word",
+"start": 15.518,
+"end": 15.756
+},
+{
+"text": "в",
+"type": "word",
+"start": 15.778,
+"end": 15.798
+},
+{
+"text": "Калифорнию.",
+"type": "word",
+"start": 15.85,
+"end": 16.388
+},
+{
+"text": "Взлетел,",
+"type": "word",
+"start": 16.462,
+"end": 16.959
+},
+{
+"text": "развернулся",
+"type": "word",
+"start": 17.031,
+"end": 17.571
+},
+{
+"text": "и",
+"type": "word",
+"start": 17.654,
+"end": 17.737
+},
+{
+"text": "исчез",
+"type": "word",
+"start": 17.82,
+"end": 18.203
+},
+{
+"text": "в",
+"type": "word",
+"start": 18.265,
+"end": 18.286
+},
+{
+"text": "облаках.",
+"type": "word",
+"start": 18.328,
+"end": 18.866
+},
+{
+"text": "Над",
+"type": "word",
+"start": 19.115,
+"end": 19.281
+},
+{
+"text": "океаном",
+"type": "word",
+"start": 19.312,
+"end": 19.644
+},
+{
+"text": "потёк",
+"type": "word",
+"start": 19.696,
+"end": 19.976
+},
+{
+"text": "бензин.",
+"type": "word",
+"start": 20.037,
+"end": 20.566
+},
+{
+"text": "Корриган",
+"type": "word",
+"start": 20.753,
+"end": 21.095
+},
+{
+"text": "взял",
+"type": "word",
+"start": 21.126,
+"end": 21.303
+},
+{
+"text": "отвёртку",
+"type": "word",
+"start": 21.354,
+"end": 21.789
+},
+{
+"text": "и",
+"type": "word",
+"start": 21.862,
+"end": 21.904
+},
+{
+"text": "пробил",
+"type": "word",
+"start": 21.976,
+"end": 22.256
+},
+{
+"text": "дыру",
+"type": "word",
+"start": 22.318,
+"end": 22.495
+},
+{
+"text": "в",
+"type": "word",
+"start": 22.546,
+"end": 22.567
+},
+{
+"text": "полу,",
+"type": "word",
+"start": 22.65,
+"end": 22.899
+},
+{
+"text": "чтобы",
+"type": "word",
+"start": 22.929,
+"end": 23.147
+},
+{
+"text": "топливо",
+"type": "word",
+"start": 23.199,
+"end": 23.531
+},
+{
+"text": "вытекало.",
+"type": "word",
+"start": 23.562,
+"end": 24.153
+},
+{
+"text": "Через",
+"type": "word",
+"start": 24.339,
+"end": 24.557
+},
+{
+"text": "двадцать",
+"type": "word",
+"start": 24.578,
+"end": 24.889
+},
+{
+"text": "восемь",
+"type": "word",
+"start": 24.93,
+"end": 25.179
+},
+{
+"text": "часов",
+"type": "word",
+"start": 25.211,
+"end": 25.543
+},
+{
+"text": "он",
+"type": "word",
+"start": 25.615,
+"end": 25.76
+},
+{
+"text": "приземлился.",
+"type": "word",
+"start": 25.812,
+"end": 26.558
+},
+{
+"text": "В",
+"type": "word",
+"start": 26.662,
+"end": 26.735
+},
+{
+"text": "Ирландии!",
+"type": "word",
+"start": 26.787,
+"end": 27.408
+},
+{
+"text": "И",
+"type": "word",
+"start": 27.46,
+"end": 27.522
+},
+{
+"text": "невинно",
+"type": "word",
+"start": 27.605,
+"end": 27.927
+},
+{
+"text": "спросил:",
+"type": "word",
+"start": 27.958,
+"end": 28.424
+},
+{
+"text": "«Я",
+"type": "word",
+"start": 28.445,
+"end": 28.653
+},
+{
+"text": "из",
+"type": "word",
+"start": 28.725,
+"end": 28.787
+},
+{
+"text": "Нью-Йорка.",
+"type": "word",
+"start": 28.839,
+"end": 29.295
+},
+{
+"text": "А",
+"type": "word",
+"start": 29.326,
+"end": 29.388
+},
+{
+"text": "где",
+"type": "word",
+"start": 29.429,
+"end": 29.585
+},
+{
+"text": "это",
+"type": "word",
+"start": 29.637,
+"end": 29.73
+},
+{
+"text": "я?»",
+"type": "word",
+"start": 29.803,
+"end": 30.021
+},
+{
+"text": "Мол,",
+"type": "word",
+"start": 30.104,
+"end": 30.311
+},
+{
+"text": "компас",
+"type": "word",
+"start": 30.331,
+"end": 30.58
+},
+{
+"text": "перепутал.",
+"type": "word",
+"start": 30.621,
+"end": 31.088
+},
+{
+"text": "И",
+"type": "word",
+"start": 31.109,
+"end": 31.14
+},
+{
+"text": "знаете,",
+"type": "word",
+"start": 31.192,
+"end": 31.43
+},
+{
+"text": "как",
+"type": "word",
+"start": 31.451,
+"end": 31.554
+},
+{
+"text": "его",
+"type": "word",
+"start": 31.596,
+"end": 31.679
+},
+{
+"text": "наказали?",
+"type": "word",
+"start": 31.711,
+"end": 32.146
+},
+{
+"text": "Отобрали",
+"type": "word",
+"start": 32.166,
+"end": 32.55
+},
+{
+"text": "права",
+"type": "word",
+"start": 32.591,
+"end": 32.799
+},
+{
+"text": "на",
+"type": "word",
+"start": 32.829,
+"end": 32.871
+},
+{
+"text": "четырнадцать",
+"type": "word",
+"start": 32.913,
+"end": 33.421
+},
+{
+"text": "дней!",
+"type": "word",
+"start": 33.462,
+"end": 33.753
+},
+{
+"text": "А",
+"type": "word",
+"start": 33.887,
+"end": 33.949
+},
+{
+"text": "в",
+"type": "word",
+"start": 33.991,
+"end": 34.012
+},
+{
+"text": "Нью-Йорке",
+"type": "word",
+"start": 34.053,
+"end": 34.426
+},
+{
+"text": "его,",
+"type": "word",
+"start": 34.447,
+"end": 34.603
+},
+{
+"text": "как",
+"type": "word",
+"start": 34.623,
+"end": 34.747
+},
+{
+"text": "героя,",
+"type": "word",
+"start": 34.789,
+"end": 35.193
+},
+{
+"text": "встречал",
+"type": "word",
+"start": 35.224,
+"end": 35.597
+},
+{
+"text": "миллион",
+"type": "word",
+"start": 35.649,
+"end": 35.919
+},
+{
+"text": "человек.",
+"type": "word",
+"start": 35.971,
+"end": 36.344
+},
+{
+"text": "И",
+"type": "word",
+"start": 36.364,
+"end": 36.396
+},
+{
+"text": "много",
+"type": "word",
+"start": 36.447,
+"end": 36.645
+},
+{
+"text": "лет",
+"type": "word",
+"start": 36.676,
+"end": 36.789
+},
+{
+"text": "он",
+"type": "word",
+"start": 36.841,
+"end": 36.883
+},
+{
+"text": "уверял:",
+"type": "word",
+"start": 36.914,
+"end": 37.297
+},
+{
+"text": "«Я",
+"type": "word",
+"start": 37.453,
+"end": 37.65
+},
+{
+"text": "просто",
+"type": "word",
+"start": 37.712,
+"end": 37.951
+},
+{
+"text": "ошибся».",
+"type": "word",
+"start": 37.971,
+"end": 38.448
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 38.531,
+"end": 38.687
+},
+{
+"text": "такое",
+"type": "word",
+"start": 38.718,
+"end": 38.946
+},
+{
+"text": "было",
+"type": "word",
+"start": 38.977,
+"end": 39.122
+},
+{
+"text": "дело.",
+"type": "word",
+"start": 39.153,
+"end": 39.64
+}
+]
+}
