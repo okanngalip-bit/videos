@@ -1,0 +1,712 @@
+{
+"words": [
+{
+"text": "А",
+"type": "word",
+"start": 0.073,
+"end": 0.109
+},
+{
+"text": "вы",
+"type": "word",
+"start": 0.127,
+"end": 0.182
+},
+{
+"text": "знали,",
+"type": "word",
+"start": 0.2,
+"end": 0.364
+},
+{
+"text": "что",
+"type": "word",
+"start": 0.418,
+"end": 0.509
+},
+{
+"text": "Авраам",
+"type": "word",
+"start": 0.545,
+"end": 0.764
+},
+{
+"text": "Линкольн",
+"type": "word",
+"start": 0.8,
+"end": 1.073
+},
+{
+"text": "однажды",
+"type": "word",
+"start": 1.109,
+"end": 1.418
+},
+{
+"text": "чуть",
+"type": "word",
+"start": 1.455,
+"end": 1.582
+},
+{
+"text": "не",
+"type": "word",
+"start": 1.618,
+"end": 1.691
+},
+{
+"text": "сразился",
+"type": "word",
+"start": 1.727,
+"end": 2.109
+},
+{
+"text": "на",
+"type": "word",
+"start": 2.145,
+"end": 2.182
+},
+{
+"text": "мечах?",
+"type": "word",
+"start": 2.218,
+"end": 2.491
+},
+{
+"text": "Нет?",
+"type": "word",
+"start": 2.764,
+"end": 2.927
+},
+{
+"text": "Тогда",
+"type": "word",
+"start": 3.2,
+"end": 3.4
+},
+{
+"text": "слушайте.",
+"type": "word",
+"start": 3.436,
+"end": 3.8
+},
+{
+"text": "Иллинойс,",
+"type": "word",
+"start": 4.145,
+"end": 4.509
+},
+{
+"text": "тысяча",
+"type": "word",
+"start": 4.764,
+"end": 5.055
+},
+{
+"text": "восемьсот",
+"type": "word",
+"start": 5.091,
+"end": 5.509
+},
+{
+"text": "сорок",
+"type": "word",
+"start": 5.564,
+"end": 5.8
+},
+{
+"text": "второй",
+"type": "word",
+"start": 5.836,
+"end": 6.055
+},
+{
+"text": "год.",
+"type": "word",
+"start": 6.109,
+"end": 6.309
+},
+{
+"text": "Молодой",
+"type": "word",
+"start": 6.655,
+"end": 6.909
+},
+{
+"text": "юрист",
+"type": "word",
+"start": 6.964,
+"end": 7.2
+},
+{
+"text": "Линкольн",
+"type": "word",
+"start": 7.236,
+"end": 7.545
+},
+{
+"text": "тайком",
+"type": "word",
+"start": 7.6,
+"end": 7.909
+},
+{
+"text": "пишет",
+"type": "word",
+"start": 7.982,
+"end": 8.164
+},
+{
+"text": "в",
+"type": "word",
+"start": 8.2,
+"end": 8.218
+},
+{
+"text": "газету",
+"type": "word",
+"start": 8.255,
+"end": 8.545
+},
+{
+"text": "шуточные",
+"type": "word",
+"start": 8.6,
+"end": 8.964
+},
+{
+"text": "письма",
+"type": "word",
+"start": 9.036,
+"end": 9.273
+},
+{
+"text": "под",
+"type": "word",
+"start": 9.291,
+"end": 9.4
+},
+{
+"text": "именем",
+"type": "word",
+"start": 9.455,
+"end": 9.673
+},
+{
+"text": "«Ребекка»",
+"type": "word",
+"start": 9.709,
+"end": 10.036
+},
+{
+"text": "и",
+"type": "word",
+"start": 10.345,
+"end": 10.382
+},
+{
+"text": "высмеивает",
+"type": "word",
+"start": 10.418,
+"end": 10.909
+},
+{
+"text": "ревизора",
+"type": "word",
+"start": 10.945,
+"end": 11.291
+},
+{
+"text": "штата",
+"type": "word",
+"start": 11.345,
+"end": 11.618
+},
+{
+"text": "Джеймса",
+"type": "word",
+"start": 11.655,
+"end": 11.945
+},
+{
+"text": "Шилдса.",
+"type": "word",
+"start": 12.018,
+"end": 12.327
+},
+{
+"text": "Шилдс",
+"type": "word",
+"start": 12.709,
+"end": 12.964
+},
+{
+"text": "в",
+"type": "word",
+"start": 13.0,
+"end": 13.036
+},
+{
+"text": "ярости",
+"type": "word",
+"start": 13.182,
+"end": 13.436
+},
+{
+"text": "узнаёт,",
+"type": "word",
+"start": 13.473,
+"end": 13.782
+},
+{
+"text": "кто",
+"type": "word",
+"start": 13.891,
+"end": 14.036
+},
+{
+"text": "автор,",
+"type": "word",
+"start": 14.218,
+"end": 14.436
+},
+{
+"text": "и",
+"type": "word",
+"start": 14.564,
+"end": 14.599
+},
+{
+"text": "вызывает",
+"type": "word",
+"start": 14.636,
+"end": 15.018
+},
+{
+"text": "его",
+"type": "word",
+"start": 15.073,
+"end": 15.2
+},
+{
+"text": "на",
+"type": "word",
+"start": 15.236,
+"end": 15.291
+},
+{
+"text": "дуэль.",
+"type": "word",
+"start": 15.327,
+"end": 15.564
+},
+{
+"text": "А",
+"type": "word",
+"start": 15.836,
+"end": 15.891
+},
+{
+"text": "оружие",
+"type": "word",
+"start": 15.927,
+"end": 16.273
+},
+{
+"text": "выбирает",
+"type": "word",
+"start": 16.291,
+"end": 16.673
+},
+{
+"text": "вызванный.",
+"type": "word",
+"start": 16.709,
+"end": 17.109
+},
+{
+"text": "И",
+"type": "word",
+"start": 17.327,
+"end": 17.364
+},
+{
+"text": "знаете,",
+"type": "word",
+"start": 17.4,
+"end": 17.6
+},
+{
+"text": "что",
+"type": "word",
+"start": 17.655,
+"end": 17.745
+},
+{
+"text": "выбрал",
+"type": "word",
+"start": 17.782,
+"end": 18.0
+},
+{
+"text": "Линкольн?",
+"type": "word",
+"start": 18.036,
+"end": 18.382
+},
+{
+"text": "Кавалерийские",
+"type": "word",
+"start": 18.618,
+"end": 19.073
+},
+{
+"text": "палаши",
+"type": "word",
+"start": 19.127,
+"end": 19.382
+},
+{
+"text": "самого",
+"type": "word",
+"start": 19.436,
+"end": 19.691
+},
+{
+"text": "большого",
+"type": "word",
+"start": 19.727,
+"end": 20.018
+},
+{
+"text": "размера!",
+"type": "word",
+"start": 20.055,
+"end": 20.382
+},
+{
+"text": "В",
+"type": "word",
+"start": 20.527,
+"end": 20.545
+},
+{
+"text": "Шилдсе",
+"type": "word",
+"start": 20.618,
+"end": 20.964
+},
+{
+"text": "метр",
+"type": "word",
+"start": 21.2,
+"end": 21.436
+},
+{
+"text": "семьдесят",
+"type": "word",
+"start": 21.527,
+"end": 21.927
+},
+{
+"text": "пять,",
+"type": "word",
+"start": 22.018,
+"end": 22.236
+},
+{
+"text": "а",
+"type": "word",
+"start": 22.4,
+"end": 22.455
+},
+{
+"text": "в",
+"type": "word",
+"start": 22.473,
+"end": 22.509
+},
+{
+"text": "Линкольне",
+"type": "word",
+"start": 22.527,
+"end": 22.927
+},
+{
+"text": "метр",
+"type": "word",
+"start": 23.164,
+"end": 23.4
+},
+{
+"text": "девяносто",
+"type": "word",
+"start": 23.455,
+"end": 23.855
+},
+{
+"text": "три,",
+"type": "word",
+"start": 23.927,
+"end": 24.055
+},
+{
+"text": "и",
+"type": "word",
+"start": 24.2,
+"end": 24.255
+},
+{
+"text": "руки",
+"type": "word",
+"start": 24.291,
+"end": 24.473
+},
+{
+"text": "длиннющие.",
+"type": "word",
+"start": 24.509,
+"end": 25.0
+},
+{
+"text": "Дуэль",
+"type": "word",
+"start": 25.236,
+"end": 25.455
+},
+{
+"text": "назначили",
+"type": "word",
+"start": 25.491,
+"end": 25.855
+},
+{
+"text": "на",
+"type": "word",
+"start": 25.891,
+"end": 25.964
+},
+{
+"text": "острове",
+"type": "word",
+"start": 26.018,
+"end": 26.291
+},
+{
+"text": "посреди",
+"type": "word",
+"start": 26.327,
+"end": 26.655
+},
+{
+"text": "Миссисипи.",
+"type": "word",
+"start": 26.691,
+"end": 27.164
+},
+{
+"text": "Там",
+"type": "word",
+"start": 27.4,
+"end": 27.527
+},
+{
+"text": "Линкольн,",
+"type": "word",
+"start": 27.564,
+"end": 27.891
+},
+{
+"text": "по",
+"type": "word",
+"start": 27.964,
+"end": 28.0
+},
+{
+"text": "легенде,",
+"type": "word",
+"start": 28.036,
+"end": 28.345
+},
+{
+"text": "взмахнул",
+"type": "word",
+"start": 28.4,
+"end": 28.764
+},
+{
+"text": "палашом",
+"type": "word",
+"start": 28.836,
+"end": 29.164
+},
+{
+"text": "и",
+"type": "word",
+"start": 29.255,
+"end": 29.291
+},
+{
+"text": "срезал",
+"type": "word",
+"start": 29.363,
+"end": 29.636
+},
+{
+"text": "ветку",
+"type": "word",
+"start": 29.69,
+"end": 29.927
+},
+{
+"text": "высоко",
+"type": "word",
+"start": 29.945,
+"end": 30.218
+},
+{
+"text": "над",
+"type": "word",
+"start": 30.255,
+"end": 30.364
+},
+{
+"text": "головой",
+"type": "word",
+"start": 30.382,
+"end": 30.636
+},
+{
+"text": "Шилдса.",
+"type": "word",
+"start": 30.709,
+"end": 31.036
+},
+{
+"text": "Тут",
+"type": "word",
+"start": 31.273,
+"end": 31.4
+},
+{
+"text": "вмешались",
+"type": "word",
+"start": 31.436,
+"end": 31.818
+},
+{
+"text": "друзья",
+"type": "word",
+"start": 31.855,
+"end": 32.255
+},
+{
+"text": "и",
+"type": "word",
+"start": 32.291,
+"end": 32.327
+},
+{
+"text": "всех",
+"type": "word",
+"start": 32.364,
+"end": 32.564
+},
+{
+"text": "помирили.",
+"type": "word",
+"start": 32.582,
+"end": 32.982
+},
+{
+"text": "А",
+"type": "word",
+"start": 33.127,
+"end": 33.164
+},
+{
+"text": "став",
+"type": "word",
+"start": 33.218,
+"end": 33.364
+},
+{
+"text": "президентом,",
+"type": "word",
+"start": 33.4,
+"end": 33.855
+},
+{
+"text": "Линкольн",
+"type": "word",
+"start": 33.964,
+"end": 34.309
+},
+{
+"text": "просил",
+"type": "word",
+"start": 34.364,
+"end": 34.618
+},
+{
+"text": "про",
+"type": "word",
+"start": 34.673,
+"end": 34.745
+},
+{
+"text": "эту",
+"type": "word",
+"start": 34.782,
+"end": 34.873
+},
+{
+"text": "историю",
+"type": "word",
+"start": 34.909,
+"end": 35.2
+},
+{
+"text": "никогда",
+"type": "word",
+"start": 35.255,
+"end": 35.509
+},
+{
+"text": "не",
+"type": "word",
+"start": 35.545,
+"end": 35.582
+},
+{
+"text": "вспоминать.",
+"type": "word",
+"start": 35.618,
+"end": 36.018
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 36.236,
+"end": 36.345
+},
+{
+"text": "такое",
+"type": "word",
+"start": 36.364,
+"end": 36.582
+},
+{
+"text": "было",
+"type": "word",
+"start": 36.6,
+"end": 36.745
+},
+{
+"text": "дело.",
+"type": "word",
+"start": 36.782,
+"end": 36.982
+}
+]
+}
