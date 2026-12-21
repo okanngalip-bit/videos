@@ -1,0 +1,562 @@
+{
+"words": [
+{
+"text": "А",
+"type": "word",
+"start": 0.0,
+"end": 0.076
+},
+{
+"text": "вы",
+"type": "word",
+"start": 0.142,
+"end": 0.208
+},
+{
+"text": "знали,",
+"type": "word",
+"start": 0.241,
+"end": 0.482
+},
+{
+"text": "что",
+"type": "word",
+"start": 0.504,
+"end": 0.625
+},
+{
+"text": "однажды",
+"type": "word",
+"start": 0.658,
+"end": 0.986
+},
+{
+"text": "пожар",
+"type": "word",
+"start": 1.019,
+"end": 1.281
+},
+{
+"text": "сжёг",
+"type": "word",
+"start": 1.347,
+"end": 1.577
+},
+{
+"text": "почти",
+"type": "word",
+"start": 1.621,
+"end": 1.884
+},
+{
+"text": "весь",
+"type": "word",
+"start": 1.917,
+"end": 2.081
+},
+{
+"text": "Лондон,",
+"type": "word",
+"start": 2.147,
+"end": 2.574
+},
+{
+"text": "а",
+"type": "word",
+"start": 2.716,
+"end": 2.858
+},
+{
+"text": "один",
+"type": "word",
+"start": 2.88,
+"end": 3.122
+},
+{
+"text": "чиновник",
+"type": "word",
+"start": 3.188,
+"end": 3.658
+},
+{
+"text": "спасал",
+"type": "word",
+"start": 3.692,
+"end": 4.086
+},
+{
+"text": "от",
+"type": "word",
+"start": 4.141,
+"end": 4.184
+},
+{
+"text": "огня…",
+"type": "word",
+"start": 4.227,
+"end": 4.557
+},
+{
+"text": "сыр?",
+"type": "word",
+"start": 4.633,
+"end": 4.984
+},
+{
+"text": "Нет?",
+"type": "word",
+"start": 5.181,
+"end": 5.586
+},
+{
+"text": "Тогда",
+"type": "word",
+"start": 5.783,
+"end": 6.002
+},
+{
+"text": "слушайте.",
+"type": "word",
+"start": 6.035,
+"end": 6.572
+},
+{
+"text": "Тысяча",
+"type": "word",
+"start": 6.714,
+"end": 7.13
+},
+{
+"text": "шестьсот",
+"type": "word",
+"start": 7.152,
+"end": 7.568
+},
+{
+"text": "шестьдесят",
+"type": "word",
+"start": 7.612,
+"end": 8.061
+},
+{
+"text": "шестой",
+"type": "word",
+"start": 8.127,
+"end": 8.411
+},
+{
+"text": "год.",
+"type": "word",
+"start": 8.456,
+"end": 8.795
+},
+{
+"text": "Ночью",
+"type": "word",
+"start": 9.102,
+"end": 9.365
+},
+{
+"text": "в",
+"type": "word",
+"start": 9.387,
+"end": 9.408
+},
+{
+"text": "пекарне",
+"type": "word",
+"start": 9.452,
+"end": 9.814
+},
+{
+"text": "на",
+"type": "word",
+"start": 9.846,
+"end": 9.901
+},
+{
+"text": "Пудинг-лейн",
+"type": "word",
+"start": 9.945,
+"end": 10.416
+},
+{
+"text": "вспыхнул",
+"type": "word",
+"start": 10.46,
+"end": 10.898
+},
+{
+"text": "огонь.",
+"type": "word",
+"start": 10.964,
+"end": 11.38
+},
+{
+"text": "Разбудили",
+"type": "word",
+"start": 11.49,
+"end": 11.917
+},
+{
+"text": "мэра.",
+"type": "word",
+"start": 11.96,
+"end": 12.3
+},
+{
+"text": "Он",
+"type": "word",
+"start": 12.421,
+"end": 12.585
+},
+{
+"text": "глянул,",
+"type": "word",
+"start": 12.64,
+"end": 13.165
+},
+{
+"text": "махнул",
+"type": "word",
+"start": 13.275,
+"end": 13.592
+},
+{
+"text": "рукой:",
+"type": "word",
+"start": 13.636,
+"end": 14.03
+},
+{
+"text": "«Пустяки!»",
+"type": "word",
+"start": 14.227,
+"end": 15.158
+},
+{
+"text": "—",
+"type": "word",
+"start": 15.235,
+"end": 15.323
+},
+{
+"text": "и",
+"type": "word",
+"start": 15.389,
+"end": 15.443
+},
+{
+"text": "пошёл",
+"type": "word",
+"start": 15.498,
+"end": 15.761
+},
+{
+"text": "спать.",
+"type": "word",
+"start": 15.816,
+"end": 16.232
+},
+{
+"text": "А",
+"type": "word",
+"start": 16.287,
+"end": 16.353
+},
+{
+"text": "пожар",
+"type": "word",
+"start": 16.418,
+"end": 16.67
+},
+{
+"text": "бушевал",
+"type": "word",
+"start": 16.736,
+"end": 17.142
+},
+{
+"text": "четыре",
+"type": "word",
+"start": 17.207,
+"end": 17.601
+},
+{
+"text": "дня!",
+"type": "word",
+"start": 17.623,
+"end": 17.984
+},
+{
+"text": "Сгорело",
+"type": "word",
+"start": 18.149,
+"end": 18.554
+},
+{
+"text": "больше",
+"type": "word",
+"start": 18.587,
+"end": 18.839
+},
+{
+"text": "тринадцати",
+"type": "word",
+"start": 18.883,
+"end": 19.442
+},
+{
+"text": "тысяч",
+"type": "word",
+"start": 19.485,
+"end": 19.748
+},
+{
+"text": "домов",
+"type": "word",
+"start": 19.825,
+"end": 20.131
+},
+{
+"text": "и",
+"type": "word",
+"start": 20.295,
+"end": 20.372
+},
+{
+"text": "собор",
+"type": "word",
+"start": 20.449,
+"end": 20.744
+},
+{
+"text": "святого",
+"type": "word",
+"start": 20.789,
+"end": 21.128
+},
+{
+"text": "Павла.",
+"type": "word",
+"start": 21.183,
+"end": 21.609
+},
+{
+"text": "Сам",
+"type": "word",
+"start": 21.752,
+"end": 21.982
+},
+{
+"text": "король",
+"type": "word",
+"start": 22.048,
+"end": 22.355
+},
+{
+"text": "Карл",
+"type": "word",
+"start": 22.388,
+"end": 22.628
+},
+{
+"text": "Второй",
+"type": "word",
+"start": 22.683,
+"end": 23.056
+},
+{
+"text": "передавал",
+"type": "word",
+"start": 23.099,
+"end": 23.548
+},
+{
+"text": "вёдра",
+"type": "word",
+"start": 23.614,
+"end": 23.954
+},
+{
+"text": "с",
+"type": "word",
+"start": 23.987,
+"end": 24.02
+},
+{
+"text": "водой.",
+"type": "word",
+"start": 24.096,
+"end": 24.524
+},
+{
+"text": "Дома",
+"type": "word",
+"start": 24.666,
+"end": 24.983
+},
+{
+"text": "взрывали",
+"type": "word",
+"start": 25.016,
+"end": 25.432
+},
+{
+"text": "порохом,",
+"type": "word",
+"start": 25.487,
+"end": 25.925
+},
+{
+"text": "чтобы",
+"type": "word",
+"start": 25.947,
+"end": 26.177
+},
+{
+"text": "остановить",
+"type": "word",
+"start": 26.21,
+"end": 26.692
+},
+{
+"text": "огонь.",
+"type": "word",
+"start": 26.725,
+"end": 27.087
+},
+{
+"text": "А",
+"type": "word",
+"start": 27.251,
+"end": 27.306
+},
+{
+"text": "чиновник",
+"type": "word",
+"start": 27.372,
+"end": 27.776
+},
+{
+"text": "флота",
+"type": "word",
+"start": 27.821,
+"end": 28.138
+},
+{
+"text": "Сэмюэл",
+"type": "word",
+"start": 28.192,
+"end": 28.532
+},
+{
+"text": "Пипс",
+"type": "word",
+"start": 28.609,
+"end": 28.905
+},
+{
+"text": "выкопал",
+"type": "word",
+"start": 28.981,
+"end": 29.408
+},
+{
+"text": "в",
+"type": "word",
+"start": 29.475,
+"end": 29.496
+},
+{
+"text": "саду",
+"type": "word",
+"start": 29.551,
+"end": 29.847
+},
+{
+"text": "яму.",
+"type": "word",
+"start": 29.957,
+"end": 30.361
+},
+{
+"text": "И",
+"type": "word",
+"start": 30.525,
+"end": 30.57
+},
+{
+"text": "знаете,",
+"type": "word",
+"start": 30.613,
+"end": 30.832
+},
+{
+"text": "что",
+"type": "word",
+"start": 30.855,
+"end": 30.953
+},
+{
+"text": "он",
+"type": "word",
+"start": 30.975,
+"end": 31.019
+},
+{
+"text": "туда",
+"type": "word",
+"start": 31.052,
+"end": 31.205
+},
+{
+"text": "спрятал?",
+"type": "word",
+"start": 31.238,
+"end": 31.665
+},
+{
+"text": "Вино…",
+"type": "word",
+"start": 31.687,
+"end": 32.158
+},
+{
+"text": "и",
+"type": "word",
+"start": 32.224,
+"end": 32.3
+},
+{
+"text": "пармезан!",
+"type": "word",
+"start": 32.376,
+"end": 32.958
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 33.1,
+"end": 33.253
+},
+{
+"text": "такое",
+"type": "word",
+"start": 33.286,
+"end": 33.516
+},
+{
+"text": "было",
+"type": "word",
+"start": 33.549,
+"end": 33.713
+},
+{
+"text": "дело.",
+"type": "word",
+"start": 33.746,
+"end": 34.217
+}
+]
+}
