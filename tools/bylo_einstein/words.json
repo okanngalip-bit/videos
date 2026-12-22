@@ -1,0 +1,550 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0,
+      "end": 0.093
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.163,
+      "end": 0.221
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.267,
+      "end": 0.58
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.615,
+      "end": 0.731
+    },
+    {
+      "text": "Альберту",
+      "type": "word",
+      "start": 0.778,
+      "end": 1.184
+    },
+    {
+      "text": "Эйнштейну",
+      "type": "word",
+      "start": 1.231,
+      "end": 1.718
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 1.765,
+      "end": 2.113
+    },
+    {
+      "text": "предложили",
+      "type": "word",
+      "start": 2.159,
+      "end": 2.624
+    },
+    {
+      "text": "стать",
+      "type": "word",
+      "start": 2.659,
+      "end": 2.856
+    },
+    {
+      "text": "президентом",
+      "type": "word",
+      "start": 2.902,
+      "end": 3.471
+    },
+    {
+      "text": "целой",
+      "type": "word",
+      "start": 3.541,
+      "end": 3.785
+    },
+    {
+      "text": "страны?",
+      "type": "word",
+      "start": 3.808,
+      "end": 4.296
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 4.447,
+      "end": 4.807
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 4.923,
+      "end": 5.178
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 5.224,
+      "end": 5.793
+    },
+    {
+      "text": "Ноябрь",
+      "type": "word",
+      "start": 5.968,
+      "end": 6.49
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 6.548,
+      "end": 6.931
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 6.966,
+      "end": 7.384
+    },
+    {
+      "text": "пятьдесят",
+      "type": "word",
+      "start": 7.454,
+      "end": 7.941
+    },
+    {
+      "text": "второго.",
+      "type": "word",
+      "start": 7.976,
+      "end": 8.533
+    },
+    {
+      "text": "Умирает",
+      "type": "word",
+      "start": 8.568,
+      "end": 8.998
+    },
+    {
+      "text": "первый",
+      "type": "word",
+      "start": 9.067,
+      "end": 9.381
+    },
+    {
+      "text": "президент",
+      "type": "word",
+      "start": 9.427,
+      "end": 9.915
+    },
+    {
+      "text": "Израиля",
+      "type": "word",
+      "start": 9.961,
+      "end": 10.379
+    },
+    {
+      "text": "Хаим",
+      "type": "word",
+      "start": 10.449,
+      "end": 10.751
+    },
+    {
+      "text": "Вейцман.",
+      "type": "word",
+      "start": 10.809,
+      "end": 11.331
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 11.575,
+      "end": 11.633
+    },
+    {
+      "text": "правительство",
+      "type": "word",
+      "start": 11.726,
+      "end": 12.272
+    },
+    {
+      "text": "решает:",
+      "type": "word",
+      "start": 12.307,
+      "end": 12.864
+    },
+    {
+      "text": "следующим",
+      "type": "word",
+      "start": 13.038,
+      "end": 13.688
+    },
+    {
+      "text": "будет",
+      "type": "word",
+      "start": 13.735,
+      "end": 13.99
+    },
+    {
+      "text": "самый",
+      "type": "word",
+      "start": 14.06,
+      "end": 14.455
+    },
+    {
+      "text": "знаменитый",
+      "type": "word",
+      "start": 14.513,
+      "end": 15.058
+    },
+    {
+      "text": "учёный",
+      "type": "word",
+      "start": 15.14,
+      "end": 15.627
+    },
+    {
+      "text": "планеты!",
+      "type": "word",
+      "start": 15.697,
+      "end": 16.521
+    },
+    {
+      "text": "Посол",
+      "type": "word",
+      "start": 16.614,
+      "end": 16.939
+    },
+    {
+      "text": "Абба",
+      "type": "word",
+      "start": 17.009,
+      "end": 17.218
+    },
+    {
+      "text": "Эбан",
+      "type": "word",
+      "start": 17.287,
+      "end": 17.52
+    },
+    {
+      "text": "пишет",
+      "type": "word",
+      "start": 17.589,
+      "end": 17.88
+    },
+    {
+      "text": "Эйнштейну",
+      "type": "word",
+      "start": 17.961,
+      "end": 18.402
+    },
+    {
+      "text": "письмо:",
+      "type": "word",
+      "start": 18.448,
+      "end": 18.936
+    },
+    {
+      "text": "переезжайте,",
+      "type": "word",
+      "start": 19.029,
+      "end": 19.842
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 19.888,
+      "end": 19.969
+    },
+    {
+      "text": "наукой",
+      "type": "word",
+      "start": 20.016,
+      "end": 20.387
+    },
+    {
+      "text": "занимайтесь",
+      "type": "word",
+      "start": 20.445,
+      "end": 21.003
+    },
+    {
+      "text": "сколько",
+      "type": "word",
+      "start": 21.037,
+      "end": 21.386
+    },
+    {
+      "text": "хотите.",
+      "type": "word",
+      "start": 21.444,
+      "end": 22.024
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 22.233,
+      "end": 22.303
+    },
+    {
+      "text": "премьер",
+      "type": "word",
+      "start": 22.373,
+      "end": 22.709
+    },
+    {
+      "text": "Бен-Гурион",
+      "type": "word",
+      "start": 22.779,
+      "end": 23.301
+    },
+    {
+      "text": "тем",
+      "type": "word",
+      "start": 23.359,
+      "end": 23.51
+    },
+    {
+      "text": "временем",
+      "type": "word",
+      "start": 23.557,
+      "end": 23.952
+    },
+    {
+      "text": "шепчет",
+      "type": "word",
+      "start": 24.044,
+      "end": 24.474
+    },
+    {
+      "text": "помощнику:",
+      "type": "word",
+      "start": 24.532,
+      "end": 25.287
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 25.438,
+      "end": 25.507
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 25.554,
+      "end": 25.693
+    },
+    {
+      "text": "мы",
+      "type": "word",
+      "start": 25.739,
+      "end": 25.809
+    },
+    {
+      "text": "будем",
+      "type": "word",
+      "start": 25.856,
+      "end": 26.076
+    },
+    {
+      "text": "делать,",
+      "type": "word",
+      "start": 26.123,
+      "end": 26.459
+    },
+    {
+      "text": "если",
+      "type": "word",
+      "start": 26.517,
+      "end": 26.796
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 26.842,
+      "end": 26.935
+    },
+    {
+      "text": "согласится?",
+      "type": "word",
+      "start": 26.993,
+      "end": 27.771
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 28.015,
+      "end": 28.061
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 28.131,
+      "end": 28.444
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 28.468,
+      "end": 28.572
+    },
+    {
+      "text": "ответил",
+      "type": "word",
+      "start": 28.63,
+      "end": 29.002
+    },
+    {
+      "text": "Эйнштейн?",
+      "type": "word",
+      "start": 29.083,
+      "end": 29.64
+    },
+    {
+      "text": "Спасибо,",
+      "type": "word",
+      "start": 29.814,
+      "end": 30.557
+    },
+    {
+      "text": "я",
+      "type": "word",
+      "start": 30.731,
+      "end": 30.813
+    },
+    {
+      "text": "тронут.",
+      "type": "word",
+      "start": 30.882,
+      "end": 31.393
+    },
+    {
+      "text": "Но",
+      "type": "word",
+      "start": 31.602,
+      "end": 31.718
+    },
+    {
+      "text": "всю",
+      "type": "word",
+      "start": 31.753,
+      "end": 31.927
+    },
+    {
+      "text": "жизнь",
+      "type": "word",
+      "start": 31.985,
+      "end": 32.264
+    },
+    {
+      "text": "я",
+      "type": "word",
+      "start": 32.322,
+      "end": 32.38
+    },
+    {
+      "text": "имел",
+      "type": "word",
+      "start": 32.427,
+      "end": 32.624
+    },
+    {
+      "text": "дело",
+      "type": "word",
+      "start": 32.682,
+      "end": 32.903
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 32.937,
+      "end": 32.961
+    },
+    {
+      "text": "наукой,",
+      "type": "word",
+      "start": 33.03,
+      "end": 33.564
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 33.622,
+      "end": 33.692
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 33.75,
+      "end": 33.843
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 33.878,
+      "end": 33.901
+    },
+    {
+      "text": "людьми.",
+      "type": "word",
+      "start": 33.959,
+      "end": 34.435
+    },
+    {
+      "text": "Так",
+      "type": "word",
+      "start": 34.609,
+      "end": 34.807
+    },
+    {
+      "text": "гений",
+      "type": "word",
+      "start": 34.853,
+      "end": 35.132
+    },
+    {
+      "text": "отказался",
+      "type": "word",
+      "start": 35.178,
+      "end": 35.666
+    },
+    {
+      "text": "стать",
+      "type": "word",
+      "start": 35.712,
+      "end": 35.968
+    },
+    {
+      "text": "президентом.",
+      "type": "word",
+      "start": 36.002,
+      "end": 36.769
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 36.92,
+      "end": 37.105
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 37.129,
+      "end": 37.419
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 37.454,
+      "end": 37.663
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 37.709,
+      "end": 38.313
+    }
+  ]
+}
