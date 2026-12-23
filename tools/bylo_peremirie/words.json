@@ -1,0 +1,544 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.12
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.22
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.26,
+      "end": 0.46
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.52,
+      "end": 0.62
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.66,
+      "end": 1.02
+    },
+    {
+      "text": "посреди",
+      "type": "word",
+      "start": 1.06,
+      "end": 1.38
+    },
+    {
+      "text": "войны",
+      "type": "word",
+      "start": 1.4,
+      "end": 1.66
+    },
+    {
+      "text": "враги",
+      "type": "word",
+      "start": 1.7,
+      "end": 1.96
+    },
+    {
+      "text": "вместе",
+      "type": "word",
+      "start": 2,
+      "end": 2.3
+    },
+    {
+      "text": "встретили",
+      "type": "word",
+      "start": 2.32,
+      "end": 2.74
+    },
+    {
+      "text": "Рождество?",
+      "type": "word",
+      "start": 2.78,
+      "end": 3.3
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 3.72,
+      "end": 3.94
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 4.3,
+      "end": 4.52
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 4.56,
+      "end": 4.96
+    },
+    {
+      "text": "Декабрь",
+      "type": "word",
+      "start": 5.32,
+      "end": 5.78
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 5.84,
+      "end": 6.18
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 6.24,
+      "end": 6.68
+    },
+    {
+      "text": "четырнадцатого.",
+      "type": "word",
+      "start": 6.74,
+      "end": 7.46
+    },
+    {
+      "text": "Первая",
+      "type": "word",
+      "start": 7.76,
+      "end": 8.1
+    },
+    {
+      "text": "мировая.",
+      "type": "word",
+      "start": 8.14,
+      "end": 8.62
+    },
+    {
+      "text": "Окопы",
+      "type": "word",
+      "start": 8.96,
+      "end": 9.32
+    },
+    {
+      "text": "британцев",
+      "type": "word",
+      "start": 9.36,
+      "end": 9.86
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 9.9,
+      "end": 9.94
+    },
+    {
+      "text": "немцев",
+      "type": "word",
+      "start": 10,
+      "end": 10.28
+    },
+    {
+      "text": "совсем",
+      "type": "word",
+      "start": 10.34,
+      "end": 10.64
+    },
+    {
+      "text": "рядом.",
+      "type": "word",
+      "start": 10.68,
+      "end": 11
+    },
+    {
+      "text": "В",
+      "type": "word",
+      "start": 11.32,
+      "end": 11.34
+    },
+    {
+      "text": "сочельник",
+      "type": "word",
+      "start": 11.38,
+      "end": 11.84
+    },
+    {
+      "text": "немцы",
+      "type": "word",
+      "start": 11.9,
+      "end": 12.18
+    },
+    {
+      "text": "ставят",
+      "type": "word",
+      "start": 12.26,
+      "end": 12.52
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "text": "бруствер",
+      "type": "word",
+      "start": 12.68,
+      "end": 13.12
+    },
+    {
+      "text": "елочки",
+      "type": "word",
+      "start": 13.2,
+      "end": 13.58
+    },
+    {
+      "text": "со",
+      "type": "word",
+      "start": 13.62,
+      "end": 13.7
+    },
+    {
+      "text": "свечами",
+      "type": "word",
+      "start": 13.76,
+      "end": 14.26
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 14.54,
+      "end": 14.58
+    },
+    {
+      "text": "поют",
+      "type": "word",
+      "start": 14.68,
+      "end": 14.9
+    },
+    {
+      "text": "\"Тихую",
+      "type": "word",
+      "start": 15.02,
+      "end": 15.38
+    },
+    {
+      "text": "ночь\".",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.66
+    },
+    {
+      "text": "Британцы",
+      "type": "word",
+      "start": 16.02,
+      "end": 16.4
+    },
+    {
+      "text": "отвечают",
+      "type": "word",
+      "start": 16.44,
+      "end": 16.84
+    },
+    {
+      "text": "своей",
+      "type": "word",
+      "start": 16.88,
+      "end": 17.1
+    },
+    {
+      "text": "песней,",
+      "type": "word",
+      "start": 17.2,
+      "end": 17.54
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 17.8,
+      "end": 17.84
+    },
+    {
+      "text": "тут",
+      "type": "word",
+      "start": 17.9,
+      "end": 18.06
+    },
+    {
+      "text": "кто-то",
+      "type": "word",
+      "start": 18.12,
+      "end": 18.38
+    },
+    {
+      "text": "вылезает",
+      "type": "word",
+      "start": 18.42,
+      "end": 18.84
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 18.88,
+      "end": 18.96
+    },
+    {
+      "text": "окопа",
+      "type": "word",
+      "start": 19.02,
+      "end": 19.38
+    },
+    {
+      "text": "без",
+      "type": "word",
+      "start": 19.64,
+      "end": 19.8
+    },
+    {
+      "text": "винтовки.",
+      "type": "word",
+      "start": 19.84,
+      "end": 20.38
+    },
+    {
+      "text": "Солдаты",
+      "type": "word",
+      "start": 20.7,
+      "end": 21.1
+    },
+    {
+      "text": "сходятся",
+      "type": "word",
+      "start": 21.16,
+      "end": 21.6
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 21.64,
+      "end": 21.7
+    },
+    {
+      "text": "нейтральной",
+      "type": "word",
+      "start": 21.74,
+      "end": 22.16
+    },
+    {
+      "text": "полосе,",
+      "type": "word",
+      "start": 22.24,
+      "end": 22.66
+    },
+    {
+      "text": "жмут",
+      "type": "word",
+      "start": 22.92,
+      "end": 23.2
+    },
+    {
+      "text": "руки,",
+      "type": "word",
+      "start": 23.26,
+      "end": 23.54
+    },
+    {
+      "text": "меняются",
+      "type": "word",
+      "start": 23.8,
+      "end": 24.22
+    },
+    {
+      "text": "сигаретами,",
+      "type": "word",
+      "start": 24.28,
+      "end": 24.84
+    },
+    {
+      "text": "шоколадом",
+      "type": "word",
+      "start": 25.1,
+      "end": 25.6
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 25.74,
+      "end": 25.8
+    },
+    {
+      "text": "шнапсом.",
+      "type": "word",
+      "start": 25.88,
+      "end": 26.32
+    },
+    {
+      "text": "Вместе",
+      "type": "word",
+      "start": 26.6,
+      "end": 26.94
+    },
+    {
+      "text": "хоронят",
+      "type": "word",
+      "start": 27,
+      "end": 27.32
+    },
+    {
+      "text": "павших,",
+      "type": "word",
+      "start": 27.42,
+      "end": 27.8
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 28.08,
+      "end": 28.12
+    },
+    {
+      "text": "кое-где",
+      "type": "word",
+      "start": 28.2,
+      "end": 28.54
+    },
+    {
+      "text": "даже",
+      "type": "word",
+      "start": 28.6,
+      "end": 28.78
+    },
+    {
+      "text": "гоняют",
+      "type": "word",
+      "start": 28.82,
+      "end": 29.2
+    },
+    {
+      "text": "мяч.",
+      "type": "word",
+      "start": 29.26,
+      "end": 29.52
+    },
+    {
+      "text": "Немцы",
+      "type": "word",
+      "start": 29.86,
+      "end": 30.12
+    },
+    {
+      "text": "потом",
+      "type": "word",
+      "start": 30.16,
+      "end": 30.36
+    },
+    {
+      "text": "хвастались:",
+      "type": "word",
+      "start": 30.42,
+      "end": 30.9
+    },
+    {
+      "text": "три-два.",
+      "type": "word",
+      "start": 31.14,
+      "end": 31.86
+    },
+    {
+      "text": "Генералы",
+      "type": "word",
+      "start": 32.1,
+      "end": 32.54
+    },
+    {
+      "text": "были",
+      "type": "word",
+      "start": 32.58,
+      "end": 32.74
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 32.78,
+      "end": 32.8
+    },
+    {
+      "text": "ярости,",
+      "type": "word",
+      "start": 32.94,
+      "end": 33.24
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 33.54,
+      "end": 33.58
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 33.6,
+      "end": 33.66
+    },
+    {
+      "text": "следующее",
+      "type": "word",
+      "start": 33.72,
+      "end": 34.1
+    },
+    {
+      "text": "Рождество",
+      "type": "word",
+      "start": 34.14,
+      "end": 34.6
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 34.64,
+      "end": 34.86
+    },
+    {
+      "text": "строго",
+      "type": "word",
+      "start": 34.96,
+      "end": 35.24
+    },
+    {
+      "text": "запретили.",
+      "type": "word",
+      "start": 35.28,
+      "end": 35.78
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 35.98,
+      "end": 36.14
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 36.18,
+      "end": 36.5
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 36.54,
+      "end": 36.74
+    },
+    {
+      "text": "дело",
+      "type": "word",
+      "start": 36.78,
+      "end": 37.02
+    }
+  ]
+}
