@@ -1,0 +1,628 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0,
+      "end": 0.081
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.139,
+      "end": 0.197
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.221,
+      "end": 0.464
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.488,
+      "end": 0.592
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.627,
+      "end": 0.94
+    },
+    {
+      "text": "украли",
+      "type": "word",
+      "start": 0.964,
+      "end": 1.219
+    },
+    {
+      "text": "самого",
+      "type": "word",
+      "start": 1.254,
+      "end": 1.474
+    },
+    {
+      "text": "Чарли",
+      "type": "word",
+      "start": 1.521,
+      "end": 1.788
+    },
+    {
+      "text": "Чаплина?",
+      "type": "word",
+      "start": 1.834,
+      "end": 2.345
+    },
+    {
+      "text": "Уже",
+      "type": "word",
+      "start": 2.415,
+      "end": 2.601
+    },
+    {
+      "text": "после",
+      "type": "word",
+      "start": 2.635,
+      "end": 2.891
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 2.914,
+      "end": 3.042
+    },
+    {
+      "text": "смерти!",
+      "type": "word",
+      "start": 3.077,
+      "end": 3.611
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 3.727,
+      "end": 4.11
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 4.284,
+      "end": 4.54
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 4.574,
+      "end": 5.178
+    },
+    {
+      "text": "Март",
+      "type": "word",
+      "start": 5.329,
+      "end": 5.689
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 5.805,
+      "end": 6.223
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 6.258,
+      "end": 6.676
+    },
+    {
+      "text": "семьдесят",
+      "type": "word",
+      "start": 6.734,
+      "end": 7.198
+    },
+    {
+      "text": "восьмого",
+      "type": "word",
+      "start": 7.256,
+      "end": 7.639
+    },
+    {
+      "text": "года,",
+      "type": "word",
+      "start": 7.697,
+      "end": 8.081
+    },
+    {
+      "text": "Швейцария.",
+      "type": "word",
+      "start": 8.197,
+      "end": 8.94
+    },
+    {
+      "text": "Великий",
+      "type": "word",
+      "start": 9.033,
+      "end": 9.439
+    },
+    {
+      "text": "комик",
+      "type": "word",
+      "start": 9.497,
+      "end": 9.81
+    },
+    {
+      "text": "умер",
+      "type": "word",
+      "start": 9.868,
+      "end": 10.031
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 10.089,
+      "end": 10.136
+    },
+    {
+      "text": "Рождество,",
+      "type": "word",
+      "start": 10.182,
+      "end": 10.844
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 10.879,
+      "end": 10.937
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 10.995,
+      "end": 11.227
+    },
+    {
+      "text": "два",
+      "type": "word",
+      "start": 11.262,
+      "end": 11.436
+    },
+    {
+      "text": "месяца",
+      "type": "word",
+      "start": 11.482,
+      "end": 11.854
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 11.877,
+      "end": 12.016
+    },
+    {
+      "text": "могилу",
+      "type": "word",
+      "start": 12.063,
+      "end": 12.399
+    },
+    {
+      "text": "находят",
+      "type": "word",
+      "start": 12.446,
+      "end": 12.806
+    },
+    {
+      "text": "разрытой.",
+      "type": "word",
+      "start": 12.876,
+      "end": 13.503
+    },
+    {
+      "text": "Гроба",
+      "type": "word",
+      "start": 13.654,
+      "end": 14.025
+    },
+    {
+      "text": "нет!",
+      "type": "word",
+      "start": 14.083,
+      "end": 14.466
+    },
+    {
+      "text": "Вскоре",
+      "type": "word",
+      "start": 14.583,
+      "end": 14.884
+    },
+    {
+      "text": "вдове",
+      "type": "word",
+      "start": 14.919,
+      "end": 15.198
+    },
+    {
+      "text": "Уне",
+      "type": "word",
+      "start": 15.268,
+      "end": 15.442
+    },
+    {
+      "text": "звонят:",
+      "type": "word",
+      "start": 15.477,
+      "end": 15.941
+    },
+    {
+      "text": "«Шестьсот",
+      "type": "word",
+      "start": 15.999,
+      "end": 16.545
+    },
+    {
+      "text": "тысяч",
+      "type": "word",
+      "start": 16.568,
+      "end": 16.835
+    },
+    {
+      "text": "долларов",
+      "type": "word",
+      "start": 16.905,
+      "end": 17.23
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 17.323,
+      "end": 17.381
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 17.45,
+      "end": 17.497
+    },
+    {
+      "text": "получите",
+      "type": "word",
+      "start": 17.555,
+      "end": 17.891
+    },
+    {
+      "text": "мужа",
+      "type": "word",
+      "start": 17.926,
+      "end": 18.17
+    },
+    {
+      "text": "обратно».",
+      "type": "word",
+      "start": 18.217,
+      "end": 18.727
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 18.797,
+      "end": 18.867
+    },
+    {
+      "text": "Уна",
+      "type": "word",
+      "start": 18.96,
+      "end": 19.122
+    },
+    {
+      "text": "отвечает:",
+      "type": "word",
+      "start": 19.157,
+      "end": 19.645
+    },
+    {
+      "text": "«Чарли",
+      "type": "word",
+      "start": 19.795,
+      "end": 20.213
+    },
+    {
+      "text": "счёл",
+      "type": "word",
+      "start": 20.248,
+      "end": 20.422
+    },
+    {
+      "text": "бы",
+      "type": "word",
+      "start": 20.469,
+      "end": 20.515
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 20.55,
+      "end": 20.643
+    },
+    {
+      "text": "просто",
+      "type": "word",
+      "start": 20.666,
+      "end": 20.887
+    },
+    {
+      "text": "нелепым».",
+      "type": "word",
+      "start": 20.922,
+      "end": 21.374
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 21.549,
+      "end": 21.607
+    },
+    {
+      "text": "платить",
+      "type": "word",
+      "start": 21.653,
+      "end": 21.92
+    },
+    {
+      "text": "отказалась.",
+      "type": "word",
+      "start": 21.943,
+      "end": 22.501
+    },
+    {
+      "text": "Полиция",
+      "type": "word",
+      "start": 22.744,
+      "end": 23.128
+    },
+    {
+      "text": "поставила",
+      "type": "word",
+      "start": 23.174,
+      "end": 23.569
+    },
+    {
+      "text": "её",
+      "type": "word",
+      "start": 23.604,
+      "end": 23.696
+    },
+    {
+      "text": "телефон",
+      "type": "word",
+      "start": 23.743,
+      "end": 24.045
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.126
+    },
+    {
+      "text": "прослушку",
+      "type": "word",
+      "start": 24.161,
+      "end": 24.625
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 24.706,
+      "end": 24.741
+    },
+    {
+      "text": "следила",
+      "type": "word",
+      "start": 24.788,
+      "end": 25.182
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 25.229,
+      "end": 25.298
+    },
+    {
+      "text": "двумястами",
+      "type": "word",
+      "start": 25.333,
+      "end": 25.856
+    },
+    {
+      "text": "телефонными",
+      "type": "word",
+      "start": 25.89,
+      "end": 26.355
+    },
+    {
+      "text": "будками.",
+      "type": "word",
+      "start": 26.401,
+      "end": 26.877
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 27.086,
+      "end": 27.144
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 27.179,
+      "end": 27.388
+    },
+    {
+      "text": "кто",
+      "type": "word",
+      "start": 27.411,
+      "end": 27.516
+    },
+    {
+      "text": "попался?",
+      "type": "word",
+      "start": 27.562,
+      "end": 27.969
+    },
+    {
+      "text": "Два",
+      "type": "word",
+      "start": 28.085,
+      "end": 28.375
+    },
+    {
+      "text": "автомеханика-беженца.",
+      "type": "word",
+      "start": 28.433,
+      "end": 29.478
+    },
+    {
+      "text": "Гроб",
+      "type": "word",
+      "start": 29.629,
+      "end": 29.873
+    },
+    {
+      "text": "они",
+      "type": "word",
+      "start": 29.931,
+      "end": 30.058
+    },
+    {
+      "text": "закопали",
+      "type": "word",
+      "start": 30.093,
+      "end": 30.476
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 30.511,
+      "end": 30.558
+    },
+    {
+      "text": "кукурузном",
+      "type": "word",
+      "start": 30.592,
+      "end": 31.01
+    },
+    {
+      "text": "поле,",
+      "type": "word",
+      "start": 31.068,
+      "end": 31.405
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 31.521,
+      "end": 31.579
+    },
+    {
+      "text": "полутора",
+      "type": "word",
+      "start": 31.649,
+      "end": 31.974
+    },
+    {
+      "text": "километрах",
+      "type": "word",
+      "start": 31.997,
+      "end": 32.415
+    },
+    {
+      "text": "от",
+      "type": "word",
+      "start": 32.473,
+      "end": 32.531
+    },
+    {
+      "text": "дома",
+      "type": "word",
+      "start": 32.578,
+      "end": 32.752
+    },
+    {
+      "text": "Чаплина.",
+      "type": "word",
+      "start": 32.81,
+      "end": 33.228
+    },
+    {
+      "text": "Теперь",
+      "type": "word",
+      "start": 33.274,
+      "end": 33.53
+    },
+    {
+      "text": "Чаплин",
+      "type": "word",
+      "start": 33.565,
+      "end": 33.843
+    },
+    {
+      "text": "лежит",
+      "type": "word",
+      "start": 33.89,
+      "end": 34.087
+    },
+    {
+      "text": "под",
+      "type": "word",
+      "start": 34.122,
+      "end": 34.215
+    },
+    {
+      "text": "бетоном.",
+      "type": "word",
+      "start": 34.261,
+      "end": 34.668
+    },
+    {
+      "text": "На",
+      "type": "word",
+      "start": 34.702,
+      "end": 34.795
+    },
+    {
+      "text": "всякий",
+      "type": "word",
+      "start": 34.818,
+      "end": 35.086
+    },
+    {
+      "text": "случай.",
+      "type": "word",
+      "start": 35.12,
+      "end": 35.515
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 35.608,
+      "end": 35.771
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 35.805,
+      "end": 36.061
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 36.096,
+      "end": 36.27
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 36.305,
+      "end": 36.781
+    }
+  ]
+}
