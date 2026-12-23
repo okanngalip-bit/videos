@@ -1,0 +1,706 @@
+{
+  "words": [
+    {
+      "text": "Почистил",
+      "type": "word",
+      "start": 0,
+      "end": 0.511
+    },
+    {
+      "text": "зубы,",
+      "type": "word",
+      "start": 0.557,
+      "end": 0.929
+    },
+    {
+      "text": "глотнул",
+      "type": "word",
+      "start": 1.08,
+      "end": 1.498
+    },
+    {
+      "text": "воды",
+      "type": "word",
+      "start": 1.567,
+      "end": 1.869
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 1.985,
+      "end": 2.125
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 2.252,
+      "end": 2.368
+    },
+    {
+      "text": "она",
+      "type": "word",
+      "start": 2.426,
+      "end": 2.659
+    },
+    {
+      "text": "ледяная!",
+      "type": "word",
+      "start": 2.728,
+      "end": 3.39
+    },
+    {
+      "text": "Хотя",
+      "type": "word",
+      "start": 3.506,
+      "end": 3.762
+    },
+    {
+      "text": "из-под",
+      "type": "word",
+      "start": 3.796,
+      "end": 3.994
+    },
+    {
+      "text": "крана.",
+      "type": "word",
+      "start": 4.04,
+      "end": 4.481
+    },
+    {
+      "text": "Почему?",
+      "type": "word",
+      "start": 4.598,
+      "end": 5.178
+    },
+    {
+      "text": "Во",
+      "type": "word",
+      "start": 5.271,
+      "end": 5.445
+    },
+    {
+      "text": "рту",
+      "type": "word",
+      "start": 5.468,
+      "end": 5.84
+    },
+    {
+      "text": "есть",
+      "type": "word",
+      "start": 6.118,
+      "end": 6.397
+    },
+    {
+      "text": "датчики",
+      "type": "word",
+      "start": 6.513,
+      "end": 6.989
+    },
+    {
+      "text": "холода",
+      "type": "word",
+      "start": 7.059,
+      "end": 7.5
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 7.558,
+      "end": 7.605
+    },
+    {
+      "text": "крошечные",
+      "type": "word",
+      "start": 7.721,
+      "end": 8.359
+    },
+    {
+      "text": "рецепторы",
+      "type": "word",
+      "start": 8.394,
+      "end": 8.916
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 8.951,
+      "end": 9.021
+    },
+    {
+      "text": "нервах.",
+      "type": "word",
+      "start": 9.079,
+      "end": 9.543
+    },
+    {
+      "text": "Стало",
+      "type": "word",
+      "start": 9.671,
+      "end": 9.938
+    },
+    {
+      "text": "холодно",
+      "type": "word",
+      "start": 9.985,
+      "end": 10.414
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 10.472,
+      "end": 10.53
+    },
+    {
+      "text": "датчик",
+      "type": "word",
+      "start": 10.704,
+      "end": 11.076
+    },
+    {
+      "text": "открывается",
+      "type": "word",
+      "start": 11.134,
+      "end": 11.714
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 11.923,
+      "end": 11.993
+    },
+    {
+      "text": "шлёт",
+      "type": "word",
+      "start": 12.063,
+      "end": 12.33
+    },
+    {
+      "text": "мозгу",
+      "type": "word",
+      "start": 12.399,
+      "end": 12.701
+    },
+    {
+      "text": "сигнал:",
+      "type": "word",
+      "start": 12.748,
+      "end": 13.27
+    },
+    {
+      "text": "мороз!",
+      "type": "word",
+      "start": 13.479,
+      "end": 14.013
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 14.222,
+      "end": 14.28
+    },
+    {
+      "text": "ментол",
+      "type": "word",
+      "start": 14.338,
+      "end": 14.733
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 14.814,
+      "end": 14.942
+    },
+    {
+      "text": "мяты",
+      "type": "word",
+      "start": 15.012,
+      "end": 15.372
+    },
+    {
+      "text": "умеет",
+      "type": "word",
+      "start": 15.523,
+      "end": 15.882
+    },
+    {
+      "text": "открывать",
+      "type": "word",
+      "start": 15.94,
+      "end": 16.346
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 16.381,
+      "end": 16.497
+    },
+    {
+      "text": "сам,",
+      "type": "word",
+      "start": 16.544,
+      "end": 16.939
+    },
+    {
+      "text": "без",
+      "type": "word",
+      "start": 17.02,
+      "end": 17.182
+    },
+    {
+      "text": "всякого",
+      "type": "word",
+      "start": 17.229,
+      "end": 17.647
+    },
+    {
+      "text": "холода.",
+      "type": "word",
+      "start": 17.705,
+      "end": 18.239
+    },
+    {
+      "text": "Мозг",
+      "type": "word",
+      "start": 18.32,
+      "end": 18.645
+    },
+    {
+      "text": "верит:",
+      "type": "word",
+      "start": 18.703,
+      "end": 19.086
+    },
+    {
+      "text": "во",
+      "type": "word",
+      "start": 19.202,
+      "end": 19.307
+    },
+    {
+      "text": "рту",
+      "type": "word",
+      "start": 19.33,
+      "end": 19.528
+    },
+    {
+      "text": "зима.",
+      "type": "word",
+      "start": 19.586,
+      "end": 19.957
+    },
+    {
+      "text": "После",
+      "type": "word",
+      "start": 20.027,
+      "end": 20.305
+    },
+    {
+      "text": "пасты",
+      "type": "word",
+      "start": 20.34,
+      "end": 20.619
+    },
+    {
+      "text": "ментола",
+      "type": "word",
+      "start": 20.654,
+      "end": 21.014
+    },
+    {
+      "text": "во",
+      "type": "word",
+      "start": 21.048,
+      "end": 21.118
+    },
+    {
+      "text": "рту",
+      "type": "word",
+      "start": 21.141,
+      "end": 21.315
+    },
+    {
+      "text": "полно,",
+      "type": "word",
+      "start": 21.374,
+      "end": 21.85
+    },
+    {
+      "text": "датчики",
+      "type": "word",
+      "start": 21.919,
+      "end": 22.407
+    },
+    {
+      "text": "уже",
+      "type": "word",
+      "start": 22.453,
+      "end": 22.593
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 22.639,
+      "end": 22.685
+    },
+    {
+      "text": "взводе",
+      "type": "word",
+      "start": 22.732,
+      "end": 23.208
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 23.243,
+      "end": 23.301
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 23.37,
+      "end": 23.44
+    },
+    {
+      "text": "обычная",
+      "type": "word",
+      "start": 23.51,
+      "end": 23.881
+    },
+    {
+      "text": "вода",
+      "type": "word",
+      "start": 23.916,
+      "end": 24.137
+    },
+    {
+      "text": "кажется",
+      "type": "word",
+      "start": 24.195,
+      "end": 24.52
+    },
+    {
+      "text": "ледяной.",
+      "type": "word",
+      "start": 24.578,
+      "end": 25.147
+    },
+    {
+      "text": "Хотя",
+      "type": "word",
+      "start": 25.24,
+      "end": 25.472
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 25.507,
+      "end": 25.565
+    },
+    {
+      "text": "градуснике",
+      "type": "word",
+      "start": 25.611,
+      "end": 26.11
+    },
+    {
+      "text": "ничего",
+      "type": "word",
+      "start": 26.145,
+      "end": 26.459
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 26.505,
+      "end": 26.563
+    },
+    {
+      "text": "изменилось.",
+      "type": "word",
+      "start": 26.61,
+      "end": 27.225
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 27.26,
+      "end": 27.318
+    },
+    {
+      "text": "теперь",
+      "type": "word",
+      "start": 27.387,
+      "end": 27.666
+    },
+    {
+      "text": "поворот.",
+      "type": "word",
+      "start": 27.689,
+      "end": 28.189
+    },
+    {
+      "text": "Острый",
+      "type": "word",
+      "start": 28.223,
+      "end": 28.56
+    },
+    {
+      "text": "перец",
+      "type": "word",
+      "start": 28.595,
+      "end": 28.92
+    },
+    {
+      "text": "делает",
+      "type": "word",
+      "start": 29.013,
+      "end": 29.326
+    },
+    {
+      "text": "то",
+      "type": "word",
+      "start": 29.35,
+      "end": 29.431
+    },
+    {
+      "text": "же",
+      "type": "word",
+      "start": 29.501,
+      "end": 29.57
+    },
+    {
+      "text": "самое",
+      "type": "word",
+      "start": 29.605,
+      "end": 29.907
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 29.93,
+      "end": 29.953
+    },
+    {
+      "text": "датчиком",
+      "type": "word",
+      "start": 30.011,
+      "end": 30.395
+    },
+    {
+      "text": "жара",
+      "type": "word",
+      "start": 30.453,
+      "end": 30.731
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 30.766,
+      "end": 30.905
+    },
+    {
+      "text": "поэтому",
+      "type": "word",
+      "start": 31.021,
+      "end": 31.393
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 31.451,
+      "end": 31.556
+    },
+    {
+      "text": "жжёт.",
+      "type": "word",
+      "start": 31.625,
+      "end": 32.008
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 32.252,
+      "end": 32.322
+    },
+    {
+      "text": "учёные,",
+      "type": "word",
+      "start": 32.403,
+      "end": 32.833
+    },
+    {
+      "text": "которые",
+      "type": "word",
+      "start": 32.856,
+      "end": 33.146
+    },
+    {
+      "text": "нашли",
+      "type": "word",
+      "start": 33.193,
+      "end": 33.518
+    },
+    {
+      "text": "эти",
+      "type": "word",
+      "start": 33.587,
+      "end": 33.75
+    },
+    {
+      "text": "датчики",
+      "type": "word",
+      "start": 33.808,
+      "end": 34.191
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 34.226,
+      "end": 34.249
+    },
+    {
+      "text": "помощью",
+      "type": "word",
+      "start": 34.295,
+      "end": 34.655
+    },
+    {
+      "text": "перца",
+      "type": "word",
+      "start": 34.713,
+      "end": 35.039
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 35.073,
+      "end": 35.097
+    },
+    {
+      "text": "ментола,",
+      "type": "word",
+      "start": 35.143,
+      "end": 35.723
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 35.84,
+      "end": 35.898
+    },
+    {
+      "text": "две",
+      "type": "word",
+      "start": 35.967,
+      "end": 36.153
+    },
+    {
+      "text": "тысячи",
+      "type": "word",
+      "start": 36.211,
+      "end": 36.583
+    },
+    {
+      "text": "двадцать",
+      "type": "word",
+      "start": 36.617,
+      "end": 37.035
+    },
+    {
+      "text": "первом",
+      "type": "word",
+      "start": 37.082,
+      "end": 37.407
+    },
+    {
+      "text": "году",
+      "type": "word",
+      "start": 37.465,
+      "end": 37.778
+    },
+    {
+      "text": "получили",
+      "type": "word",
+      "start": 37.987,
+      "end": 38.556
+    },
+    {
+      "text": "Нобелевскую",
+      "type": "word",
+      "start": 38.638,
+      "end": 39.265
+    },
+    {
+      "text": "премию.",
+      "type": "word",
+      "start": 39.323,
+      "end": 39.845
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 40.019,
+      "end": 40.066
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 40.135,
+      "end": 40.17
+    },
+    {
+      "text": "тебя",
+      "type": "word",
+      "start": 40.217,
+      "end": 40.426
+    },
+    {
+      "text": "вода",
+      "type": "word",
+      "start": 40.472,
+      "end": 40.797
+    },
+    {
+      "text": "после",
+      "type": "word",
+      "start": 40.855,
+      "end": 41.122
+    },
+    {
+      "text": "мятной",
+      "type": "word",
+      "start": 41.169,
+      "end": 41.459
+    },
+    {
+      "text": "жвачки",
+      "type": "word",
+      "start": 41.505,
+      "end": 41.877
+    },
+    {
+      "text": "ледяная?",
+      "type": "word",
+      "start": 41.935,
+      "end": 42.527
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 42.643,
+      "end": 42.957
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 42.991,
+      "end": 43.026
+    },
+    {
+      "text": "комментах!",
+      "type": "word",
+      "start": 43.096,
+      "end": 43.932
+    }
+  ]
+}
