@@ -2,20 +2,20 @@ import numpy as np, json
 from scipy.io import wavfile
 
 FPS = 30
-# Word timings: ElevenLabs scribe (eleven_scribe_v1) transcription of all takes of episode 24 (sped up x1.07 with atempo before transcription) (vo_raw/all.wav + offsets.json).
+# Word timings: ElevenLabs scribe (eleven_scribe_v1) transcription of all takes of episode 25 (sped up x1.07 with atempo before transcription) (vo_raw/all.wav + offsets.json).
 # Punctuation and the letter ё come from the script; the words themselves were checked against scribe one by one.
 CHOSEN = [  # (out name, take, speaker, extra pause before, keywords, script)
-    ("01_narr", "01_narr_a", "narr", 0.0, ["РУКА", "ТЕНЬ", "ТЕМНОТУ."], "Чёрная рука держала тень Вована. И медленно тянула её в темноту."),
-    ("02_vovan", "02_vovan_a", "vovan", 0.6, ["СВИСТОК!"], "Свисток! У меня же есть свисток!"),
-    ("03_narr", "03_narr_a", "narr", 0.2, ["СВИСТНУЛ", "СИЛ."], "Вован свистнул изо всех сил."),
-    ("04_palych", "04_palych_a", "palych", 2.3, ["ВТОРОЙ", "НЕ", "ПРИВЫК."], "Второй раз не работает, Вован. Я привык."),
-    ("05_girl", "05_girl_a", "girl", 0.8, ["ТЯНЕТ", "ПРОЖЕКТОР!"], "Его тянет к двери! Гоша, прожектор!"),
-    ("06_gosha", "06_gosha_a", "gosha", 0.1, ["ДЕРЖИСЬ,", "СЕЙЧАС!"], "Держись, Вован! Сейчас!"),
-    ("07_narr", "07_narr_a", "narr", 0.8, ["ПРОЖЕКТОР", "ДВЕРЬ."], "Гоша развернул прожектор прямо на дверь."),
-    ("08_vovan", "08_vovan_b", "vovan", 2.4, ["ОТПУСТИЛО!", "ИДТИ!"], "Отпустило! Я могу идти!"),
-    ("09_girl", "09_girl_a", "girl", 0.6, ["ГДЕ", "ПАЛЫЧ?"], "Ребята… а где Палыч?"),
-    ("10_narr", "10_narr_a", "narr", 1.3, ["ПУСТО.", "СПИНОЙ", "ПОГАС"], "В двери было пусто. А за спиной у ребят погас второй прожектор."),
-    ("11_palych", "11_palych_a", "palych", 2.3, ["ЗДЕСЬ,"], "Я здесь, ребята."),
+    ("01_narr", "01_narr_a", "narr", 0.0, ["ТЕМНОТЕ.", "СПИНОЙ"], "Тело Палыча стояло в темноте. Прямо за спиной у ребят."),
+    ("02_girl", "02_girl_a", "girl", 0.6, ["ПРОЖЕКТОР!"], "Гоша! Разворачивай прожектор!"),
+    ("03_narr", "03_narr_a", "narr", 0.2, ["РВАНУЛ", "ТЁМНУЮ"], "Гоша рванул прожектор назад. Луч ударил в тёмную половину зала."),
+    ("04_gosha", "04_gosha_a", "gosha", 1.0, ["ПУСТО…", "НЕТ!"], "Пусто… Его там нет!"),
+    ("05_palych", "05_palych_a", "palych", 2.0, ["ТУТ,"], "Я тут, Гоша."),
+    ("06_vovan", "06_vovan_a", "vovan", 0.4, ["ДВЕРИ!", "БЫСТРО?"], "Он в двери! Как он так быстро?"),
+    ("07_girl", "07_girl_a", "girl", 0.4, ["ТЕМНОТЕ.", "ТЕМНО,"], "Он ходит по темноте. Где темно, там он и есть."),
+    ("08_narr", "08_narr_a", "narr", 0.6, ["СВЕТ", "ИСЧЕЗЛО."], "Гоша навёл свет на дверь. И тело снова исчезло."),
+    ("09_gosha", "09_gosha_a", "gosha", 1.1, ["ПРЯТАТЬСЯ?", "СВЕТЛО!"], "Ну и где ему теперь прятаться? Тут везде светло!"),
+    ("10_palych", "10_palych_b", "palych", 1.2, ["НЕ", "НОГИ."], "Не везде, Гоша. Посмотри себе под ноги."),
+    ("11_narr", "11_narr_a", "narr", 1.4, ["ТЕНИ", "БЕЛЫЕ", "ГЛАЗА."], "В тени Гоши на полу открылись белые глаза."),
 ]
 SPLICE = {}
 T0 = 0.8
