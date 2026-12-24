@@ -1,0 +1,610 @@
+{
+"words": [
+{
+"text": "А",
+"type": "word",
+"start": 0.08,
+"end": 0.12
+},
+{
+"text": "вы",
+"type": "word",
+"start": 0.16,
+"end": 0.24
+},
+{
+"text": "знали,",
+"type": "word",
+"start": 0.28,
+"end": 0.52
+},
+{
+"text": "что",
+"type": "word",
+"start": 0.6,
+"end": 0.7
+},
+{
+"text": "один",
+"type": "word",
+"start": 0.74,
+"end": 0.96
+},
+{
+"text": "шведский",
+"type": "word",
+"start": 1,
+"end": 1.4
+},
+{
+"text": "король",
+"type": "word",
+"start": 1.44,
+"end": 1.74
+},
+{
+"text": "пытался",
+"type": "word",
+"start": 1.78,
+"end": 2.2
+},
+{
+"text": "доказать,",
+"type": "word",
+"start": 2.26,
+"end": 2.66
+},
+{
+"text": "что",
+"type": "word",
+"start": 2.74,
+"end": 2.86
+},
+{
+"text": "кофе",
+"type": "word",
+"start": 3,
+"end": 3.26
+},
+{
+"text": "это",
+"type": "word",
+"start": 3.48,
+"end": 3.68
+},
+{
+"text": "яд?",
+"type": "word",
+"start": 3.78,
+"end": 4
+},
+{
+"text": "Нет?",
+"type": "word",
+"start": 4.4,
+"end": 4.66
+},
+{
+"text": "Тогда",
+"type": "word",
+"start": 4.88,
+"end": 5.1
+},
+{
+"text": "слушайте.",
+"type": "word",
+"start": 5.14,
+"end": 5.52
+},
+{
+"text": "Швеция,",
+"type": "word",
+"start": 5.96,
+"end": 6.46
+},
+{
+"text": "восемнадцатый",
+"type": "word",
+"start": 6.8,
+"end": 7.36
+},
+{
+"text": "век.",
+"type": "word",
+"start": 7.4,
+"end": 7.62
+},
+{
+"text": "Король",
+"type": "word",
+"start": 7.94,
+"end": 8.18
+},
+{
+"text": "Густав",
+"type": "word",
+"start": 8.22,
+"end": 8.54
+},
+{
+"text": "Третий",
+"type": "word",
+"start": 8.6,
+"end": 8.94
+},
+{
+"text": "кофе",
+"type": "word",
+"start": 9.22,
+"end": 9.46
+},
+{
+"text": "терпеть",
+"type": "word",
+"start": 9.52,
+"end": 9.9
+},
+{
+"text": "не",
+"type": "word",
+"start": 9.94,
+"end": 10.02
+},
+{
+"text": "мог.",
+"type": "word",
+"start": 10.08,
+"end": 10.26
+},
+{
+"text": "И,",
+"type": "word",
+"start": 10.56,
+"end": 10.58
+},
+{
+"text": "как",
+"type": "word",
+"start": 10.66,
+"end": 10.8
+},
+{
+"text": "гласит",
+"type": "word",
+"start": 10.84,
+"end": 11.18
+},
+{
+"text": "легенда,",
+"type": "word",
+"start": 11.24,
+"end": 11.68
+},
+{
+"text": "устроил",
+"type": "word",
+"start": 11.94,
+"end": 12.36
+},
+{
+"text": "опыт.",
+"type": "word",
+"start": 12.58,
+"end": 12.82
+},
+{
+"text": "Двум",
+"type": "word",
+"start": 13.22,
+"end": 13.44
+},
+{
+"text": "близнецам,",
+"type": "word",
+"start": 13.48,
+"end": 14.02
+},
+{
+"text": "приговорённым",
+"type": "word",
+"start": 14.1,
+"end": 14.64
+},
+{
+"text": "к",
+"type": "word",
+"start": 14.72,
+"end": 14.76
+},
+{
+"text": "казни,",
+"type": "word",
+"start": 14.86,
+"end": 15.2
+},
+{
+"text": "заменили",
+"type": "word",
+"start": 15.5,
+"end": 15.94
+},
+{
+"text": "её",
+"type": "word",
+"start": 15.96,
+"end": 16.04
+},
+{
+"text": "на",
+"type": "word",
+"start": 16.079,
+"end": 16.14
+},
+{
+"text": "пожизненное.",
+"type": "word",
+"start": 16.2,
+"end": 16.74
+},
+{
+"text": "Но",
+"type": "word",
+"start": 16.96,
+"end": 17.02
+},
+{
+"text": "с",
+"type": "word",
+"start": 17.08,
+"end": 17.1
+},
+{
+"text": "условием:",
+"type": "word",
+"start": 17.14,
+"end": 17.58
+},
+{
+"text": "один",
+"type": "word",
+"start": 17.78,
+"end": 17.98
+},
+{
+"text": "каждый",
+"type": "word",
+"start": 18.04,
+"end": 18.3
+},
+{
+"text": "день",
+"type": "word",
+"start": 18.34,
+"end": 18.54
+},
+{
+"text": "пьёт",
+"type": "word",
+"start": 18.58,
+"end": 18.78
+},
+{
+"text": "три",
+"type": "word",
+"start": 18.84,
+"end": 18.92
+},
+{
+"text": "кофейника",
+"type": "word",
+"start": 18.98,
+"end": 19.4
+},
+{
+"text": "кофе,",
+"type": "word",
+"start": 19.48,
+"end": 19.74
+},
+{
+"text": "другой",
+"type": "word",
+"start": 20.04,
+"end": 20.36
+},
+{
+"text": "три",
+"type": "word",
+"start": 20.62,
+"end": 20.74
+},
+{
+"text": "чайника",
+"type": "word",
+"start": 20.8,
+"end": 21.12
+},
+{
+"text": "чая.",
+"type": "word",
+"start": 21.18,
+"end": 21.44
+},
+{
+"text": "Следить",
+"type": "word",
+"start": 21.76,
+"end": 22.06
+},
+{
+"text": "поручили",
+"type": "word",
+"start": 22.08,
+"end": 22.46
+},
+{
+"text": "двум",
+"type": "word",
+"start": 22.5,
+"end": 22.66
+},
+{
+"text": "докторам.",
+"type": "word",
+"start": 22.72,
+"end": 23.08
+},
+{
+"text": "И",
+"type": "word",
+"start": 23.36,
+"end": 23.38
+},
+{
+"text": "знаете,",
+"type": "word",
+"start": 23.42,
+"end": 23.62
+},
+{
+"text": "кто",
+"type": "word",
+"start": 23.68,
+"end": 23.8
+},
+{
+"text": "умер",
+"type": "word",
+"start": 23.84,
+"end": 24.06
+},
+{
+"text": "первым?",
+"type": "word",
+"start": 24.1,
+"end": 24.4
+},
+{
+"text": "Сначала",
+"type": "word",
+"start": 24.62,
+"end": 25
+},
+{
+"text": "оба",
+"type": "word",
+"start": 25.26,
+"end": 25.4
+},
+{
+"text": "доктора.",
+"type": "word",
+"start": 25.46,
+"end": 25.76
+},
+{
+"text": "Потом",
+"type": "word",
+"start": 26.04,
+"end": 26.26
+},
+{
+"text": "сам",
+"type": "word",
+"start": 26.48,
+"end": 26.64
+},
+{
+"text": "король:",
+"type": "word",
+"start": 26.68,
+"end": 26.96
+},
+{
+"text": "в",
+"type": "word",
+"start": 27.38,
+"end": 27.4
+},
+{
+"text": "тысяча",
+"type": "word",
+"start": 27.46,
+"end": 27.78
+},
+{
+"text": "семьсот",
+"type": "word",
+"start": 27.84,
+"end": 28.16
+},
+{
+"text": "девяносто",
+"type": "word",
+"start": 28.2,
+"end": 28.6
+},
+{
+"text": "втором",
+"type": "word",
+"start": 28.64,
+"end": 28.9
+},
+{
+"text": "его",
+"type": "word",
+"start": 28.96,
+"end": 29.08
+},
+{
+"text": "застрелили",
+"type": "word",
+"start": 29.12,
+"end": 29.6
+},
+{
+"text": "на",
+"type": "word",
+"start": 29.64,
+"end": 29.7
+},
+{
+"text": "балу-маскараде.",
+"type": "word",
+"start": 29.74,
+"end": 30.48
+},
+{
+"text": "А",
+"type": "word",
+"start": 30.7,
+"end": 30.74
+},
+{
+"text": "из",
+"type": "word",
+"start": 30.78,
+"end": 30.86
+},
+{
+"text": "близнецов",
+"type": "word",
+"start": 30.88,
+"end": 31.38
+},
+{
+"text": "первым",
+"type": "word",
+"start": 31.46,
+"end": 31.82
+},
+{
+"text": "умер…",
+"type": "word",
+"start": 31.9,
+"end": 32.14
+},
+{
+"text": "любитель",
+"type": "word",
+"start": 32.479,
+"end": 32.9
+},
+{
+"text": "чая.",
+"type": "word",
+"start": 33,
+"end": 33.24
+},
+{
+"text": "В",
+"type": "word",
+"start": 33.52,
+"end": 33.56
+},
+{
+"text": "восемьдесят",
+"type": "word",
+"start": 33.64,
+"end": 34.24
+},
+{
+"text": "три",
+"type": "word",
+"start": 34.28,
+"end": 34.38
+},
+{
+"text": "года.",
+"type": "word",
+"start": 34.44,
+"end": 34.7
+},
+{
+"text": "Сегодня",
+"type": "word",
+"start": 35,
+"end": 35.28
+},
+{
+"text": "шведы",
+"type": "word",
+"start": 35.34,
+"end": 35.64
+},
+{
+"text": "одни",
+"type": "word",
+"start": 35.88,
+"end": 36.06
+},
+{
+"text": "из",
+"type": "word",
+"start": 36.08,
+"end": 36.18
+},
+{
+"text": "главных",
+"type": "word",
+"start": 36.22,
+"end": 36.52
+},
+{
+"text": "кофеманов",
+"type": "word",
+"start": 36.56,
+"end": 36.96
+},
+{
+"text": "планеты.",
+"type": "word",
+"start": 37.02,
+"end": 37.42
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 37.66,
+"end": 37.78
+},
+{
+"text": "такое",
+"type": "word",
+"start": 37.82,
+"end": 38.08
+},
+{
+"text": "было",
+"type": "word",
+"start": 38.12,
+"end": 38.28
+},
+{
+"text": "дело.",
+"type": "word",
+"start": 38.32,
+"end": 38.54
+}
+]
+}
