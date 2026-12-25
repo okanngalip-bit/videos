@@ -1,108 +1,132 @@
-# ================= episode 25 «Под ногами» =================
-LAST = '11_narr'
-T_SW1 = WT('03_narr', 'ЛУЧ') - 0.75            # Gosha swings the lamp back to the dark half
-SW_D = 1.1
-T_GONE1 = T_SW1 + SW_D - 0.25                 # the beam arrives: the body is gone
-T_DOOR = LT('05_palych') - 1.0                # the body is in the doorway now
-T_SW2 = WT('08_narr', 'НАВЁЛ') - 0.1          # back to the door
-T_GONE2 = T_SW2 + SW_D - 0.25
-T_EYES = WT('11_narr', 'ОТКРЫЛИСЬ')           # white eyes open in Gosha's shadow
+# ================= episode 26 «За прожектором» =================
+LAST = '12_narr'
+T_FREEZE = LT('02_gosha') - 0.4                 # Gosha can't move
+T_WALK0 = WT('03_girl', 'СВЕТИ')                # Vovan runs to the floodlight
+T_WALK1 = WT('04_narr', 'ОПУСТИЛ') + 0.1
+T_TILT = WT('04_narr', 'ОПУСТИЛ') + 0.1         # Vovan tilts it down to Gosha's feet
+TILT_D = 1.2
+T_HIT = WT('04_narr', 'ЛУЧ')                    # the beam hits the shadow: hiss
+T_FREE = WT('05_gosha', 'ОТПУСТИЛО!') - 0.1
+T_LOOK = WT('07_vovan', 'ПРОЖЕКТОРОМ.')         # everybody looks at the lamp
+T_ARM = WT('08_narr', 'МЕДЛЕННО') - 0.3          # black arm creeps out from behind the lamp
+ARM_D = 2.6
+T_FACE = LT('09_palych') - 0.4                  # eyes + grin in the lamp's own shadow
+T_COVER = WT('10_narr', 'ЛЕГЛА') - 0.2           # the hand slides onto the glass
+T_OUT = WT('12_narr', 'ТЕМНО.') - 0.1            # total darkness
 
 
 def S(name, d=0.2):
-    if name == '12_final': return LEND(LAST) + 0.15
+    if name == '13_final': return LEND(LAST) + 0.15
     return LT(name) - d
 
 
 def power(t):
     dip = max(0.0, math.sin(t*2.1)*math.sin(t*17.0) - 0.74)
-    return 1.0 - 0.8*dip
+    p = 1.0 - 0.8*dip
+    c = smooth((t - T_COVER)/2.4)                    # the hand covers the glass
+    fl = 0.75 + 0.25*math.sin(t*31) if T_COVER < t < T_OUT else 1.0
+    p *= lerp(1.0, 0.16, c)*fl
+    p *= 1 - smooth((t - T_OUT)/0.35)
+    return p
 
 
 def power_r(t): return 0.0
 
 
-GX, GIRLX, VX = 510, 1180, 730
-PX, PY, PSC = -150, FLOOR + 34, 0.88
+GX, GIRLX = 510, 1180
 LAMP_L = (290, 1790 - 510)
 ANG_DOOR = math.atan2(930 - LAMP_L[1], -170 - LAMP_L[0])
-BX, BY = 1850, FEET - 50
-ANG_R = math.atan2(1000 - LAMP_L[1], BX - LAMP_L[0])
-YAW_D, YAW_R = -1.25, 1.2
+EYE0 = (435, 1518)                               # where ep 25 left the eyes in Gosha's shadow
+ANG_DOWN = math.atan2(EYE0[1] + 40 - LAMP_L[1], EYE0[0] - LAMP_L[0])
+YAW_D, YAW_DOWN = -1.25, 0.9
+BEHIND = (175, 1150)                             # the dark spot behind the floodlight head
+VX0, VY0 = 730, FEET + 20
+VX1, VY1 = 420, FEET - 40
 
 
-def aim(t):
-    """0 = at the door, 1 = at the dark right half"""
-    return smooth((t - T_SW1)/SW_D) - smooth((t - T_SW2)/SW_D)
+def tilt(t): return smooth((t - T_TILT)/TILT_D)
+def ang(t): return lerp(ANG_DOOR, ANG_DOWN, tilt(t))
+def yaw(t): return lerp(YAW_D, YAW_DOWN, tilt(t))
+def door_lit(t): return clamp(1 - 2.5*tilt(t))
+def walk(t): return smooth((t - T_WALK0)/(T_WALK1 - T_WALK0))
 
 
-def ang(t): return lerp(ANG_DOOR, ANG_R, aim(t))
-def yaw(t): return lerp(YAW_D, YAW_R, aim(t))
-
-
-def door_lit(t):
-    return clamp(1 - 3*aim(t))
+def vovan_xy(t):
+    u = walk(t)
+    return lerp(VX0, VX1, u), lerp(VY0, VY1, u)
 
 
 def gosha_state(t):
     x, y = GX, FEET + 10
-    u = aim(t)
-    p = dict(la=(26, 30), ra=(24, 30), look=(lerp(-1, 1, u), -0.1), brow=1.0, pale=0.3,
-             mouth=max(mouth_env('04_gosha', t), mouth_env('09_gosha', t)))
-    tw = 0.5 + 0.5*math.sin(yaw(t))
-    a = ik(-1, (LAMP_L[0] - 40 - x)/KID_S, (LAMP_L[1] - 10 + 30*tw - y)/KID_S + 270)
-    b = ik(1, (LAMP_L[0] + 70 - 60*tw - x)/KID_S, (LAMP_L[1] + 20 - y)/KID_S + 270)
+    p = dict(look=(-1, -0.1), brow=1.0, pale=0.3,
+             mouth=max(mouth_env('02_gosha', t), mouth_env('05_gosha', t)))
+    a = ik(-1, (LAMP_L[0] - 40 - x)/KID_S, (LAMP_L[1] - 10 - y)/KID_S + 270)
+    b = ik(1, (LAMP_L[0] + 60 - x)/KID_S, (LAMP_L[1] + 20 - y)/KID_S + 270)
     p['la'], p['ra'] = a, b
-    if t > S('10_palych') + 0.6:                 # looks down at his feet
-        p['look'] = (0.3, 0.9); p['brow'] = 1.0
+    if T_FREEZE < t < T_FREE:
+        p['tremble'] = t*0.07; p['sx'] = 3*math.sin(t*11); p['look'] = (0.2, 0.9)   # frozen, staring at his feet
+    if t >= T_FREE:                                   # lets go of the lamp, steps aside
+        k = smooth((t - T_FREE)/0.6)
+        p['la'] = (lerp(a[0], 24, k), lerp(a[1], 20, k)); p['ra'] = (lerp(b[0], 28, k), lerp(b[1], 30, k))
+        p['look'] = (0.6, 0.4) if t < S('06_girl') else (-1, -0.3)
+        p['pale'] = 0.2
+    if t > T_FACE: p['look'] = (-1, -0.4)
     return x, y, p, 1
 
 
 def vovan_pose(t):
-    p = dict(la=(22, 14), ra=(30, 40), look=(1, 0.05), brow=1.0, pale=0.0,
-             mouth=mouth_env('06_vovan', t))
-    u = aim(t)
-    p['look'] = (lerp(-1, 1, u), 0.05)
-    if T_DOOR < t < T_SW2 + 0.5:
-        p['look'] = (-1, 0.0)
-        p['tremble'] = t*0.07; p['sx'] = 4*math.sin(t*9)       # frozen with fear, staring at the door
-    if t > S('10_palych') + 0.9: p['look'] = (-0.6, 0.8)
-    return p
+    x, y = vovan_xy(t)
+    p = dict(la=(22, 14), ra=(30, 40), look=(-1, 0.05), brow=1.0, pale=0.0, mouth=mouth_env('07_vovan', t))
+    u = walk(t)
+    if 0 < u < 1:
+        p['la'] = (lerp(22, 60, math.sin(u*math.pi)), 30); p['ra'] = (lerp(30, 70, math.sin(u*math.pi)), 30)
+    if t >= T_WALK1 - 0.3:                           # hands on the floodlight
+        hy = LAMP_L[1] + 30*tilt(t)
+        a = ik(-1, (LAMP_L[0] - 60 - x)/KID_S, (hy - 30 - y)/KID_S + 270)
+        b = ik(1, (LAMP_L[0] + 40 - x)/KID_S, (hy + 10 - y)/KID_S + 270)
+        k = smooth((t - T_WALK1 + 0.3)/0.3)
+        p['la'] = (lerp(p['la'][0], a[0], k), lerp(p['la'][1], a[1], k)); p['ra'] = (lerp(p['ra'][0], b[0], k), lerp(p['ra'][1], b[1], k))
+        p['look'] = (0.4, 0.8) if t < T_FREE else (-0.6, -0.2)
+    if t > T_FACE:
+        p['look'] = (-1, -0.5); p['tremble'] = t*0.07; p['sx'] = 3*math.sin(t*9)
+    return x, y, p
 
 
 def girl_pose(t):
-    p = dict(la=(26, 60), ra=(34, 118), look=(1, 0.0), brow=1.0, pale=0.4,
-             mouth=max(mouth_env('02_girl', t), mouth_env('07_girl', t)))
-    k = smooth((t - S('02_girl'))/0.3)*(1 - smooth((t - T_SW1 - 0.4)/0.6))
-    if k > 0: p['la'] = (lerp(26, 105, k), lerp(60, 15, k)); p['look'] = (-1, 0.1)     # points: the lamp!
-    if t > T_SW1: p['look'] = (lerp(-1, 1, aim(t)), 0.05)
-    if t > T_DOOR + 0.3: p['look'] = (-1, 0.05)
-    if t > S('10_palych') + 0.9: p['look'] = (-1, 0.7)
+    p = dict(la=(26, 60), ra=(34, 118), look=(-1, 0.3), brow=1.0, pale=0.4,
+             mouth=max(mouth_env('03_girl', t), mouth_env('06_girl', t), mouth_env('11_girl', t)))
+    k = smooth((t - S('03_girl'))/0.3)*(1 - smooth((t - T_TILT)/0.6))
+    if k > 0: p['la'] = (lerp(26, 105, k), lerp(60, 15, k)); p['look'] = (-1, 0.1)     # points at the lamp
+    if t > S('06_girl'): p['look'] = (-1, -0.2)
+    if t > S('11_girl'):
+        p['la'] = (150, 20); p['ra'] = (150, 20); p['look'] = (-1, -0.3)             # hands up to her face
     return p
 
 
 # ---------- props ----------
-def draw_lamp_tripod(ctx, x, y, yw, on):
+def draw_lamp_tripod(ctx, x, y, yw, on, tl=0.0):
     ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_width(16); setc(ctx, hexc('#2b2d31'))
     for dx in (-80, 0, 80):
         ctx.move_to(x, y - 330); ctx.line_to(x + dx, y); ctx.stroke()
     ctx.move_to(x, y - 330); ctx.line_to(x, y - 450); ctx.stroke()
     setc(ctx, hexc('#1f5c3a')); rrect(ctx, x - 60, y - 66, 120, 66, 8); ctx.fill()
-    ctx.save(); ctx.translate(x, y - 510); ctx.rotate(-0.15*math.cos(yw))
+    rot = -0.15*math.cos(yw) + 0.55*tl
+    ctx.save(); ctx.translate(x, y - 510); ctx.rotate(rot)
     setc(ctx, hexc('#d7a62c')); rrect(ctx, -100, -70, 200, 140, 14); ctx.fill()
     fw = max(10, 82*math.cos(yw)); fx = 100*math.sin(yw)*0.85
     setc(ctx, hexc('#9b7a22')); rrect(ctx, fx - fw - 8, -62, 2*fw + 16, 124, 10); ctx.fill()
     ctx.restore()
     e = EMIT['ctx']
     if on > 0.02 and e is not None:
-        e.set_matrix(ctx.get_matrix()); e.save(); e.translate(x, y - 510); e.rotate(-0.15*math.cos(yw))
-        setc(e, (1, 0.98, 0.92, 0.95*on)); rrect(e, fx - fw, -54, 2*fw, 108, 8); e.fill(); e.restore()
+        e.set_matrix(ctx.get_matrix()); e.save(); e.translate(x, y - 510); e.rotate(rot)
+        setc(e, (1, 0.98, 0.92, 0.95*min(1, on))); rrect(e, fx - fw, -54, 2*fw, 108, 8); e.fill(); e.restore()
+    return rot, fx
 
 
 def beam(ctx, t):
     e = EMIT['ctx']
     if e is None: return
-    a0 = ang(t); x0, y0 = LAMP_L; L = 1500
+    a0 = ang(t); x0, y0 = LAMP_L; L = lerp(1500, 700, tilt(t))
     e.set_matrix(ctx.get_matrix()); e.save()
     g = cairo.LinearGradient(x0, y0, x0 + L*math.cos(a0), y0 + L*math.sin(a0))
     a = 0.2*power(t)
@@ -112,8 +136,9 @@ def beam(ctx, t):
     for s in (-0.2, 0.2):
         e.line_to(x0 + L*math.cos(a0 + s), y0 + L*math.sin(a0 + s))
     e.close_path(); e.fill(); e.restore()
-
-
+    if tilt(t) > 0.5:                                    # the hot spot on the floor at Gosha's feet
+        e.save(); e.set_matrix(ctx.get_matrix())
+        setc(e, (1, 0.97, 0.88, 0.22*power(t)*smooth((tilt(t) - 0.5)/0.5))); ellipse(e, EYE0[0] + 20, EYE0[1] + 60, 150, 55); e.fill(); e.restore()
 def corridor(ctx, t):
     k = door_lit(t)
     ctx.save(); ctx.rectangle(-430, FLOOR - 860, 480, 860); ctx.clip()
@@ -128,87 +153,100 @@ def corridor(ctx, t):
     ctx.restore()
 
 
-def body_dark(ctx, t, x, y, k, mo_name, lean=0.0):
-    """Palych's body in the dark: dim figure, glowing eyes and the grin"""
-    if k < 0.01: return
-    s = PSC
-    mo = mouth_env(mo_name, t)
-    ctx.save(); ctx.translate(x, y); ctx.rotate(-lean); ctx.translate(-x, -y)
-    ctx.push_group()
-    draw_person(ctx, 'palych', x, y, s, dict(la=(8, 5), ra=(10, 8), look=(-0.7, 0.1), copy=1.0, smile=1.0, mouth=mo,
-                                             brow=-0.4, pale=0.75))
-    g = ctx.pop_group()
-    ctx.set_source(g); ctx.paint_with_alpha(k)
-    ctx.restore()
-    hx, hy = x + math.sin(lean)*(-700*s), y - 700*s
-    bl = 0.1 if int(t*2.3) % 9 == 4 else 1.0
-    for kk in (-1, 1):
-        emit_ellipse(ctx, hx + kk*48*s - 4, hy + 5*s, 8, 8*bl, (1, 1, 0.95, k))
-    e = EMIT['ctx']
-    if e is not None:
-        e.set_matrix(ctx.get_matrix()); w = 74*s; my = hy + 72*s
-        setc(e, (0.9, 0.88, 0.8, 0.75*k))
-        for i in range(-3, 4):
-            e.move_to(hx + i*w/4.5 - 5*s, my); e.line_to(hx + i*w/4.5 + 5*s, my); e.line_to(hx + i*w/4.5, my + 10*s); e.close_path(); e.fill()
-
-
-def body_right(ctx, t):
-    k = 1 - smooth((t - T_GONE1)/0.15)
-    body_dark(ctx, t, BX, BY, k, '__none__')
-
-
-def body_door(ctx, t):
-    k = smooth((t - T_DOOR)/0.6)*(1 - smooth((t - T_GONE2)/0.15))
-    body_dark(ctx, t, PX, PY, k, '05_palych' if t < S('07_girl') else '__none__')
-
-
-def puff(ctx, t, t0, x, y):
-    k = t - t0
-    if not (0 < k < 1.2): return
-    for i in range(8):
-        q = (k*1.2 + i/8) % 1.0
-        setc(ctx, (0.08, 0.07, 0.09, 0.5*(1 - q)*(1 - smooth((k - 0.7)/0.5))))
-        circle(ctx, x + 60*math.sin(i*2.3) + 40*q*math.cos(i), y - 300*q - 150*i/8, 30 + 60*q); ctx.fill()
-
-
-EYE_U = 0.5
-
-
-def shadow_eyes_pos(t):
-    sx = GX + shadow_off(t)
-    return lerp(GX, sx, EYE_U), lerp(FEET + 6, FLOOR, EYE_U)
-
-
-def shadow_off(t):
-    return lerp(-150, 320, aim(t))
+# ---------- the creature ----------
+def eyes_pos(t):
+    """the eyes in Gosha's shadow; after the hit they shrink and slide to the lamp base"""
+    k = smooth((t - T_HIT - 0.3)/1.3)
+    return lerp(EYE0[0], LAMP_L[0] + 20, k), lerp(EYE0[1], 1760, k)
 
 
 def shadow_eyes(ctx, t):
-    k = smooth((t - T_EYES)/0.35)
-    if k < 0.01: return
-    x, y = shadow_eyes_pos(t)
+    if t > T_HIT + 1.7: return
+    x, y = eyes_pos(t)
+    sq = 1 - 0.55*smooth((t - T_HIT)/0.3)                  # squints in the light
+    fade = 1 - smooth((t - T_HIT - 1.2)/0.5)
     bl = 0.1 if int(t*2.0) % 7 == 3 else 1.0
     for kk in (-1, 1):
-        emit_ellipse(ctx, x + kk*30, y, 15, 7*k*bl, (1, 1, 0.95, 1.0))
-    g = smooth((t - T_EYES - 1.6)/0.6)
+        emit_ellipse(ctx, x + kk*30*sq, y, 15*sq, 7*bl*sq, (1, 1, 0.95, fade))
     e = EMIT['ctx']
-    if g > 0.01 and e is not None:
+    g = 1 - smooth((t - T_HIT)/0.3)
+    if g > 0.01 and e is not None:                          # the grin (as ep 25 ended)
         e.set_matrix(ctx.get_matrix()); setc(e, (0.92, 0.9, 0.82, 0.8*g))
         for i in range(-4, 5):
             mx = x + i*11
-            e.move_to(mx - 5, y + 26); e.line_to(mx + 5, y + 26); e.line_to(mx, y + 26 + 9*g); e.close_path(); e.fill()
+            e.move_to(mx - 5, y + 26); e.line_to(mx + 5, y + 26); e.line_to(mx, y + 35); e.close_path(); e.fill()
 
 
-def shadows(ctx, t, gp, vp, ip):
-    off = shadow_off(t)
-    a = 0.6
-    host_shadow(ctx, 'girl', ip, a, GIRLX, FEET + 40, GIRLX + off)
-    host_shadow(ctx, 'vovan', vp, a, VX, FEET + 20, VX + off)
-    host_shadow(ctx, 'gosha', gp, 0.75, GX, FEET + 10, GX + off)
-    k = smooth((t - T_EYES + 0.6)/0.8)           # the shadow at his feet gets darker
-    if k > 0.01:
-        x, y = shadow_eyes_pos(t)
-        setc(ctx, (0.0, 0.0, 0.01, 0.55*k)); ellipse(ctx, x, y + 4, 95, 40); ctx.fill()
+def shadow_blot(ctx, t):
+    """the dark blot in Gosha's shadow that hisses and slides away"""
+    k = 1 - smooth((t - T_HIT - 1.2)/0.5)
+    if k < 0.01: return
+    x, y = eyes_pos(t)
+    sq = 1 - 0.5*smooth((t - T_HIT)/0.3)
+    setc(ctx, (0.0, 0.0, 0.01, 0.6*k)); ellipse(ctx, x, y + 4, 95*sq, 40*sq); ctx.fill()
+
+
+def hiss_smoke(ctx, t):
+    k = t - T_HIT
+    if not (0 < k < 1.4): return
+    x, y = EYE0
+    for i in range(7):
+        q = (k*1.1 + i/7) % 1.0
+        setc(ctx, (0.07, 0.06, 0.08, 0.45*(1 - q)*(1 - smooth((k - 0.8)/0.6))))
+        circle(ctx, x + 70*math.sin(i*2.1) + 30*q, y - 160*q, 20 + 40*q); ctx.fill()
+
+
+def lamp_shadow(ctx, t):
+    """the floodlight's own shadow: a dark patch behind its head, where the light never reaches"""
+    k = smooth((t - T_TILT)/1.0)
+    if k < 0.01: return
+    bx, by = BEHIND
+    g = cairo.RadialGradient(bx, by, 10, bx, by, 230)
+    g.add_color_stop_rgba(0, 0, 0, 0.01, 0.85*k); g.add_color_stop_rgba(1, 0, 0, 0.01, 0)
+    ctx.set_source(g); ellipse(ctx, bx, by, 230, 200); ctx.fill()
+
+
+def black_arm(ctx, t, rot):
+    """a long black arm creeps out from behind the lamp and lays its hand on the glass"""
+    k = smooth((t - T_ARM)/ARM_D)
+    if k < 0.01: return
+    e = EMIT['ctx']
+    if e is None: return
+    c = smooth((t - T_COVER)/2.0)
+    hx0, hy0 = LAMP_L[0] - 60, LAMP_L[1] - 150          # hovering above the head
+    cx, cy = LAMP_L[0] + 60, LAMP_L[1] + 10             # on the glass
+    hx = lerp(BEHIND[0] - 10, lerp(hx0, cx, c), k); hy = lerp(BEHIND[1] + 20, lerp(hy0, cy, c), k)
+    e.save(); e.set_matrix(ctx.get_matrix())
+    e.set_line_cap(cairo.LINE_CAP_ROUND); e.set_line_join(cairo.LINE_JOIN_ROUND)
+    setc(e, (0.02, 0.015, 0.03, 0.97))
+    e.set_line_width(30)
+    mx, my = lerp(BEHIND[0], hx, 0.5) - 40, min(BEHIND[1], hy) - 70
+    e.move_to(BEHIND[0] - 20, BEHIND[1] + 30); e.curve_to(mx, my, mx + 40, my, hx, hy); e.stroke()
+    ellipse(e, hx, hy, 40, 30); e.fill()
+    e.set_line_width(11)
+    for i in range(5):                                       # long fingers, spread over the glass
+        a = -0.9 + i*0.42 + 0.6*c
+        L = 95 + 25*math.sin(i*1.7)
+        fx, fy = hx + L*math.cos(a), hy + L*math.sin(a)
+        e.move_to(hx, hy); e.curve_to(hx + 0.6*L*math.cos(a - 0.2), hy + 0.6*L*math.sin(a - 0.2), fx, fy - 6, fx, fy); e.stroke()
+    e.restore()
+
+
+def creature_face(ctx, t):
+    k = smooth((t - T_FACE)/0.6)
+    if k < 0.01: return
+    bx, by = BEHIND[0] - 10, BEHIND[1] - 40
+    bl = 0.1 if int(t*2.2) % 8 == 5 else 1.0
+    for kk in (-1, 1):
+        emit_ellipse(ctx, bx + kk*34, by, 14, 9*bl*k, (1, 1, 0.95, k))
+    e = EMIT['ctx']
+    g = smooth((t - T_FACE - 0.5)/0.6)
+    if g > 0.01 and e is not None:
+        e.save(); e.set_matrix(ctx.get_matrix()); setc(e, (0.92, 0.9, 0.82, 0.85*g))
+        for i in range(-5, 6):
+            mx = bx + i*10; my = by + 46 + 0.6*abs(i)**1.6*-1
+            e.move_to(mx - 5, my); e.line_to(mx + 5, my); e.line_to(mx, my + 11*g); e.close_path(); e.fill()
+        e.restore()
 
 
 def clear_emit(ctx, fn):
@@ -218,47 +256,59 @@ def clear_emit(ctx, fn):
     fn(e); e.restore()
 
 
+def shadows(ctx, t, gp, vp, vx, vy, ip):
+    p = power(t)
+    if p < 0.02: return
+    off = lerp(-150, -60, tilt(t))
+    a = 0.6*min(1, p)
+    host_shadow(ctx, 'girl', ip, a, GIRLX, FEET + 40, GIRLX + off*0.8)
+    host_shadow(ctx, 'vovan', vp, a, vx, vy, vx + off)
+    ga = lerp(0.75, 0.3, tilt(t))*min(1, p)                 # light from above: Gosha's shadow shrinks
+    host_shadow(ctx, 'gosha', gp, ga, GX, FEET + 10, GX + lerp(-150, -40, tilt(t)))
+
+
 def world(ctx, t):
     draw_gym(ctx); draw_switch(ctx, 0.0)
     gx, gy, gp, gflip = gosha_state(t)
-    vp = vovan_pose(t); ip = girl_pose(t)
-    shadows(ctx, t, gp, vp, ip)
+    vx, vy, vp = vovan_pose(t); ip = girl_pose(t)
+    shadows(ctx, t, gp, vp, vx, vy, ip)
     ctx.save(); ctx.rectangle(-430, FLOOR - 860, 480, 860 + 60); ctx.clip()
     corridor(ctx, t)
-    body_door(ctx, t)
     clear_emit(ctx, lambda e: None)
     ctx.restore()
-    puff(ctx, t, T_GONE2, PX, PY - 300)
-    body_right(ctx, t)
-    puff(ctx, t, T_GONE1, BX, BY - 300)
+    lamp_shadow(ctx, t)
+    shadow_blot(ctx, t)
     whistle_floor(ctx, -30, FEET + 30)
     beam(ctx, t)
     draw_tripod(ctx, 2260, 1790, -1, 0.0)
+    shadow_eyes(ctx, t)
+    draw_person(ctx, 'vovan', vx, vy, KID_S, vp)
+    clear_emit(ctx, lambda c: draw_person(c, 'vovan', vx, vy, KID_S, vp))
     def figs(c):
         draw_person(c, 'gosha', gx, gy, KID_S, gp)
         draw_person(c, 'girl', GIRLX, FEET + 40, GIRL_S, ip)
-        draw_person(c, 'vovan', VX, FEET + 20, KID_S, vp)
     figs(ctx)
-    clear_emit(ctx, figs)
-    draw_lamp_tripod(ctx, LAMP_L[0], 1790, yaw(t), power(t))
-    shadow_eyes(ctx, t)
+    hiss_smoke(ctx, t)
+    rot, fx = draw_lamp_tripod(ctx, LAMP_L[0], 1790, yaw(t), power(t), tilt(t))
+    creature_face(ctx, t)
+    black_arm(ctx, t, rot)
 
 
 def lights(ctx, t):
-    pL = power(t); u = aim(t)
+    pL = power(t); u = tilt(t)
     z = max(ctx.get_matrix().xx, 0.7)
     out = []
     lx, ly = dev(ctx, *LAMP_L)
     out.append((lx, ly, 0.10*pL, LAMP, 1300*z, 40*z))
-    out.append((lx, ly, 1.5*pL*(1 - 0.68*u), LAMP, 1700*z, 0, ang(t), 0.33))
+    out.append((lx, ly, 1.5*pL*(1 - 0.3*u), LAMP, lerp(1700, 1100, u)*z, 0, ang(t), lerp(0.33, 0.5, u)))
     dk = door_lit(t)
     if dk > 0.01:
         bx, by = dev(ctx, 100, 1150)
         out.append((bx, by, 0.28*dk*pL, LAMP, 800*z, 0))
     if u > 0.01:
-        bx, by = dev(ctx, 1500, 1350)
-        out.append((bx, by, 0.22*u*pL, LAMP, 1100*z, 0))
-    k = 0.04 + 0.04*pL
+        bx, by = dev(ctx, EYE0[0] + 20, EYE0[1] + 60)
+        out.append((bx, by, 0.35*u*pL, LAMP, 900*z, 0))
+    k = 0.01 + 0.07*pL
     return out, (AMB[0] + k, AMB[1] + k*0.97, AMB[2] + k*0.93)
 
 
@@ -266,96 +316,101 @@ def sh(t, t0, a=5, w=0.5): return a*clamp(1 - abs(t - t0)/w)
 
 
 # ---------- scenes ----------
-def scene1(ctx, t):   # where ep 24 stopped: Palych's body in the dark behind them
-    k = smooth(t/4.5)
-    begin(ctx, zoom=lerp(1.9, 0.95, k), cx=lerp(BX, 1150, k), cy=lerp(1100, 1150, k), shake=1.0, t=t)
+def scene1(ctx, t):   # where ep 25 stopped: eyes in Gosha's shadow
+    k = smooth(t/4.0)
+    begin(ctx, zoom=lerp(2.4, 1.45, k), cx=lerp(EYE0[0] + 10, 560, k), cy=lerp(EYE0[1] - 120, FEET - 380, k), shake=1.0, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene2(ctx, t):   # the girl: Gosha, turn the floodlight!
-    a = S('02_girl'); k = smooth((t - a)/2.6)
-    begin(ctx, zoom=lerp(1.7, 1.85, k), cx=GIRLX - 60, cy=FEET - 330, shake=1.5, t=t)
+def scene2(ctx, t):   # Gosha: I can't move!
+    a = S('02_gosha'); k = smooth((t - a)/3.0)
+    begin(ctx, zoom=lerp(1.65, 1.8, k), cx=GX + 20, cy=FEET - 400, shake=1.4, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene3(ctx, t):   # he swings it - the beam hits the dark half: nobody
-    a = S('03_narr'); k = smooth((t - a)/4.0)
-    begin(ctx, zoom=lerp(0.9, 0.82, k), cx=lerp(1250, 1400, k), cy=lerp(1150, 1120, k), shake=0.6 + sh(t, T_GONE1), t=t)
+def scene3(ctx, t):   # girl: Vovan! shine under his feet!
+    a = S('03_girl'); k = smooth((t - a)/2.6)
+    begin(ctx, zoom=lerp(1.6, 1.7, k), cx=GIRLX - 120, cy=FEET - 320, shake=1.5, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene4(ctx, t):   # Gosha: empty... he's not there!
-    a = S('04_gosha'); k = smooth((t - a)/3.0)
-    begin(ctx, zoom=lerp(1.6, 1.75, k), cx=GX + 60, cy=FEET - 430, shake=0.8, t=t)
+def scene4(ctx, t):   # Vovan tilts the lamp down - the beam hits the shadow
+    a = S('04_narr'); k = smooth((t - a)/4.0)
+    begin(ctx, zoom=lerp(1.0, 1.15, k), cx=lerp(620, 470, k), cy=lerp(1330, 1400, k), shake=0.6 + sh(t, T_HIT + 0.1, 6), t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene5(ctx, t):   # "I'm here, Gosha" - from the doorway
-    a = S('05_palych'); k = smooth((t - a)/3.0)
-    begin(ctx, zoom=lerp(1.4, 1.6, k), cx=lerp(-60, -110, k), cy=lerp(940, 900, k), shake=0.6 + sh(t, T_DOOR + 0.3, 4), t=t)
+def scene5(ctx, t):   # Gosha: let go! where did it go?
+    a = S('05_gosha'); k = smooth((t - a)/3.2)
+    begin(ctx, zoom=lerp(1.45, 1.55, k), cx=lerp(500, 470, k), cy=FEET - 420, shake=0.5, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene6(ctx, t):   # Vovan: he's in the door! how so fast?
-    a = S('06_vovan'); k = smooth((t - a)/2.8)
-    begin(ctx, zoom=lerp(1.25, 1.35, k), cx=lerp(280, 240, k), cy=FEET - 450, shake=1.0, t=t)
+def scene6(ctx, t):   # girl: quiet. where is it darkest now?
+    a = S('06_girl'); k = smooth((t - a)/3.0)
+    begin(ctx, zoom=lerp(1.6, 1.75, k), cx=GIRLX - 80, cy=FEET - 330, shake=0.4, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene7(ctx, t):   # the girl: he walks through the dark
-    a = S('07_girl'); k = smooth((t - a)/4.0)
-    begin(ctx, zoom=lerp(1.5, 1.65, k), cx=lerp(1000, 1080, k), cy=FEET - 380, shake=0.5, t=t)
+def scene7(ctx, t):   # Vovan: behind the floodlight itself
+    a = S('07_vovan'); k = smooth((t - a)/3.6)
+    begin(ctx, zoom=lerp(1.4, 1.55, k), cx=lerp(420, 340, k), cy=lerp(FEET - 450, 1260, k), shake=0.6, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene8(ctx, t):   # beam back on the door - the body vanishes again
-    a = S('08_narr'); k = smooth((t - a)/4.0)
-    begin(ctx, zoom=lerp(0.9, 0.85, k), cx=lerp(330, 170, k), cy=lerp(1150, 1120, k), shake=0.6 + sh(t, T_GONE2), t=t)
+def scene8(ctx, t):   # a black arm creeps out from behind the lamp
+    a = S('08_narr'); k = smooth((t - a)/4.2)
+    begin(ctx, zoom=lerp(1.6, 1.9, k), cx=lerp(300, 250, k), cy=lerp(1250, 1200, k), shake=0.5, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene9(ctx, t):   # Gosha: where will he hide now? It's light everywhere!
-    a = S('09_gosha'); k = smooth((t - a)/3.4)
-    begin(ctx, zoom=lerp(1.35, 1.5, k), cx=lerp(560, 500, k), cy=FEET - 430, shake=0.5, t=t)
+def scene9(ctx, t):   # "Good boy, Vovan. Light doesn't shine on itself."
+    a = S('09_palych'); k = smooth((t - a)/4.2)
+    begin(ctx, zoom=lerp(1.25, 1.4, k), cx=lerp(330, 300, k), cy=lerp(1250, 1230, k), shake=0.5 + sh(t, T_FACE + 0.3, 4), t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene10(ctx, t):  # "Not everywhere, Gosha. Look under your feet." - camera tilts down
-    a = S('10_palych'); k = smooth((t - a)/3.8)
-    begin(ctx, zoom=lerp(1.3, 1.7, k), cx=lerp(520, 430, k), cy=lerp(FEET - 420, FEET - 230, k), shake=0.8, t=t)
+def scene10(ctx, t):  # the hand lies on the glass
+    a = S('10_narr'); k = smooth((t - a)/3.0)
+    begin(ctx, zoom=lerp(2.0, 2.3, k), cx=lerp(300, 320, k), cy=lerp(1240, 1270, k), shake=0.7, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene11(ctx, t):  # white eyes open in his shadow on the floor
-    a = S('11_narr'); k = smooth((t - a)/4.0)
-    ex, ey = shadow_eyes_pos(t)
-    begin(ctx, zoom=lerp(1.6, 1.9, k), cx=lerp(ex + 40, ex + 20, k), cy=lerp(ey - 260, ey - 200, k), shake=0.6 + sh(t, T_EYES + 0.2, 4), t=t)
+def scene11(ctx, t):  # girl: no! not the light!
+    a = S('11_girl'); k = smooth((t - a)/2.4)
+    begin(ctx, zoom=lerp(1.5, 1.6, k), cx=GIRLX - 120, cy=FEET - 330, shake=1.5, t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-def scene12(ctx, t):  # close: the eyes and the grin at his feet
-    a = S('12_final'); k = smooth((t - a)/4.0)
-    ex, ey = shadow_eyes_pos(t)
-    begin(ctx, zoom=lerp(2.0, 2.6, k), cx=ex + 10, cy=lerp(ey - 160, ey - 60, k), shake=1.0 + sh(t, a + 1.3, 5, 0.4), t=t)
+def scene12(ctx, t):  # and the gym went completely dark
+    a = S('12_narr'); k = smooth((t - a)/3.2)
+    begin(ctx, zoom=lerp(1.0, 0.9, k), cx=lerp(600, 680, k), cy=lerp(1330, 1300, k), shake=0.5 + sh(t, T_OUT + 0.2, 5), t=t)
     world(ctx, t)
     return lights(ctx, t)
 
 
-NAMES = ['01_narr', '02_girl', '03_narr', '04_gosha', '05_palych', '06_vovan', '07_girl', '08_narr', '09_gosha', '10_palych', '11_narr', '12_final']
-FNS = [scene1, scene2, scene3, scene4, scene5, scene6, scene7, scene8, scene9, scene10, scene11, scene12]
-END = S('12_final') + 4.2
+def scene13(ctx, t):  # in the dark: only its eyes and grin
+    a = S('13_final'); k = smooth((t - a)/4.0)
+    begin(ctx, zoom=lerp(1.6, 2.2, k), cx=BEHIND[0] - 10, cy=BEHIND[1] - 10, shake=0.8 + sh(t, a + 1.4, 5, 0.4), t=t)
+    world(ctx, t)
+    return lights(ctx, t)
+
+
+NAMES = ['01_narr', '02_gosha', '03_girl', '04_narr', '05_gosha', '06_girl', '07_vovan', '08_narr', '09_palych', '10_narr', '11_girl', '12_narr', '13_final']
+FNS = [scene1, scene2, scene3, scene4, scene5, scene6, scene7, scene8, scene9, scene10, scene11, scene12, scene13]
+END = S('13_final') + 4.0
 def ST_(i): return 0.0 if i == 0 else S(NAMES[i])
 SCENES = [(ST_(i), ST_(i + 1) if i + 1 < len(FNS) else END, fn) for i, fn in enumerate(FNS)]
 DUR = END + 3.0
-EP, EPNAME = 25, 'ПОД НОГАМИ'
+EP, EPNAME = 26, 'ЗА ПРОЖЕКТОРОМ'
