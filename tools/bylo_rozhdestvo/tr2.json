@@ -1,0 +1,562 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.12
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.22
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.28,
+      "end": 0.46
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.52,
+      "end": 0.62
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 0.98,
+      "end": 1.02
+    },
+    {
+      "text": "Англии",
+      "type": "word",
+      "start": 1.06,
+      "end": 1.3
+    },
+    {
+      "text": "запретили",
+      "type": "word",
+      "start": 1.34,
+      "end": 1.7
+    },
+    {
+      "text": "Рождество?",
+      "type": "word",
+      "start": 1.74,
+      "end": 2.28
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 2.48,
+      "end": 2.7
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 3.1,
+      "end": 3.3
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 3.34,
+      "end": 3.72
+    },
+    {
+      "text": "1647",
+      "type": "word",
+      "start": 4.059,
+      "end": 5.66
+    },
+    {
+      "text": "год,",
+      "type": "word",
+      "start": 5.74,
+      "end": 5.94
+    },
+    {
+      "text": "время",
+      "type": "word",
+      "start": 6.24,
+      "end": 6.58
+    },
+    {
+      "text": "Оливера",
+      "type": "word",
+      "start": 6.68,
+      "end": 6.96
+    },
+    {
+      "text": "Кромвеля.",
+      "type": "word",
+      "start": 7.02,
+      "end": 7.44
+    },
+    {
+      "text": "Страной",
+      "type": "word",
+      "start": 7.78,
+      "end": 8.06
+    },
+    {
+      "text": "правят",
+      "type": "word",
+      "start": 8.1,
+      "end": 8.34
+    },
+    {
+      "text": "пуритане",
+      "type": "word",
+      "start": 8.38,
+      "end": 8.88
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 9.06,
+      "end": 9.06
+    },
+    {
+      "text": "строгие",
+      "type": "word",
+      "start": 9.14,
+      "end": 9.44
+    },
+    {
+      "text": "противники",
+      "type": "word",
+      "start": 9.46,
+      "end": 9.9
+    },
+    {
+      "text": "любого",
+      "type": "word",
+      "start": 9.94,
+      "end": 10.22
+    },
+    {
+      "text": "веселья.",
+      "type": "word",
+      "start": 10.26,
+      "end": 10.72
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 11,
+      "end": 11.04
+    },
+    {
+      "text": "парламент",
+      "type": "word",
+      "start": 11.08,
+      "end": 11.42
+    },
+    {
+      "text": "объявляет:",
+      "type": "word",
+      "start": 11.46,
+      "end": 11.92
+    },
+    {
+      "text": "Рождество",
+      "type": "word",
+      "start": 12.28,
+      "end": 12.76
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 13.02,
+      "end": 13.02
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 13.1,
+      "end": 13.24
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 13.28,
+      "end": 13.38
+    },
+    {
+      "text": "праздник.",
+      "type": "word",
+      "start": 13.42,
+      "end": 13.82
+    },
+    {
+      "text": "Никаких",
+      "type": "word",
+      "start": 14.08,
+      "end": 14.46
+    },
+    {
+      "text": "пиров,",
+      "type": "word",
+      "start": 14.58,
+      "end": 14.88
+    },
+    {
+      "text": "гимнов",
+      "type": "word",
+      "start": 15.08,
+      "end": 15.44
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 15.58,
+      "end": 15.64
+    },
+    {
+      "text": "остролиста.",
+      "type": "word",
+      "start": 15.78,
+      "end": 16.4
+    },
+    {
+      "text": "Лавки",
+      "type": "word",
+      "start": 16.82,
+      "end": 17.2
+    },
+    {
+      "text": "обязаны",
+      "type": "word",
+      "start": 17.44,
+      "end": 17.8
+    },
+    {
+      "text": "работать",
+      "type": "word",
+      "start": 17.84,
+      "end": 18.2
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 18.26,
+      "end": 18.38
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 18.42,
+      "end": 18.44
+    },
+    {
+      "text": "обычный",
+      "type": "word",
+      "start": 18.48,
+      "end": 18.86
+    },
+    {
+      "text": "день.",
+      "type": "word",
+      "start": 18.92,
+      "end": 19.14
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 19.4,
+      "end": 19.44
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 19.5,
+      "end": 19.72
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 19.8,
+      "end": 19.88
+    },
+    {
+      "text": "случилось",
+      "type": "word",
+      "start": 19.94,
+      "end": 20.34
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 20.38,
+      "end": 20.42
+    },
+    {
+      "text": "Кентербери?",
+      "type": "word",
+      "start": 20.46,
+      "end": 21
+    },
+    {
+      "text": "Мэр",
+      "type": "word",
+      "start": 21.38,
+      "end": 21.56
+    },
+    {
+      "text": "стал",
+      "type": "word",
+      "start": 21.62,
+      "end": 21.8
+    },
+    {
+      "text": "заставлять",
+      "type": "word",
+      "start": 21.84,
+      "end": 22.24
+    },
+    {
+      "text": "торговцев",
+      "type": "word",
+      "start": 22.28,
+      "end": 22.74
+    },
+    {
+      "text": "открываться,",
+      "type": "word",
+      "start": 22.78,
+      "end": 23.34
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 23.56,
+      "end": 23.6
+    },
+    {
+      "text": "горожане",
+      "type": "word",
+      "start": 23.66,
+      "end": 24.04
+    },
+    {
+      "text": "взбунтовались,",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.84
+    },
+    {
+      "text": "разбили",
+      "type": "word",
+      "start": 25.22,
+      "end": 25.7
+    },
+    {
+      "text": "окна",
+      "type": "word",
+      "start": 25.82,
+      "end": 26.06
+    },
+    {
+      "text": "пуританам,",
+      "type": "word",
+      "start": 26.1,
+      "end": 26.58
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 26.7,
+      "end": 26.74
+    },
+    {
+      "text": "самого",
+      "type": "word",
+      "start": 26.82,
+      "end": 27.16
+    },
+    {
+      "text": "мэра",
+      "type": "word",
+      "start": 27.22,
+      "end": 27.46
+    },
+    {
+      "text": "сбили",
+      "type": "word",
+      "start": 27.52,
+      "end": 27.78
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 27.84,
+      "end": 27.88
+    },
+    {
+      "text": "ног.",
+      "type": "word",
+      "start": 27.94,
+      "end": 28.14
+    },
+    {
+      "text": "Потом",
+      "type": "word",
+      "start": 28.34,
+      "end": 28.58
+    },
+    {
+      "text": "по",
+      "type": "word",
+      "start": 28.64,
+      "end": 28.72
+    },
+    {
+      "text": "Лондону",
+      "type": "word",
+      "start": 28.76,
+      "end": 29.08
+    },
+    {
+      "text": "ходили",
+      "type": "word",
+      "start": 29.14,
+      "end": 29.42
+    },
+    {
+      "text": "солдатские",
+      "type": "word",
+      "start": 29.48,
+      "end": 29.96
+    },
+    {
+      "text": "патрули,",
+      "type": "word",
+      "start": 30,
+      "end": 30.32
+    },
+    {
+      "text": "чтобы",
+      "type": "word",
+      "start": 30.4,
+      "end": 30.58
+    },
+    {
+      "text": "никто",
+      "type": "word",
+      "start": 30.6,
+      "end": 30.82
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 30.86,
+      "end": 30.94
+    },
+    {
+      "text": "праздновал.",
+      "type": "word",
+      "start": 30.98,
+      "end": 31.42
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 31.7,
+      "end": 31.74
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 31.8,
+      "end": 31.86
+    },
+    {
+      "text": "1660",
+      "type": "word",
+      "start": 31.9,
+      "end": 33.46
+    },
+    {
+      "text": "вернулся",
+      "type": "word",
+      "start": 33.5,
+      "end": 33.9
+    },
+    {
+      "text": "король,",
+      "type": "word",
+      "start": 33.94,
+      "end": 34.2
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 34.56,
+      "end": 34.6
+    },
+    {
+      "text": "вместе",
+      "type": "word",
+      "start": 34.64,
+      "end": 34.94
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 35,
+      "end": 35.04
+    },
+    {
+      "text": "ним",
+      "type": "word",
+      "start": 35.08,
+      "end": 35.34
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 35.4,
+      "end": 35.44
+    },
+    {
+      "text": "Рождество.",
+      "type": "word",
+      "start": 35.46,
+      "end": 35.98
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 36.22,
+      "end": 36.32
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 36.36,
+      "end": 36.6
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 36.64,
+      "end": 36.82
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 36.86,
+      "end": 37.12
+    }
+  ]
+}
