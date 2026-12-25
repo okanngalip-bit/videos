@@ -1,0 +1,687 @@
+{
+  "generation_id": "uAYiWrKghgw0D03Dkw1W",
+  "text": "Вышел на мороз, и через минуту из носа уже течет. Ты не заболел. Просто нос работает как печка с увлажнителем. Легким нужен теплый и влажный воздух, а зимний - ледяной и сухой. Нос за мгновение греет каждый вдох и смачивает его. Для этого он выделяет больше влаги, и лишнее просто капает наружу. Но есть второй виновник - физика. Ты выдыхаешь теплый пар, он встречает холод прямо у ноздрей и оседает каплями, как пар на холодном стекле. Выходит, часть того, что течет из носа, — это твое же дыхание. Врачи даже называют это \"нос лыжника\". Помогает шарф на лице. Воздух входит уже теплым. А у тебя на морозе течет? Пиши в комментариях.",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/db72da9e1b0d4665b3a45d92a36ac592/content_generation/5yuEI9rKePKN09m7Z3CI/uAYiWrKghgw0D03Dkw1W/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-uAYiWrKghgw0D03Dkw1W.txt%22&Expires=1798272000&KeyName=assets-cdn-key-1&Signature=vHWmKhx4xZURAeI58DlDLkbZNi8=",
+  "word_count": 111,
+  "words": [
+    {
+      "text": "Вышел",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.36
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 0.4,
+      "end": 0.46
+    },
+    {
+      "text": "мороз,",
+      "type": "word",
+      "start": 0.5,
+      "end": 0.82
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 1.14,
+      "end": 1.18
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 1.24,
+      "end": 1.46
+    },
+    {
+      "text": "минуту",
+      "type": "word",
+      "start": 1.5,
+      "end": 1.82
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 1.86,
+      "end": 1.94
+    },
+    {
+      "text": "носа",
+      "type": "word",
+      "start": 1.98,
+      "end": 2.18
+    },
+    {
+      "text": "уже",
+      "type": "word",
+      "start": 2.22,
+      "end": 2.34
+    },
+    {
+      "text": "течет.",
+      "type": "word",
+      "start": 2.38,
+      "end": 2.8
+    },
+    {
+      "text": "Ты",
+      "type": "word",
+      "start": 2.98,
+      "end": 3.06
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 3.1,
+      "end": 3.16
+    },
+    {
+      "text": "заболел.",
+      "type": "word",
+      "start": 3.2,
+      "end": 3.64
+    },
+    {
+      "text": "Просто",
+      "type": "word",
+      "start": 4.04,
+      "end": 4.32
+    },
+    {
+      "text": "нос",
+      "type": "word",
+      "start": 4.38,
+      "end": 4.56
+    },
+    {
+      "text": "работает",
+      "type": "word",
+      "start": 4.6,
+      "end": 5
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 5.04,
+      "end": 5.18
+    },
+    {
+      "text": "печка",
+      "type": "word",
+      "start": 5.22,
+      "end": 5.46
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 5.48,
+      "end": 5.5
+    },
+    {
+      "text": "увлажнителем.",
+      "type": "word",
+      "start": 5.54,
+      "end": 6.16
+    },
+    {
+      "text": "Легким",
+      "type": "word",
+      "start": 6.52,
+      "end": 6.86
+    },
+    {
+      "text": "нужен",
+      "type": "word",
+      "start": 6.9,
+      "end": 7.1
+    },
+    {
+      "text": "теплый",
+      "type": "word",
+      "start": 7.18,
+      "end": 7.52
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 7.54,
+      "end": 7.6
+    },
+    {
+      "text": "влажный",
+      "type": "word",
+      "start": 7.64,
+      "end": 7.96
+    },
+    {
+      "text": "воздух,",
+      "type": "word",
+      "start": 8,
+      "end": 8.32
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 8.54,
+      "end": 8.58
+    },
+    {
+      "text": "зимний",
+      "type": "word",
+      "start": 8.66,
+      "end": 8.94
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 9.22,
+      "end": 9.22
+    },
+    {
+      "text": "ледяной",
+      "type": "word",
+      "start": 9.26,
+      "end": 9.6
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 9.64,
+      "end": 9.68
+    },
+    {
+      "text": "сухой.",
+      "type": "word",
+      "start": 9.76,
+      "end": 10.1
+    },
+    {
+      "text": "Нос",
+      "type": "word",
+      "start": 10.48,
+      "end": 10.7
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 10.84,
+      "end": 10.9
+    },
+    {
+      "text": "мгновение",
+      "type": "word",
+      "start": 10.92,
+      "end": 11.44
+    },
+    {
+      "text": "греет",
+      "type": "word",
+      "start": 11.5,
+      "end": 11.76
+    },
+    {
+      "text": "каждый",
+      "type": "word",
+      "start": 11.8,
+      "end": 12.08
+    },
+    {
+      "text": "вдох",
+      "type": "word",
+      "start": 12.14,
+      "end": 12.42
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 12.56,
+      "end": 12.6
+    },
+    {
+      "text": "смачивает",
+      "type": "word",
+      "start": 12.7,
+      "end": 13.28
+    },
+    {
+      "text": "его.",
+      "type": "word",
+      "start": 13.36,
+      "end": 13.52
+    },
+    {
+      "text": "Для",
+      "type": "word",
+      "start": 13.86,
+      "end": 13.98
+    },
+    {
+      "text": "этого",
+      "type": "word",
+      "start": 14.04,
+      "end": 14.28
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 14.34,
+      "end": 14.42
+    },
+    {
+      "text": "выделяет",
+      "type": "word",
+      "start": 14.46,
+      "end": 14.78
+    },
+    {
+      "text": "больше",
+      "type": "word",
+      "start": 14.82,
+      "end": 15.04
+    },
+    {
+      "text": "влаги,",
+      "type": "word",
+      "start": 15.08,
+      "end": 15.34
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 15.64,
+      "end": 15.68
+    },
+    {
+      "text": "лишнее",
+      "type": "word",
+      "start": 15.74,
+      "end": 16.079
+    },
+    {
+      "text": "просто",
+      "type": "word",
+      "start": 16.1,
+      "end": 16.36
+    },
+    {
+      "text": "капает",
+      "type": "word",
+      "start": 16.4,
+      "end": 16.68
+    },
+    {
+      "text": "наружу.",
+      "type": "word",
+      "start": 16.7,
+      "end": 17.04
+    },
+    {
+      "text": "Но",
+      "type": "word",
+      "start": 17.28,
+      "end": 17.34
+    },
+    {
+      "text": "есть",
+      "type": "word",
+      "start": 17.4,
+      "end": 17.54
+    },
+    {
+      "text": "второй",
+      "type": "word",
+      "start": 17.58,
+      "end": 17.82
+    },
+    {
+      "text": "виновник",
+      "type": "word",
+      "start": 17.84,
+      "end": 18.2
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 18.44,
+      "end": 18.44
+    },
+    {
+      "text": "физика.",
+      "type": "word",
+      "start": 18.5,
+      "end": 18.84
+    },
+    {
+      "text": "Ты",
+      "type": "word",
+      "start": 19.1,
+      "end": 19.16
+    },
+    {
+      "text": "выдыхаешь",
+      "type": "word",
+      "start": 19.2,
+      "end": 19.62
+    },
+    {
+      "text": "теплый",
+      "type": "word",
+      "start": 19.66,
+      "end": 19.96
+    },
+    {
+      "text": "пар,",
+      "type": "word",
+      "start": 20,
+      "end": 20.16
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 20.28,
+      "end": 20.36
+    },
+    {
+      "text": "встречает",
+      "type": "word",
+      "start": 20.4,
+      "end": 20.78
+    },
+    {
+      "text": "холод",
+      "type": "word",
+      "start": 20.84,
+      "end": 21.08
+    },
+    {
+      "text": "прямо",
+      "type": "word",
+      "start": 21.1,
+      "end": 21.34
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 21.38,
+      "end": 21.42
+    },
+    {
+      "text": "ноздрей",
+      "type": "word",
+      "start": 21.46,
+      "end": 21.8
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 22.02,
+      "end": 22.04
+    },
+    {
+      "text": "оседает",
+      "type": "word",
+      "start": 22.08,
+      "end": 22.42
+    },
+    {
+      "text": "каплями,",
+      "type": "word",
+      "start": 22.48,
+      "end": 22.82
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 22.98,
+      "end": 23.1
+    },
+    {
+      "text": "пар",
+      "type": "word",
+      "start": 23.2,
+      "end": 23.34
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 23.38,
+      "end": 23.44
+    },
+    {
+      "text": "холодном",
+      "type": "word",
+      "start": 23.5,
+      "end": 23.82
+    },
+    {
+      "text": "стекле.",
+      "type": "word",
+      "start": 23.88,
+      "end": 24.2
+    },
+    {
+      "text": "Выходит,",
+      "type": "word",
+      "start": 24.58,
+      "end": 24.9
+    },
+    {
+      "text": "часть",
+      "type": "word",
+      "start": 25,
+      "end": 25.24
+    },
+    {
+      "text": "того,",
+      "type": "word",
+      "start": 25.28,
+      "end": 25.46
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 25.54,
+      "end": 25.64
+    },
+    {
+      "text": "течет",
+      "type": "word",
+      "start": 25.68,
+      "end": 25.92
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 25.98,
+      "end": 26.06
+    },
+    {
+      "text": "носа,",
+      "type": "word",
+      "start": 26.1,
+      "end": 26.34
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 26.68,
+      "end": 26.68
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 26.72,
+      "end": 26.82
+    },
+    {
+      "text": "твое",
+      "type": "word",
+      "start": 26.86,
+      "end": 27.04
+    },
+    {
+      "text": "же",
+      "type": "word",
+      "start": 27.08,
+      "end": 27.14
+    },
+    {
+      "text": "дыхание.",
+      "type": "word",
+      "start": 27.18,
+      "end": 27.58
+    },
+    {
+      "text": "Врачи",
+      "type": "word",
+      "start": 28,
+      "end": 28.2
+    },
+    {
+      "text": "даже",
+      "type": "word",
+      "start": 28.24,
+      "end": 28.38
+    },
+    {
+      "text": "называют",
+      "type": "word",
+      "start": 28.4,
+      "end": 28.74
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 28.8,
+      "end": 28.92
+    },
+    {
+      "text": "\"нос",
+      "type": "word",
+      "start": 29.08,
+      "end": 29.38
+    },
+    {
+      "text": "лыжника\".",
+      "type": "word",
+      "start": 29.54,
+      "end": 29.96
+    },
+    {
+      "text": "Помогает",
+      "type": "word",
+      "start": 30.28,
+      "end": 30.68
+    },
+    {
+      "text": "шарф",
+      "type": "word",
+      "start": 30.74,
+      "end": 30.94
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 30.98,
+      "end": 31.02
+    },
+    {
+      "text": "лице.",
+      "type": "word",
+      "start": 31.06,
+      "end": 31.34
+    },
+    {
+      "text": "Воздух",
+      "type": "word",
+      "start": 31.66,
+      "end": 32.04
+    },
+    {
+      "text": "входит",
+      "type": "word",
+      "start": 32.1,
+      "end": 32.36
+    },
+    {
+      "text": "уже",
+      "type": "word",
+      "start": 32.4,
+      "end": 32.52
+    },
+    {
+      "text": "теплым.",
+      "type": "word",
+      "start": 32.56,
+      "end": 32.88
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 33.16,
+      "end": 33.2
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 33.24,
+      "end": 33.26
+    },
+    {
+      "text": "тебя",
+      "type": "word",
+      "start": 33.3,
+      "end": 33.48
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 33.5,
+      "end": 33.56
+    },
+    {
+      "text": "морозе",
+      "type": "word",
+      "start": 33.6,
+      "end": 33.9
+    },
+    {
+      "text": "течет?",
+      "type": "word",
+      "start": 33.94,
+      "end": 34.22
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 34.46,
+      "end": 34.64
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 34.66,
+      "end": 34.7
+    },
+    {
+      "text": "комментариях.",
+      "type": "word",
+      "start": 34.72,
+      "end": 35.3
+    }
+  ],
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/db72da9e1b0d4665b3a45d92a36ac592/content_generation/5yuEI9rKePKN09m7Z3CI/uAYiWrKghgw0D03Dkw1W/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-uAYiWrKghgw0D03Dkw1W-words.json%22&Expires=1798272000&KeyName=assets-cdn-key-1&Signature=JXslz7vM9eOzm3JieLY6wfXuHLM=",
+  "language_code": "rus",
+  "language_probability": 0.9875363111495972,
+  "spoken_duration_secs": 35.3,
+  "source": {
+    "kind": "audio",
+    "url": "https://elevenlabsusercontent.com/database/workspace/db72da9e1b0d4665b3a45d92a36ac592/content_generation/content_asset/yxnztYyNFRO4aRFLysxb/asset_preview.mp3?Expires=1798189200&KeyName=assets-cdn-key-1&Signature=twf0rV4SEUG9MLnFCwsLdDqcIe8="
+  },
+  "product_link": {
+    "product": "speech_to_text",
+    "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=db72da9e1b0d4665b3a45d92a36ac592"
+  }
+}
