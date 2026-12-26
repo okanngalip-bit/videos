@@ -1,0 +1,658 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.14
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.18,
+      "end": 0.26
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.3,
+      "end": 0.52
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.58,
+      "end": 0.68
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.74,
+      "end": 1.12
+    },
+    {
+      "text": "американский",
+      "type": "word",
+      "start": 1.16,
+      "end": 1.72
+    },
+    {
+      "text": "летчик",
+      "type": "word",
+      "start": 1.8,
+      "end": 2.2
+    },
+    {
+      "text": "бомбил",
+      "type": "word",
+      "start": 2.26,
+      "end": 2.62
+    },
+    {
+      "text": "Берлин?",
+      "type": "word",
+      "start": 2.68,
+      "end": 3.06
+    },
+    {
+      "text": "Конфетами.",
+      "type": "word",
+      "start": 3.42,
+      "end": 4.04
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 4.32,
+      "end": 4.62
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 4.9,
+      "end": 5.1
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 5.14,
+      "end": 5.56
+    },
+    {
+      "text": "1948",
+      "type": "word",
+      "start": 5.94,
+      "end": 7.5
+    },
+    {
+      "text": "год.",
+      "type": "word",
+      "start": 7.58,
+      "end": 7.82
+    },
+    {
+      "text": "Советы",
+      "type": "word",
+      "start": 8.16,
+      "end": 8.48
+    },
+    {
+      "text": "перекрыли",
+      "type": "word",
+      "start": 8.52,
+      "end": 8.88
+    },
+    {
+      "text": "все",
+      "type": "word",
+      "start": 8.92,
+      "end": 9.06
+    },
+    {
+      "text": "дороги",
+      "type": "word",
+      "start": 9.1,
+      "end": 9.38
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 9.4,
+      "end": 9.42
+    },
+    {
+      "text": "Западный",
+      "type": "word",
+      "start": 9.46,
+      "end": 9.8
+    },
+    {
+      "text": "Берлин,",
+      "type": "word",
+      "start": 9.86,
+      "end": 10.14
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 10.44,
+      "end": 10.52
+    },
+    {
+      "text": "еду",
+      "type": "word",
+      "start": 10.62,
+      "end": 10.8
+    },
+    {
+      "text": "туда",
+      "type": "word",
+      "start": 10.86,
+      "end": 11.08
+    },
+    {
+      "text": "возят",
+      "type": "word",
+      "start": 11.12,
+      "end": 11.42
+    },
+    {
+      "text": "только",
+      "type": "word",
+      "start": 11.46,
+      "end": 11.72
+    },
+    {
+      "text": "самолетами.",
+      "type": "word",
+      "start": 11.78,
+      "end": 12.36
+    },
+    {
+      "text": "Пилот",
+      "type": "word",
+      "start": 12.7,
+      "end": 12.96
+    },
+    {
+      "text": "Гейл",
+      "type": "word",
+      "start": 13,
+      "end": 13.22
+    },
+    {
+      "text": "Халворсен",
+      "type": "word",
+      "start": 13.26,
+      "end": 13.74
+    },
+    {
+      "text": "видит",
+      "type": "word",
+      "start": 14.06,
+      "end": 14.32
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 14.36,
+      "end": 14.4
+    },
+    {
+      "text": "забора",
+      "type": "word",
+      "start": 14.44,
+      "end": 14.82
+    },
+    {
+      "text": "аэродрома",
+      "type": "word",
+      "start": 14.88,
+      "end": 15.38
+    },
+    {
+      "text": "тридцать",
+      "type": "word",
+      "start": 15.48,
+      "end": 15.8
+    },
+    {
+      "text": "детей",
+      "type": "word",
+      "start": 15.86,
+      "end": 16.2
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 16.32,
+      "end": 16.36
+    },
+    {
+      "text": "отдает",
+      "type": "word",
+      "start": 16.42,
+      "end": 16.76
+    },
+    {
+      "text": "им",
+      "type": "word",
+      "start": 16.8,
+      "end": 16.88
+    },
+    {
+      "text": "все,",
+      "type": "word",
+      "start": 16.92,
+      "end": 17.1
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 17.18,
+      "end": 17.3
+    },
+    {
+      "text": "есть:",
+      "type": "word",
+      "start": 17.44,
+      "end": 17.6
+    },
+    {
+      "text": "две",
+      "type": "word",
+      "start": 17.94,
+      "end": 18.06
+    },
+    {
+      "text": "жвачки.",
+      "type": "word",
+      "start": 18.12,
+      "end": 18.5
+    },
+    {
+      "text": "Дети",
+      "type": "word",
+      "start": 18.9,
+      "end": 19.16
+    },
+    {
+      "text": "делят",
+      "type": "word",
+      "start": 19.22,
+      "end": 19.44
+    },
+    {
+      "text": "их",
+      "type": "word",
+      "start": 19.48,
+      "end": 19.56
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 19.6,
+      "end": 19.66
+    },
+    {
+      "text": "крошечные",
+      "type": "word",
+      "start": 19.7,
+      "end": 20.14
+    },
+    {
+      "text": "кусочки,",
+      "type": "word",
+      "start": 20.18,
+      "end": 20.58
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 20.92,
+      "end": 20.96
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 21,
+      "end": 21.06
+    },
+    {
+      "text": "обещает:",
+      "type": "word",
+      "start": 21.1,
+      "end": 21.58
+    },
+    {
+      "text": "\"Завтра",
+      "type": "word",
+      "start": 21.82,
+      "end": 22.22
+    },
+    {
+      "text": "сброшу",
+      "type": "word",
+      "start": 22.28,
+      "end": 22.66
+    },
+    {
+      "text": "еще\".",
+      "type": "word",
+      "start": 22.74,
+      "end": 22.98
+    },
+    {
+      "text": "\"А",
+      "type": "word",
+      "start": 23.24,
+      "end": 23.28
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 23.34,
+      "end": 23.46
+    },
+    {
+      "text": "узнать",
+      "type": "word",
+      "start": 23.5,
+      "end": 23.76
+    },
+    {
+      "text": "мой",
+      "type": "word",
+      "start": 23.8,
+      "end": 23.88
+    },
+    {
+      "text": "самолет?\"",
+      "type": "word",
+      "start": 23.92,
+      "end": 24.28
+    },
+    {
+      "text": "\"Я",
+      "type": "word",
+      "start": 24.56,
+      "end": 24.64
+    },
+    {
+      "text": "покачаю",
+      "type": "word",
+      "start": 24.68,
+      "end": 25.04
+    },
+    {
+      "text": "крыльями\".",
+      "type": "word",
+      "start": 25.08,
+      "end": 25.42
+    },
+    {
+      "text": "Он",
+      "type": "word",
+      "start": 25.74,
+      "end": 25.84
+    },
+    {
+      "text": "привязал",
+      "type": "word",
+      "start": 25.88,
+      "end": 26.24
+    },
+    {
+      "text": "сладости",
+      "type": "word",
+      "start": 26.28,
+      "end": 26.64
+    },
+    {
+      "text": "к",
+      "type": "word",
+      "start": 26.68,
+      "end": 26.7
+    },
+    {
+      "text": "носовым",
+      "type": "word",
+      "start": 26.74,
+      "end": 27.06
+    },
+    {
+      "text": "платкам.",
+      "type": "word",
+      "start": 27.1,
+      "end": 27.46
+    },
+    {
+      "text": "Получились",
+      "type": "word",
+      "start": 27.72,
+      "end": 28.1
+    },
+    {
+      "text": "парашютики.",
+      "type": "word",
+      "start": 28.14,
+      "end": 28.64
+    },
+    {
+      "text": "Пилот",
+      "type": "word",
+      "start": 28.84,
+      "end": 29.06
+    },
+    {
+      "text": "боялся,",
+      "type": "word",
+      "start": 29.1,
+      "end": 29.46
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 29.54,
+      "end": 29.64
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 29.68,
+      "end": 29.78
+    },
+    {
+      "text": "накажут,",
+      "type": "word",
+      "start": 29.82,
+      "end": 30.26
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 30.42,
+      "end": 30.46
+    },
+    {
+      "text": "командование",
+      "type": "word",
+      "start": 30.52,
+      "end": 31
+    },
+    {
+      "text": "сказало:",
+      "type": "word",
+      "start": 31.04,
+      "end": 31.42
+    },
+    {
+      "text": "\"Делай",
+      "type": "word",
+      "start": 31.7,
+      "end": 31.96
+    },
+    {
+      "text": "больше\".",
+      "type": "word",
+      "start": 32.04,
+      "end": 32.36
+    },
+    {
+      "text": "За",
+      "type": "word",
+      "start": 32.56,
+      "end": 32.619
+    },
+    {
+      "text": "время",
+      "type": "word",
+      "start": 32.659,
+      "end": 32.88
+    },
+    {
+      "text": "блокады",
+      "type": "word",
+      "start": 32.92,
+      "end": 33.3
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 33.34,
+      "end": 33.4
+    },
+    {
+      "text": "Берлин",
+      "type": "word",
+      "start": 33.44,
+      "end": 33.8
+    },
+    {
+      "text": "упало",
+      "type": "word",
+      "start": 33.88,
+      "end": 34.2
+    },
+    {
+      "text": "двадцать",
+      "type": "word",
+      "start": 34.24,
+      "end": 34.66
+    },
+    {
+      "text": "три",
+      "type": "word",
+      "start": 34.7,
+      "end": 34.8
+    },
+    {
+      "text": "тонны",
+      "type": "word",
+      "start": 34.9,
+      "end": 35.16
+    },
+    {
+      "text": "сладостей",
+      "type": "word",
+      "start": 35.2,
+      "end": 35.68
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 35.98,
+      "end": 36.02
+    },
+    {
+      "text": "двести",
+      "type": "word",
+      "start": 36.06,
+      "end": 36.3
+    },
+    {
+      "text": "пятьдесят",
+      "type": "word",
+      "start": 36.38,
+      "end": 36.88
+    },
+    {
+      "text": "тысяч",
+      "type": "word",
+      "start": 36.92,
+      "end": 37.18
+    },
+    {
+      "text": "парашютиков,",
+      "type": "word",
+      "start": 37.26,
+      "end": 37.84
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 38.02,
+      "end": 38.06
+    },
+    {
+      "text": "дети",
+      "type": "word",
+      "start": 38.1,
+      "end": 38.3
+    },
+    {
+      "text": "прозвали",
+      "type": "word",
+      "start": 38.34,
+      "end": 38.68
+    },
+    {
+      "text": "его",
+      "type": "word",
+      "start": 38.74,
+      "end": 38.86
+    },
+    {
+      "text": "\"Дядя",
+      "type": "word",
+      "start": 39.04,
+      "end": 39.32
+    },
+    {
+      "text": "Качай",
+      "type": "word",
+      "start": 39.36,
+      "end": 39.66
+    },
+    {
+      "text": "Крылом\".",
+      "type": "word",
+      "start": 39.7,
+      "end": 40.04
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 40.36,
+      "end": 40.48
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 40.52,
+      "end": 40.76
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 40.8,
+      "end": 40.96
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 41,
+      "end": 41.22
+    }
+  ]
+}
