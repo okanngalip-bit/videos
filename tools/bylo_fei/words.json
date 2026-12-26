@@ -1,0 +1,556 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0,
+      "end": 0.093
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.174,
+      "end": 0.244
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.279,
+      "end": 0.58
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.615,
+      "end": 0.731
+    },
+    {
+      "text": "создатель",
+      "type": "word",
+      "start": 0.778,
+      "end": 1.207
+    },
+    {
+      "text": "Шерлока",
+      "type": "word",
+      "start": 1.254,
+      "end": 1.66
+    },
+    {
+      "text": "Холмса",
+      "type": "word",
+      "start": 1.73,
+      "end": 2.276
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 2.345,
+      "end": 2.775
+    },
+    {
+      "text": "поверил",
+      "type": "word",
+      "start": 2.821,
+      "end": 3.158
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 3.216,
+      "end": 3.239
+    },
+    {
+      "text": "фей?",
+      "type": "word",
+      "start": 3.355,
+      "end": 3.785
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 3.959,
+      "end": 4.365
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 4.516,
+      "end": 4.748
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 4.783,
+      "end": 5.317
+    },
+    {
+      "text": "Англия,",
+      "type": "word",
+      "start": 5.445,
+      "end": 5.968
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 6.06,
+      "end": 6.444
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 6.478,
+      "end": 6.873
+    },
+    {
+      "text": "семнадцатый",
+      "type": "word",
+      "start": 6.92,
+      "end": 7.442
+    },
+    {
+      "text": "год.",
+      "type": "word",
+      "start": 7.5,
+      "end": 7.837
+    },
+    {
+      "text": "Шестнадцатилетняя",
+      "type": "word",
+      "start": 7.988,
+      "end": 8.858
+    },
+    {
+      "text": "Элси",
+      "type": "word",
+      "start": 8.94,
+      "end": 9.369
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 9.543,
+      "end": 9.66
+    },
+    {
+      "text": "её",
+      "type": "word",
+      "start": 9.718,
+      "end": 9.88
+    },
+    {
+      "text": "девятилетняя",
+      "type": "word",
+      "start": 9.95,
+      "end": 10.53
+    },
+    {
+      "text": "кузина",
+      "type": "word",
+      "start": 10.6,
+      "end": 10.995
+    },
+    {
+      "text": "Фрэнсис",
+      "type": "word",
+      "start": 11.064,
+      "end": 11.552
+    },
+    {
+      "text": "берут",
+      "type": "word",
+      "start": 11.796,
+      "end": 12.132
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 12.19,
+      "end": 12.237
+    },
+    {
+      "text": "отца",
+      "type": "word",
+      "start": 12.307,
+      "end": 12.516
+    },
+    {
+      "text": "Элси",
+      "type": "word",
+      "start": 12.585,
+      "end": 12.968
+    },
+    {
+      "text": "фотоаппарат",
+      "type": "word",
+      "start": 13.142,
+      "end": 13.827
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 13.897,
+      "end": 13.944
+    },
+    {
+      "text": "уходят",
+      "type": "word",
+      "start": 14.013,
+      "end": 14.373
+    },
+    {
+      "text": "к",
+      "type": "word",
+      "start": 14.431,
+      "end": 14.454
+    },
+    {
+      "text": "ручью.",
+      "type": "word",
+      "start": 14.501,
+      "end": 15
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 15.174,
+      "end": 15.209
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 15.279,
+      "end": 15.348
+    },
+    {
+      "text": "снимке",
+      "type": "word",
+      "start": 15.395,
+      "end": 15.894
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 16.01,
+      "end": 16.103
+    },
+    {
+      "text": "пляшущие",
+      "type": "word",
+      "start": 16.219,
+      "end": 16.811
+    },
+    {
+      "text": "феи!",
+      "type": "word",
+      "start": 16.892,
+      "end": 17.38
+    },
+    {
+      "text": "Эксперт",
+      "type": "word",
+      "start": 17.624,
+      "end": 17.995
+    },
+    {
+      "text": "по",
+      "type": "word",
+      "start": 18.03,
+      "end": 18.088
+    },
+    {
+      "text": "фотографии",
+      "type": "word",
+      "start": 18.123,
+      "end": 18.657
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 18.75,
+      "end": 18.866
+    },
+    {
+      "text": "нашёл",
+      "type": "word",
+      "start": 18.901,
+      "end": 19.156
+    },
+    {
+      "text": "следов",
+      "type": "word",
+      "start": 19.191,
+      "end": 19.458
+    },
+    {
+      "text": "подделки.",
+      "type": "word",
+      "start": 19.505,
+      "end": 20.062
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 20.131,
+      "end": 20.19
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 20.248,
+      "end": 20.515
+    },
+    {
+      "text": "кто",
+      "type": "word",
+      "start": 20.538,
+      "end": 20.689
+    },
+    {
+      "text": "объявил",
+      "type": "word",
+      "start": 20.735,
+      "end": 21.072
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 21.142,
+      "end": 21.223
+    },
+    {
+      "text": "великим",
+      "type": "word",
+      "start": 21.258,
+      "end": 21.548
+    },
+    {
+      "text": "открытием?",
+      "type": "word",
+      "start": 21.606,
+      "end": 22.152
+    },
+    {
+      "text": "Сам",
+      "type": "word",
+      "start": 22.279,
+      "end": 22.512
+    },
+    {
+      "text": "Артур",
+      "type": "word",
+      "start": 22.604,
+      "end": 22.976
+    },
+    {
+      "text": "Конан",
+      "type": "word",
+      "start": 23.034,
+      "end": 23.301
+    },
+    {
+      "text": "Дойл!",
+      "type": "word",
+      "start": 23.371,
+      "end": 23.823
+    },
+    {
+      "text": "В",
+      "type": "word",
+      "start": 24.032,
+      "end": 24.079
+    },
+    {
+      "text": "рождественском",
+      "type": "word",
+      "start": 24.16,
+      "end": 24.752
+    },
+    {
+      "text": "номере",
+      "type": "word",
+      "start": 24.799,
+      "end": 25.054
+    },
+    {
+      "text": "журнала",
+      "type": "word",
+      "start": 25.101,
+      "end": 25.472
+    },
+    {
+      "text": "«Стрэнд».",
+      "type": "word",
+      "start": 25.507,
+      "end": 26.204
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 26.331,
+      "end": 26.389
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 26.459,
+      "end": 26.482
+    },
+    {
+      "text": "восемьдесят",
+      "type": "word",
+      "start": 26.529,
+      "end": 27.097
+    },
+    {
+      "text": "третьем",
+      "type": "word",
+      "start": 27.132,
+      "end": 27.411
+    },
+    {
+      "text": "году",
+      "type": "word",
+      "start": 27.457,
+      "end": 27.666
+    },
+    {
+      "text": "старушки",
+      "type": "word",
+      "start": 27.712,
+      "end": 28.107
+    },
+    {
+      "text": "признались:",
+      "type": "word",
+      "start": 28.142,
+      "end": 28.757
+    },
+    {
+      "text": "феи",
+      "type": "word",
+      "start": 28.966,
+      "end": 29.199
+    },
+    {
+      "text": "были",
+      "type": "word",
+      "start": 29.245,
+      "end": 29.408
+    },
+    {
+      "text": "бумажными",
+      "type": "word",
+      "start": 29.454,
+      "end": 29.907
+    },
+    {
+      "text": "картинками",
+      "type": "word",
+      "start": 29.942,
+      "end": 30.418
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 30.452,
+      "end": 30.499
+    },
+    {
+      "text": "шляпных",
+      "type": "word",
+      "start": 30.534,
+      "end": 30.894
+    },
+    {
+      "text": "булавках.",
+      "type": "word",
+      "start": 30.94,
+      "end": 31.451
+    },
+    {
+      "text": "Но",
+      "type": "word",
+      "start": 31.73,
+      "end": 31.857
+    },
+    {
+      "text": "Фрэнсис",
+      "type": "word",
+      "start": 31.904,
+      "end": 32.252
+    },
+    {
+      "text": "до",
+      "type": "word",
+      "start": 32.298,
+      "end": 32.356
+    },
+    {
+      "text": "конца",
+      "type": "word",
+      "start": 32.391,
+      "end": 32.635
+    },
+    {
+      "text": "жизни",
+      "type": "word",
+      "start": 32.705,
+      "end": 32.983
+    },
+    {
+      "text": "твердила:",
+      "type": "word",
+      "start": 33.018,
+      "end": 33.541
+    },
+    {
+      "text": "один",
+      "type": "word",
+      "start": 33.599,
+      "end": 33.901
+    },
+    {
+      "text": "снимок",
+      "type": "word",
+      "start": 33.947,
+      "end": 34.307
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 34.377,
+      "end": 34.423
+    },
+    {
+      "text": "настоящий.",
+      "type": "word",
+      "start": 34.539,
+      "end": 35.317
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 35.41,
+      "end": 35.596
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 35.63,
+      "end": 35.886
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 35.921,
+      "end": 36.095
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 36.13,
+      "end": 36.641
+    }
+  ]
+}
