@@ -1,0 +1,658 @@
+{
+  "words": [
+    {
+      "text": "Лизнул",
+      "type": "word",
+      "start": 0,
+      "end": 0.36
+    },
+    {
+      "text": "железку",
+      "type": "word",
+      "start": 0.418,
+      "end": 0.743
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 0.778,
+      "end": 0.824
+    },
+    {
+      "text": "морозе",
+      "type": "word",
+      "start": 0.859,
+      "end": 1.207
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 1.324,
+      "end": 1.428
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 1.521,
+      "end": 1.579
+    },
+    {
+      "text": "язык",
+      "type": "word",
+      "start": 1.637,
+      "end": 1.881
+    },
+    {
+      "text": "прилип!",
+      "type": "word",
+      "start": 1.927,
+      "end": 2.403
+    },
+    {
+      "text": "Почему",
+      "type": "word",
+      "start": 2.461,
+      "end": 2.786
+    },
+    {
+      "text": "так?",
+      "type": "word",
+      "start": 2.844,
+      "end": 3.111
+    },
+    {
+      "text": "Язык",
+      "type": "word",
+      "start": 3.286,
+      "end": 3.611
+    },
+    {
+      "text": "тёплый",
+      "type": "word",
+      "start": 3.68,
+      "end": 4.11
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 4.191,
+      "end": 4.249
+    },
+    {
+      "text": "мокрый.",
+      "type": "word",
+      "start": 4.331,
+      "end": 4.83
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 4.946,
+      "end": 5.004
+    },
+    {
+      "text": "металл",
+      "type": "word",
+      "start": 5.062,
+      "end": 5.341
+    },
+    {
+      "text": "очень",
+      "type": "word",
+      "start": 5.41,
+      "end": 5.608
+    },
+    {
+      "text": "быстро",
+      "type": "word",
+      "start": 5.631,
+      "end": 5.863
+    },
+    {
+      "text": "забирает",
+      "type": "word",
+      "start": 5.898,
+      "end": 6.235
+    },
+    {
+      "text": "тепло",
+      "type": "word",
+      "start": 6.269,
+      "end": 6.618
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 6.734,
+      "end": 6.85
+    },
+    {
+      "text": "во",
+      "type": "word",
+      "start": 6.92,
+      "end": 7.024
+    },
+    {
+      "text": "много",
+      "type": "word",
+      "start": 7.047,
+      "end": 7.291
+    },
+    {
+      "text": "раз",
+      "type": "word",
+      "start": 7.326,
+      "end": 7.454
+    },
+    {
+      "text": "быстрее",
+      "type": "word",
+      "start": 7.5,
+      "end": 7.825
+    },
+    {
+      "text": "дерева.",
+      "type": "word",
+      "start": 7.883,
+      "end": 8.348
+    },
+    {
+      "text": "В",
+      "type": "word",
+      "start": 8.499,
+      "end": 8.557
+    },
+    {
+      "text": "сильный",
+      "type": "word",
+      "start": 8.626,
+      "end": 8.882
+    },
+    {
+      "text": "мороз",
+      "type": "word",
+      "start": 8.928,
+      "end": 9.265
+    },
+    {
+      "text": "слюна",
+      "type": "word",
+      "start": 9.381,
+      "end": 9.706
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 9.776,
+      "end": 9.822
+    },
+    {
+      "text": "языке",
+      "type": "word",
+      "start": 9.857,
+      "end": 10.275
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 10.484,
+      "end": 10.612
+    },
+    {
+      "text": "секунду",
+      "type": "word",
+      "start": 10.635,
+      "end": 11.041
+    },
+    {
+      "text": "остывает",
+      "type": "word",
+      "start": 11.111,
+      "end": 11.749
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 11.923,
+      "end": 11.993
+    },
+    {
+      "text": "превращается",
+      "type": "word",
+      "start": 12.051,
+      "end": 12.655
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 12.69,
+      "end": 12.713
+    },
+    {
+      "text": "лёд.",
+      "type": "word",
+      "start": 12.771,
+      "end": 13.096
+    },
+    {
+      "text": "Лёд",
+      "type": "word",
+      "start": 13.421,
+      "end": 13.677
+    },
+    {
+      "text": "затекает",
+      "type": "word",
+      "start": 13.828,
+      "end": 14.339
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 14.373,
+      "end": 14.397
+    },
+    {
+      "text": "крошечные",
+      "type": "word",
+      "start": 14.455,
+      "end": 14.954
+    },
+    {
+      "text": "ямки",
+      "type": "word",
+      "start": 15.024,
+      "end": 15.302
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 15.349,
+      "end": 15.395
+    },
+    {
+      "text": "металле",
+      "type": "word",
+      "start": 15.442,
+      "end": 15.836
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 16.045,
+      "end": 16.138
+    },
+    {
+      "text": "держит",
+      "type": "word",
+      "start": 16.208,
+      "end": 16.556
+    },
+    {
+      "text": "язык,",
+      "type": "word",
+      "start": 16.637,
+      "end": 17.044
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 17.102,
+      "end": 17.288
+    },
+    {
+      "text": "клей.",
+      "type": "word",
+      "start": 17.346,
+      "end": 17.775
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 17.868,
+      "end": 17.949
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 18.007,
+      "end": 18.031
+    },
+    {
+      "text": "деревом",
+      "type": "word",
+      "start": 18.112,
+      "end": 18.495
+    },
+    {
+      "text": "такого",
+      "type": "word",
+      "start": 18.565,
+      "end": 18.89
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 18.925,
+      "end": 18.994
+    },
+    {
+      "text": "будет:",
+      "type": "word",
+      "start": 19.041,
+      "end": 19.482
+    },
+    {
+      "text": "оно",
+      "type": "word",
+      "start": 19.598,
+      "end": 19.853
+    },
+    {
+      "text": "отдаёт",
+      "type": "word",
+      "start": 19.923,
+      "end": 20.399
+    },
+    {
+      "text": "тепло",
+      "type": "word",
+      "start": 20.445,
+      "end": 20.794
+    },
+    {
+      "text": "медленно.",
+      "type": "word",
+      "start": 20.863,
+      "end": 21.421
+    },
+    {
+      "text": "Потрогай",
+      "type": "word",
+      "start": 21.595,
+      "end": 22.117
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 22.164,
+      "end": 22.21
+    },
+    {
+      "text": "морозе",
+      "type": "word",
+      "start": 22.268,
+      "end": 22.64
+    },
+    {
+      "text": "деревянную",
+      "type": "word",
+      "start": 22.698,
+      "end": 23.232
+    },
+    {
+      "text": "скамейку",
+      "type": "word",
+      "start": 23.267,
+      "end": 23.859
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 23.975,
+      "end": 24.045
+    },
+    {
+      "text": "железные",
+      "type": "word",
+      "start": 24.161,
+      "end": 24.66
+    },
+    {
+      "text": "перила",
+      "type": "word",
+      "start": 24.706,
+      "end": 25.148
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 25.264,
+      "end": 25.322
+    },
+    {
+      "text": "скамейка",
+      "type": "word",
+      "start": 25.438,
+      "end": 25.914
+    },
+    {
+      "text": "кажется",
+      "type": "word",
+      "start": 25.972,
+      "end": 26.332
+    },
+    {
+      "text": "теплее.",
+      "type": "word",
+      "start": 26.39,
+      "end": 26.935
+    },
+    {
+      "text": "Хотя",
+      "type": "word",
+      "start": 27.144,
+      "end": 27.4
+    },
+    {
+      "text": "температура",
+      "type": "word",
+      "start": 27.435,
+      "end": 28.027
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 28.062,
+      "end": 28.108
+    },
+    {
+      "text": "них",
+      "type": "word",
+      "start": 28.143,
+      "end": 28.282
+    },
+    {
+      "text": "одинаковая!",
+      "type": "word",
+      "start": 28.363,
+      "end": 29.118
+    },
+    {
+      "text": "Металл",
+      "type": "word",
+      "start": 29.292,
+      "end": 29.698
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 29.768,
+      "end": 29.826
+    },
+    {
+      "text": "холоднее.",
+      "type": "word",
+      "start": 29.884,
+      "end": 30.569
+    },
+    {
+      "text": "Он",
+      "type": "word",
+      "start": 30.662,
+      "end": 30.836
+    },
+    {
+      "text": "просто",
+      "type": "word",
+      "start": 30.894,
+      "end": 31.208
+    },
+    {
+      "text": "быстрее",
+      "type": "word",
+      "start": 31.266,
+      "end": 31.684
+    },
+    {
+      "text": "ворует",
+      "type": "word",
+      "start": 31.73,
+      "end": 32.067
+    },
+    {
+      "text": "тепло.",
+      "type": "word",
+      "start": 32.113,
+      "end": 32.647
+    },
+    {
+      "text": "Прилип?",
+      "type": "word",
+      "start": 32.775,
+      "end": 33.356
+    },
+    {
+      "text": "Не",
+      "type": "word",
+      "start": 33.53,
+      "end": 33.681
+    },
+    {
+      "text": "дёргай",
+      "type": "word",
+      "start": 33.715,
+      "end": 34.075
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 34.168,
+      "end": 34.226
+    },
+    {
+      "text": "порвёшь",
+      "type": "word",
+      "start": 34.319,
+      "end": 34.702
+    },
+    {
+      "text": "кожу.",
+      "type": "word",
+      "start": 34.737,
+      "end": 35.167
+    },
+    {
+      "text": "Полей",
+      "type": "word",
+      "start": 35.283,
+      "end": 35.561
+    },
+    {
+      "text": "тёплой",
+      "type": "word",
+      "start": 35.608,
+      "end": 35.875
+    },
+    {
+      "text": "водой:",
+      "type": "word",
+      "start": 35.921,
+      "end": 36.386
+    },
+    {
+      "text": "лёд",
+      "type": "word",
+      "start": 36.537,
+      "end": 36.722
+    },
+    {
+      "text": "растает",
+      "type": "word",
+      "start": 36.781,
+      "end": 37.222
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 37.315,
+      "end": 37.361
+    },
+    {
+      "text": "отпустит.",
+      "type": "word",
+      "start": 37.419,
+      "end": 38.069
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 38.243,
+      "end": 38.301
+    },
+    {
+      "text": "тебя",
+      "type": "word",
+      "start": 38.359,
+      "end": 38.545
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 38.58,
+      "end": 38.603
+    },
+    {
+      "text": "детстве",
+      "type": "word",
+      "start": 38.65,
+      "end": 38.998
+    },
+    {
+      "text": "пугали",
+      "type": "word",
+      "start": 39.033,
+      "end": 39.358
+    },
+    {
+      "text": "железными",
+      "type": "word",
+      "start": 39.404,
+      "end": 39.811
+    },
+    {
+      "text": "качелями?",
+      "type": "word",
+      "start": 39.857,
+      "end": 40.484
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 40.635,
+      "end": 40.89
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 40.925,
+      "end": 40.948
+    },
+    {
+      "text": "комментариях!",
+      "type": "word",
+      "start": 40.995,
+      "end": 41.842
+    }
+  ]
+}
