@@ -1,0 +1,634 @@
+{
+ "words": [
+  {
+   "text": "Почему",
+   "type": "word",
+   "start": 0.1,
+   "end": 0.34
+  },
+  {
+   "text": "пингвины",
+   "type": "word",
+   "start": 0.38,
+   "end": 0.78
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "text": "отмораживают",
+   "type": "word",
+   "start": 0.94,
+   "end": 1.56
+  },
+  {
+   "text": "лапы?",
+   "type": "word",
+   "start": 1.62,
+   "end": 1.92
+  },
+  {
+   "text": "Целый",
+   "type": "word",
+   "start": 2.32,
+   "end": 2.54
+  },
+  {
+   "text": "день",
+   "type": "word",
+   "start": 2.58,
+   "end": 2.74
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 2.78,
+   "end": 2.86
+  },
+  {
+   "text": "льду",
+   "type": "word",
+   "start": 2.88,
+   "end": 3.16
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 3.16,
+   "end": 3.16
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 3.44,
+   "end": 3.48
+  },
+  {
+   "text": "ни",
+   "type": "word",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "text": "шерсти,",
+   "type": "word",
+   "start": 3.66,
+   "end": 3.96
+  },
+  {
+   "text": "ни",
+   "type": "word",
+   "start": 4.019,
+   "end": 4.08
+  },
+  {
+   "text": "носков!",
+   "type": "word",
+   "start": 4.12,
+   "end": 4.56
+  },
+  {
+   "text": "Секрет",
+   "type": "word",
+   "start": 4.88,
+   "end": 5.28
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 5.28,
+   "end": 5.28
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 5.6,
+   "end": 5.62
+  },
+  {
+   "text": "живом",
+   "type": "word",
+   "start": 5.68,
+   "end": 5.92
+  },
+  {
+   "text": "теплообменнике.",
+   "type": "word",
+   "start": 5.98,
+   "end": 6.8
+  },
+  {
+   "text": "Тёплая",
+   "type": "word",
+   "start": 7.12,
+   "end": 7.46
+  },
+  {
+   "text": "кровь",
+   "type": "word",
+   "start": 7.52,
+   "end": 7.76
+  },
+  {
+   "text": "бежит",
+   "type": "word",
+   "start": 7.8,
+   "end": 8.039
+  },
+  {
+   "text": "от",
+   "type": "word",
+   "start": 8.08,
+   "end": 8.16
+  },
+  {
+   "text": "сердца",
+   "type": "word",
+   "start": 8.22,
+   "end": 8.54
+  },
+  {
+   "text": "к",
+   "type": "word",
+   "start": 8.58,
+   "end": 8.6
+  },
+  {
+   "text": "лапам,",
+   "type": "word",
+   "start": 8.66,
+   "end": 8.96
+  },
+  {
+   "text": "а",
+   "type": "word",
+   "start": 9.24,
+   "end": 9.28
+  },
+  {
+   "text": "вплотную",
+   "type": "word",
+   "start": 9.34,
+   "end": 9.82
+  },
+  {
+   "text": "рядом",
+   "type": "word",
+   "start": 9.84,
+   "end": 10.14
+  },
+  {
+   "text": "течёт",
+   "type": "word",
+   "start": 10.2,
+   "end": 10.46
+  },
+  {
+   "text": "обратно",
+   "type": "word",
+   "start": 10.52,
+   "end": 10.88
+  },
+  {
+   "text": "холодная.",
+   "type": "word",
+   "start": 10.92,
+   "end": 11.44
+  },
+  {
+   "text": "Тёплая",
+   "type": "word",
+   "start": 11.78,
+   "end": 12.22
+  },
+  {
+   "text": "отдаёт",
+   "type": "word",
+   "start": 12.26,
+   "end": 12.64
+  },
+  {
+   "text": "ей",
+   "type": "word",
+   "start": 12.7,
+   "end": 12.8
+  },
+  {
+   "text": "своё",
+   "type": "word",
+   "start": 12.84,
+   "end": 13.04
+  },
+  {
+   "text": "тепло,",
+   "type": "word",
+   "start": 13.1,
+   "end": 13.42
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 13.7,
+   "end": 13.74
+  },
+  {
+   "text": "оно",
+   "type": "word",
+   "start": 13.8,
+   "end": 13.92
+  },
+  {
+   "text": "возвращается",
+   "type": "word",
+   "start": 13.96,
+   "end": 14.58
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 14.62,
+   "end": 14.64
+  },
+  {
+   "text": "тело.",
+   "type": "word",
+   "start": 14.72,
+   "end": 14.98
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 15.24,
+   "end": 15.3
+  },
+  {
+   "text": "вот",
+   "type": "word",
+   "start": 15.32,
+   "end": 15.48
+  },
+  {
+   "text": "поворот:",
+   "type": "word",
+   "start": 15.52,
+   "end": 15.88
+  },
+  {
+   "text": "лапы",
+   "type": "word",
+   "start": 16.16,
+   "end": 16.46
+  },
+  {
+   "text": "пингвина",
+   "type": "word",
+   "start": 16.5,
+   "end": 16.94
+  },
+  {
+   "text": "холодные",
+   "type": "word",
+   "start": 17,
+   "end": 17.42
+  },
+  {
+   "text": "специально!",
+   "type": "word",
+   "start": 17.48,
+   "end": 17.96
+  },
+  {
+   "text": "Почти",
+   "type": "word",
+   "start": 18.26,
+   "end": 18.56
+  },
+  {
+   "text": "ледяные",
+   "type": "word",
+   "start": 18.6,
+   "end": 19.02
+  },
+  {
+   "text": "лапы",
+   "type": "word",
+   "start": 19.08,
+   "end": 19.36
+  },
+  {
+   "text": "почти",
+   "type": "word",
+   "start": 19.42,
+   "end": 19.74
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 19.8,
+   "end": 19.88
+  },
+  {
+   "text": "отдают",
+   "type": "word",
+   "start": 19.94,
+   "end": 20.42
+  },
+  {
+   "text": "тепло",
+   "type": "word",
+   "start": 20.46,
+   "end": 20.74
+  },
+  {
+   "text": "льду.",
+   "type": "word",
+   "start": 20.78,
+   "end": 21.02
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 21.32,
+   "end": 21.34
+  },
+  {
+   "text": "чтобы",
+   "type": "word",
+   "start": 21.4,
+   "end": 21.62
+  },
+  {
+   "text": "они",
+   "type": "word",
+   "start": 21.66,
+   "end": 21.82
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 21.86,
+   "end": 21.96
+  },
+  {
+   "text": "замёрзли",
+   "type": "word",
+   "start": 22,
+   "end": 22.52
+  },
+  {
+   "text": "совсем,",
+   "type": "word",
+   "start": 22.58,
+   "end": 22.9
+  },
+  {
+   "text": "тело",
+   "type": "word",
+   "start": 23.26,
+   "end": 23.52
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 23.58,
+   "end": 23.6
+  },
+  {
+   "text": "мороз",
+   "type": "word",
+   "start": 23.66,
+   "end": 23.98
+  },
+  {
+   "text": "подкачивает",
+   "type": "word",
+   "start": 24.02,
+   "end": 24.66
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 24.72,
+   "end": 24.74
+  },
+  {
+   "text": "них",
+   "type": "word",
+   "start": 24.78,
+   "end": 24.94
+  },
+  {
+   "text": "чуть",
+   "type": "word",
+   "start": 25,
+   "end": 25.16
+  },
+  {
+   "text": "больше",
+   "type": "word",
+   "start": 25.22,
+   "end": 25.52
+  },
+  {
+   "text": "тёплой",
+   "type": "word",
+   "start": 25.58,
+   "end": 25.92
+  },
+  {
+   "text": "крови.",
+   "type": "word",
+   "start": 25.96,
+   "end": 26.28
+  },
+  {
+   "text": "Такой",
+   "type": "word",
+   "start": 26.56,
+   "end": 26.84
+  },
+  {
+   "text": "же",
+   "type": "word",
+   "start": 26.88,
+   "end": 27
+  },
+  {
+   "text": "трюк",
+   "type": "word",
+   "start": 27.04,
+   "end": 27.36
+  },
+  {
+   "text": "у",
+   "type": "word",
+   "start": 27.42,
+   "end": 27.54
+  },
+  {
+   "text": "уток",
+   "type": "word",
+   "start": 27.64,
+   "end": 27.94
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 27.98,
+   "end": 28.06
+  },
+  {
+   "text": "чаек.",
+   "type": "word",
+   "start": 28.14,
+   "end": 28.5
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 28.84,
+   "end": 28.88
+  },
+  {
+   "text": "у",
+   "type": "word",
+   "start": 28.92,
+   "end": 28.94
+  },
+  {
+   "text": "нас",
+   "type": "word",
+   "start": 29,
+   "end": 29.16
+  },
+  {
+   "text": "с",
+   "type": "word",
+   "start": 29.2,
+   "end": 29.24
+  },
+  {
+   "text": "тобой",
+   "type": "word",
+   "start": 29.28,
+   "end": 29.6
+  },
+  {
+   "text": "эта",
+   "type": "word",
+   "start": 29.68,
+   "end": 29.82
+  },
+  {
+   "text": "система",
+   "type": "word",
+   "start": 29.88,
+   "end": 30.32
+  },
+  {
+   "text": "слабенькая",
+   "type": "word",
+   "start": 30.38,
+   "end": 30.84
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 30.84,
+   "end": 30.84
+  },
+  {
+   "text": "поэтому",
+   "type": "word",
+   "start": 30.98,
+   "end": 31.32
+  },
+  {
+   "text": "пальцы",
+   "type": "word",
+   "start": 31.36,
+   "end": 31.62
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 31.66,
+   "end": 31.72
+  },
+  {
+   "text": "морозе",
+   "type": "word",
+   "start": 31.76,
+   "end": 32.1
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 32.14,
+   "end": 32.2
+  },
+  {
+   "text": "мёрзнут.",
+   "type": "word",
+   "start": 32.259,
+   "end": 32.64
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 32.94,
+   "end": 32.96
+  },
+  {
+   "text": "у",
+   "type": "word",
+   "start": 33,
+   "end": 33.02
+  },
+  {
+   "text": "тебя",
+   "type": "word",
+   "start": 33.06,
+   "end": 33.24
+  },
+  {
+   "text": "зимой",
+   "type": "word",
+   "start": 33.28,
+   "end": 33.54
+  },
+  {
+   "text": "мёрзнут",
+   "type": "word",
+   "start": 33.58,
+   "end": 33.94
+  },
+  {
+   "text": "ноги?",
+   "type": "word",
+   "start": 33.98,
+   "end": 34.24
+  },
+  {
+   "text": "Пиши",
+   "type": "word",
+   "start": 34.42,
+   "end": 34.62
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 34.64,
+   "end": 34.66
+  },
+  {
+   "text": "комментариях!",
+   "type": "word",
+   "start": 34.7,
+   "end": 35.26
+  }
+ ]
+}
