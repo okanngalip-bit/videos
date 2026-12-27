@@ -46,6 +46,7 @@
      3. mode customScheduled, dueAt с +03:00. Никогда не shareNow. Чужие посты в очереди не двигай и не удаляй.
      4. Если Buffer отвечает «Limit reached» — попробуй следующий слот. Если не вышло и там — это «⚠️ ПРОБЛЕМА».
      Статус scheduled у YouTube — это норма, а не сбой. В log.md вместо ссылки пиши «YouTube: в очереди на ДД.ММ ЧЧ:ММ, Buffer <id>».
+     **Исключение — «Тренды» 22:00: YouTube идёт через Windsor.** На пробном тарифе Windsor пускает 1 загрузку на YouTube в сутки (сброс в полночь по тихоокеанскому времени, это 11:00 МСК). Инструмент youtube_upload_video, account 275220 (канал Millioner’s): video_url — raw-ссылка на mp4, title «<название> #shorts», description как для YouTube, tags, category_id "1", made_for_kids false. До 22:00 — privacy_status private и publish_at 22:00 +03:00, после 22:00 — public. Сделай ОДНУ попытку. Если отказ (лимит, кончился пробный период) — поставь ролик в очередь Buffer по правилам выше, это не «ПРОБЛЕМА», но напиши хозяину одной строкой. Не выкладывай один ролик и туда, и туда. Тариф не покупай и не меняй. Другие задачи Windsor для YouTube не используют.
      Заодно проверь YouTube-посты за последние сутки: если у какого-то статус error, переставь его в конец очереди и сообщи хозяину.
    - Видео сначала загрузи в Buffer: upload_asset(url: raw-ссылка) → id (если status processing — жди через list_assets). Одно id годится для обоих постов.
    - create_post: schedulingType automatic, assets[{video:{id, metadata:{title}}}], metadata.tiktok.title, text = описание + хештеги.
