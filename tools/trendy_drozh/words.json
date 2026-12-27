@@ -1,0 +1,706 @@
+{
+ "words": [
+  {
+   "text": "Почему",
+   "type": "word",
+   "start": 0.1,
+   "end": 0.38
+  },
+  {
+   "text": "мы",
+   "type": "word",
+   "start": 0.44,
+   "end": 0.52
+  },
+  {
+   "text": "дрожим",
+   "type": "word",
+   "start": 0.56,
+   "end": 0.94
+  },
+  {
+   "text": "от",
+   "type": "word",
+   "start": 0.98,
+   "end": 1.08
+  },
+  {
+   "text": "холода?",
+   "type": "word",
+   "start": 1.12,
+   "end": 1.5
+  },
+  {
+   "text": "Это",
+   "type": "word",
+   "start": 1.74,
+   "end": 1.86
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 1.9,
+   "end": 2
+  },
+  {
+   "text": "слабость,",
+   "type": "word",
+   "start": 2.04,
+   "end": 2.42
+  },
+  {
+   "text": "а",
+   "type": "word",
+   "start": 2.52,
+   "end": 2.56
+  },
+  {
+   "text": "аварийная",
+   "type": "word",
+   "start": 2.68,
+   "end": 3.1
+  },
+  {
+   "text": "печка.",
+   "type": "word",
+   "start": 3.18,
+   "end": 3.52
+  },
+  {
+   "text": "Датчики",
+   "type": "word",
+   "start": 3.9,
+   "end": 4.24
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 4.26,
+   "end": 4.3
+  },
+  {
+   "text": "коже",
+   "type": "word",
+   "start": 4.34,
+   "end": 4.5
+  },
+  {
+   "text": "сообщают",
+   "type": "word",
+   "start": 4.54,
+   "end": 4.88
+  },
+  {
+   "text": "мозгу:",
+   "type": "word",
+   "start": 4.92,
+   "end": 5.2
+  },
+  {
+   "text": "тепло",
+   "type": "word",
+   "start": 5.5,
+   "end": 5.84
+  },
+  {
+   "text": "уходит.",
+   "type": "word",
+   "start": 5.9,
+   "end": 6.32
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 6.62,
+   "end": 6.66
+  },
+  {
+   "text": "мозг",
+   "type": "word",
+   "start": 6.72,
+   "end": 6.98
+  },
+  {
+   "text": "отдаёт",
+   "type": "word",
+   "start": 7.04,
+   "end": 7.42
+  },
+  {
+   "text": "приказ",
+   "type": "word",
+   "start": 7.46,
+   "end": 7.78
+  },
+  {
+   "text": "мышцам:",
+   "type": "word",
+   "start": 7.84,
+   "end": 8.18
+  },
+  {
+   "text": "сжиматься",
+   "type": "word",
+   "start": 8.48,
+   "end": 9.06
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 9.14,
+   "end": 9.2
+  },
+  {
+   "text": "расслабляться,",
+   "type": "word",
+   "start": 9.24,
+   "end": 9.88
+  },
+  {
+   "text": "быстро,",
+   "type": "word",
+   "start": 9.98,
+   "end": 10.34
+  },
+  {
+   "text": "много",
+   "type": "word",
+   "start": 10.66,
+   "end": 10.94
+  },
+  {
+   "text": "раз",
+   "type": "word",
+   "start": 10.96,
+   "end": 11.12
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 11.16,
+   "end": 11.18
+  },
+  {
+   "text": "секунду.",
+   "type": "word",
+   "start": 11.22,
+   "end": 11.66
+  },
+  {
+   "text": "Тело",
+   "type": "word",
+   "start": 11.98,
+   "end": 12.24
+  },
+  {
+   "text": "при",
+   "type": "word",
+   "start": 12.26,
+   "end": 12.34
+  },
+  {
+   "text": "этом",
+   "type": "word",
+   "start": 12.4,
+   "end": 12.58
+  },
+  {
+   "text": "никуда",
+   "type": "word",
+   "start": 12.6,
+   "end": 12.9
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 12.94,
+   "end": 13.02
+  },
+  {
+   "text": "идёт,",
+   "type": "word",
+   "start": 13.06,
+   "end": 13.3
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 13.56,
+   "end": 13.62
+  },
+  {
+   "text": "почти",
+   "type": "word",
+   "start": 13.66,
+   "end": 13.92
+  },
+  {
+   "text": "вся",
+   "type": "word",
+   "start": 13.96,
+   "end": 14.12
+  },
+  {
+   "text": "работа",
+   "type": "word",
+   "start": 14.16,
+   "end": 14.48
+  },
+  {
+   "text": "мышц",
+   "type": "word",
+   "start": 14.54,
+   "end": 14.88
+  },
+  {
+   "text": "уходит",
+   "type": "word",
+   "start": 14.94,
+   "end": 15.26
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 15.3,
+   "end": 15.32
+  },
+  {
+   "text": "тепло.",
+   "type": "word",
+   "start": 15.38,
+   "end": 15.72
+  },
+  {
+   "text": "Даже",
+   "type": "word",
+   "start": 16.02,
+   "end": 16.219
+  },
+  {
+   "text": "зубы",
+   "type": "word",
+   "start": 16.28,
+   "end": 16.48
+  },
+  {
+   "text": "стучат",
+   "type": "word",
+   "start": 16.52,
+   "end": 16.92
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 16.92,
+   "end": 16.92
+  },
+  {
+   "text": "это",
+   "type": "word",
+   "start": 17.28,
+   "end": 17.42
+  },
+  {
+   "text": "дрожат",
+   "type": "word",
+   "start": 17.48,
+   "end": 17.84
+  },
+  {
+   "text": "мышцы",
+   "type": "word",
+   "start": 17.9,
+   "end": 18.22
+  },
+  {
+   "text": "челюсти.",
+   "type": "word",
+   "start": 18.28,
+   "end": 18.7
+  },
+  {
+   "text": "Печка",
+   "type": "word",
+   "start": 19.02,
+   "end": 19.34
+  },
+  {
+   "text": "прожорливая:",
+   "type": "word",
+   "start": 19.36,
+   "end": 20.04
+  },
+  {
+   "text": "учёные",
+   "type": "word",
+   "start": 20.36,
+   "end": 20.82
+  },
+  {
+   "text": "из",
+   "type": "word",
+   "start": 20.86,
+   "end": 21.04
+  },
+  {
+   "text": "США",
+   "type": "word",
+   "start": 21.14,
+   "end": 21.66
+  },
+  {
+   "text": "выяснили,",
+   "type": "word",
+   "start": 21.8,
+   "end": 22.26
+  },
+  {
+   "text": "что",
+   "type": "word",
+   "start": 22.34,
+   "end": 22.44
+  },
+  {
+   "text": "пятнадцать",
+   "type": "word",
+   "start": 22.5,
+   "end": 22.98
+  },
+  {
+   "text": "минут",
+   "type": "word",
+   "start": 23.02,
+   "end": 23.28
+  },
+  {
+   "text": "дрожи",
+   "type": "word",
+   "start": 23.44,
+   "end": 23.7
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 23.74,
+   "end": 23.82
+  },
+  {
+   "text": "холоде",
+   "type": "word",
+   "start": 23.88,
+   "end": 24.28
+  },
+  {
+   "text": "для",
+   "type": "word",
+   "start": 24.46,
+   "end": 24.58
+  },
+  {
+   "text": "организма",
+   "type": "word",
+   "start": 24.62,
+   "end": 25.16
+  },
+  {
+   "text": "почти",
+   "type": "word",
+   "start": 25.18,
+   "end": 25.46
+  },
+  {
+   "text": "как",
+   "type": "word",
+   "start": 25.5,
+   "end": 25.64
+  },
+  {
+   "text": "час",
+   "type": "word",
+   "start": 25.7,
+   "end": 25.88
+  },
+  {
+   "text": "тренировки.",
+   "type": "word",
+   "start": 25.92,
+   "end": 26.48
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 26.82,
+   "end": 26.86
+  },
+  {
+   "text": "вот",
+   "type": "word",
+   "start": 26.88,
+   "end": 27
+  },
+  {
+   "text": "младенцы",
+   "type": "word",
+   "start": 27.06,
+   "end": 27.5
+  },
+  {
+   "text": "дрожать",
+   "type": "word",
+   "start": 27.56,
+   "end": 27.92
+  },
+  {
+   "text": "почти",
+   "type": "word",
+   "start": 28.08,
+   "end": 28.38
+  },
+  {
+   "text": "не",
+   "type": "word",
+   "start": 28.42,
+   "end": 28.5
+  },
+  {
+   "text": "умеют.",
+   "type": "word",
+   "start": 28.52,
+   "end": 28.92
+  },
+  {
+   "text": "У",
+   "type": "word",
+   "start": 29.14,
+   "end": 29.16
+  },
+  {
+   "text": "них",
+   "type": "word",
+   "start": 29.22,
+   "end": 29.34
+  },
+  {
+   "text": "другая",
+   "type": "word",
+   "start": 29.38,
+   "end": 29.72
+  },
+  {
+   "text": "печка",
+   "type": "word",
+   "start": 29.76,
+   "end": 30.1
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 30.1,
+   "end": 30.1
+  },
+  {
+   "text": "бурый",
+   "type": "word",
+   "start": 30.46,
+   "end": 30.72
+  },
+  {
+   "text": "жир:",
+   "type": "word",
+   "start": 30.8,
+   "end": 31.02
+  },
+  {
+   "text": "он",
+   "type": "word",
+   "start": 31.18,
+   "end": 31.28
+  },
+  {
+   "text": "греет",
+   "type": "word",
+   "start": 31.36,
+   "end": 31.64
+  },
+  {
+   "text": "без",
+   "type": "word",
+   "start": 31.68,
+   "end": 31.8
+  },
+  {
+   "text": "всякой",
+   "type": "word",
+   "start": 31.84,
+   "end": 32.119
+  },
+  {
+   "text": "тряски.",
+   "type": "word",
+   "start": 32.2,
+   "end": 32.6
+  },
+  {
+   "text": "Дрожишь",
+   "type": "word",
+   "start": 32.9,
+   "end": 33.24
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 33.24,
+   "end": 33.24
+  },
+  {
+   "text": "значит,",
+   "type": "word",
+   "start": 33.52,
+   "end": 33.74
+  },
+  {
+   "text": "печка",
+   "type": "word",
+   "start": 33.82,
+   "end": 34.08
+  },
+  {
+   "text": "работает.",
+   "type": "word",
+   "start": 34.12,
+   "end": 34.52
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 34.8,
+   "end": 34.86
+  },
+  {
+   "text": "если",
+   "type": "word",
+   "start": 34.96,
+   "end": 35.16
+  },
+  {
+   "text": "на",
+   "type": "word",
+   "start": 35.2,
+   "end": 35.3
+  },
+  {
+   "text": "сильном",
+   "type": "word",
+   "start": 35.34,
+   "end": 35.7
+  },
+  {
+   "text": "морозе",
+   "type": "word",
+   "start": 35.74,
+   "end": 36.14
+  },
+  {
+   "text": "дрожь",
+   "type": "word",
+   "start": 36.22,
+   "end": 36.48
+  },
+  {
+   "text": "вдруг",
+   "type": "word",
+   "start": 36.52,
+   "end": 36.74
+  },
+  {
+   "text": "прошла",
+   "type": "word",
+   "start": 36.78,
+   "end": 37.1
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 37.1,
+   "end": 37.1
+  },
+  {
+   "text": "это",
+   "type": "word",
+   "start": 37.48,
+   "end": 37.64
+  },
+  {
+   "text": "тревожный",
+   "type": "word",
+   "start": 37.68,
+   "end": 38.22
+  },
+  {
+   "text": "знак,",
+   "type": "word",
+   "start": 38.3,
+   "end": 38.62
+  },
+  {
+   "text": "срочно",
+   "type": "word",
+   "start": 38.84,
+   "end": 39.26
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 39.3,
+   "end": 39.32
+  },
+  {
+   "text": "тепло!",
+   "type": "word",
+   "start": 39.38,
+   "end": 39.8
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 40.2,
+   "end": 40.24
+  },
+  {
+   "text": "тебя",
+   "type": "word",
+   "start": 40.28,
+   "end": 40.46
+  },
+  {
+   "text": "трясёт",
+   "type": "word",
+   "start": 40.5,
+   "end": 40.8
+  },
+  {
+   "text": "зимой?",
+   "type": "word",
+   "start": 40.84,
+   "end": 41.12
+  },
+  {
+   "text": "Пиши",
+   "type": "word",
+   "start": 41.44,
+   "end": 41.62
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 41.66,
+   "end": 41.68
+  },
+  {
+   "text": "комментариях!",
+   "type": "word",
+   "start": 41.72,
+   "end": 42.3
+  }
+ ]
+}
