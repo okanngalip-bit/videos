@@ -1,0 +1,622 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0.08,
+      "end": 0.12
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.16,
+      "end": 0.22
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.26,
+      "end": 0.48
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.54,
+      "end": 0.64
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.68,
+      "end": 1.04
+    },
+    {
+      "text": "из-за",
+      "type": "word",
+      "start": 1.08,
+      "end": 1.24
+    },
+    {
+      "text": "собаки",
+      "type": "word",
+      "start": 1.3,
+      "end": 1.66
+    },
+    {
+      "text": "чуть",
+      "type": "word",
+      "start": 1.72,
+      "end": 1.88
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 1.92,
+      "end": 1.98
+    },
+    {
+      "text": "началась",
+      "type": "word",
+      "start": 2.02,
+      "end": 2.46
+    },
+    {
+      "text": "война?",
+      "type": "word",
+      "start": 2.5,
+      "end": 2.86
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 3.04,
+      "end": 3.26
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 3.44,
+      "end": 3.64
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 3.7,
+      "end": 4.1
+    },
+    {
+      "text": "Октябрь",
+      "type": "word",
+      "start": 4.3,
+      "end": 4.72
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 4.82,
+      "end": 5.16
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 5.2,
+      "end": 5.62
+    },
+    {
+      "text": "двадцать",
+      "type": "word",
+      "start": 5.7,
+      "end": 6.08
+    },
+    {
+      "text": "пятого,",
+      "type": "word",
+      "start": 6.12,
+      "end": 6.46
+    },
+    {
+      "text": "граница",
+      "type": "word",
+      "start": 6.72,
+      "end": 7.08
+    },
+    {
+      "text": "Греции",
+      "type": "word",
+      "start": 7.14,
+      "end": 7.54
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 7.58,
+      "end": 7.64
+    },
+    {
+      "text": "Болгарии.",
+      "type": "word",
+      "start": 7.7,
+      "end": 8.16
+    },
+    {
+      "text": "Как",
+      "type": "word",
+      "start": 8.42,
+      "end": 8.54
+    },
+    {
+      "text": "гласит",
+      "type": "word",
+      "start": 8.58,
+      "end": 8.86
+    },
+    {
+      "text": "легенда,",
+      "type": "word",
+      "start": 8.92,
+      "end": 9.32
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 9.46,
+      "end": 9.5
+    },
+    {
+      "text": "греческого",
+      "type": "word",
+      "start": 9.56,
+      "end": 10.02
+    },
+    {
+      "text": "солдата",
+      "type": "word",
+      "start": 10.08,
+      "end": 10.46
+    },
+    {
+      "text": "сбежал",
+      "type": "word",
+      "start": 10.5,
+      "end": 10.82
+    },
+    {
+      "text": "пес,",
+      "type": "word",
+      "start": 10.94,
+      "end": 11.2
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 11.4,
+      "end": 11.44
+    },
+    {
+      "text": "солдат",
+      "type": "word",
+      "start": 11.5,
+      "end": 11.8
+    },
+    {
+      "text": "кинулся",
+      "type": "word",
+      "start": 11.88,
+      "end": 12.26
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 12.32,
+      "end": 12.38
+    },
+    {
+      "text": "ним",
+      "type": "word",
+      "start": 12.44,
+      "end": 12.6
+    },
+    {
+      "text": "прямо",
+      "type": "word",
+      "start": 12.9,
+      "end": 13.16
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 13.22,
+      "end": 13.44
+    },
+    {
+      "text": "границу.",
+      "type": "word",
+      "start": 13.48,
+      "end": 13.92
+    },
+    {
+      "text": "Болгарский",
+      "type": "word",
+      "start": 14.12,
+      "end": 14.58
+    },
+    {
+      "text": "часовой",
+      "type": "word",
+      "start": 14.64,
+      "end": 14.98
+    },
+    {
+      "text": "выстрелил.",
+      "type": "word",
+      "start": 15.04,
+      "end": 15.5
+    },
+    {
+      "text": "Греция",
+      "type": "word",
+      "start": 15.76,
+      "end": 16.16
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 16.2,
+      "end": 16.239
+    },
+    {
+      "text": "ярости.",
+      "type": "word",
+      "start": 16.379,
+      "end": 16.7
+    },
+    {
+      "text": "Ультиматум:",
+      "type": "word",
+      "start": 16.94,
+      "end": 17.56
+    },
+    {
+      "text": "извинения,",
+      "type": "word",
+      "start": 17.76,
+      "end": 18.28
+    },
+    {
+      "text": "деньги",
+      "type": "word",
+      "start": 18.38,
+      "end": 18.66
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 18.84,
+      "end": 18.9
+    },
+    {
+      "text": "сорок",
+      "type": "word",
+      "start": 18.96,
+      "end": 19.18
+    },
+    {
+      "text": "восемь",
+      "type": "word",
+      "start": 19.24,
+      "end": 19.5
+    },
+    {
+      "text": "часов.",
+      "type": "word",
+      "start": 19.56,
+      "end": 19.94
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 20.16,
+      "end": 20.2
+    },
+    {
+      "text": "потом",
+      "type": "word",
+      "start": 20.26,
+      "end": 20.48
+    },
+    {
+      "text": "греческие",
+      "type": "word",
+      "start": 20.54,
+      "end": 20.98
+    },
+    {
+      "text": "войска",
+      "type": "word",
+      "start": 21.02,
+      "end": 21.34
+    },
+    {
+      "text": "вошли",
+      "type": "word",
+      "start": 21.38,
+      "end": 21.62
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 21.66,
+      "end": 21.7
+    },
+    {
+      "text": "Болгарию",
+      "type": "word",
+      "start": 21.74,
+      "end": 22.2
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 22.5,
+      "end": 22.54
+    },
+    {
+      "text": "двинулись",
+      "type": "word",
+      "start": 22.62,
+      "end": 23
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 23.04,
+      "end": 23.1
+    },
+    {
+      "text": "город",
+      "type": "word",
+      "start": 23.18,
+      "end": 23.36
+    },
+    {
+      "text": "Петрич.",
+      "type": "word",
+      "start": 23.48,
+      "end": 23.86
+    },
+    {
+      "text": "Болгария",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.46
+    },
+    {
+      "text": "бросилась",
+      "type": "word",
+      "start": 24.52,
+      "end": 24.96
+    },
+    {
+      "text": "жаловаться",
+      "type": "word",
+      "start": 25.02,
+      "end": 25.44
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 25.46,
+      "end": 25.48
+    },
+    {
+      "text": "Лигу",
+      "type": "word",
+      "start": 25.52,
+      "end": 25.7
+    },
+    {
+      "text": "Наций.",
+      "type": "word",
+      "start": 25.76,
+      "end": 26.1
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 26.34,
+      "end": 26.38
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 26.44,
+      "end": 26.7
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 26.78,
+      "end": 26.88
+    },
+    {
+      "text": "случилось?",
+      "type": "word",
+      "start": 26.94,
+      "end": 27.38
+    },
+    {
+      "text": "Лига",
+      "type": "word",
+      "start": 27.74,
+      "end": 27.94
+    },
+    {
+      "text": "приказала:",
+      "type": "word",
+      "start": 27.98,
+      "end": 28.42
+    },
+    {
+      "text": "стоп.",
+      "type": "word",
+      "start": 28.8,
+      "end": 29.04
+    },
+    {
+      "text": "Греков",
+      "type": "word",
+      "start": 29.36,
+      "end": 29.62
+    },
+    {
+      "text": "развернули",
+      "type": "word",
+      "start": 29.66,
+      "end": 30.1
+    },
+    {
+      "text": "домой,",
+      "type": "word",
+      "start": 30.16,
+      "end": 30.42
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 30.5,
+      "end": 30.52
+    },
+    {
+      "text": "платить",
+      "type": "word",
+      "start": 30.6,
+      "end": 30.88
+    },
+    {
+      "text": "заставили",
+      "type": "word",
+      "start": 30.92,
+      "end": 31.36
+    },
+    {
+      "text": "саму",
+      "type": "word",
+      "start": 31.42,
+      "end": 31.62
+    },
+    {
+      "text": "Грецию",
+      "type": "word",
+      "start": 31.66,
+      "end": 32
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 32.299,
+      "end": 32.299
+    },
+    {
+      "text": "сорок",
+      "type": "word",
+      "start": 32.36,
+      "end": 32.64
+    },
+    {
+      "text": "пять",
+      "type": "word",
+      "start": 32.72,
+      "end": 32.92
+    },
+    {
+      "text": "тысяч",
+      "type": "word",
+      "start": 32.96,
+      "end": 33.22
+    },
+    {
+      "text": "фунтов.",
+      "type": "word",
+      "start": 33.32,
+      "end": 33.64
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 33.86,
+      "end": 33.9
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 33.96,
+      "end": 34.08
+    },
+    {
+      "text": "стало",
+      "type": "word",
+      "start": 34.14,
+      "end": 34.34
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 34.4,
+      "end": 34.44
+    },
+    {
+      "text": "собакой?",
+      "type": "word",
+      "start": 34.5,
+      "end": 34.92
+    },
+    {
+      "text": "Этого",
+      "type": "word",
+      "start": 35.16,
+      "end": 35.36
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 35.4,
+      "end": 35.46
+    },
+    {
+      "text": "знает",
+      "type": "word",
+      "start": 35.52,
+      "end": 35.76
+    },
+    {
+      "text": "никто.",
+      "type": "word",
+      "start": 35.82,
+      "end": 36.14
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 36.42,
+      "end": 36.52
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 36.56,
+      "end": 36.8
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 36.84,
+      "end": 37.02
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 37.08,
+      "end": 37.3
+    }
+  ]
+}
