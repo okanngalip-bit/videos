@@ -1,0 +1,628 @@
+{
+ "words": [
+  {
+   "text": "Знаешь,",
+   "type": "word",
+   "start": 0,
+   "end": 0.302
+  },
+  {
+   "text": "какого",
+   "type": "word",
+   "start": 0.325,
+   "end": 0.569
+  },
+  {
+   "text": "цвета",
+   "type": "word",
+   "start": 0.615,
+   "end": 0.871
+  },
+  {
+   "text": "рождается",
+   "type": "word",
+   "start": 0.906,
+   "end": 1.312
+  },
+  {
+   "text": "фламинго?",
+   "type": "word",
+   "start": 1.347,
+   "end": 1.904
+  },
+  {
+   "text": "Серого!",
+   "type": "word",
+   "start": 2.02,
+   "end": 2.635
+  },
+  {
+   "text": "Птенец",
+   "type": "word",
+   "start": 2.879,
+   "end": 3.239
+  },
+  {
+   "text": "вылупляется",
+   "type": "word",
+   "start": 3.286,
+   "end": 3.773
+  },
+  {
+   "text": "пушистым",
+   "type": "word",
+   "start": 3.82,
+   "end": 4.296
+  },
+  {
+   "text": "серым",
+   "type": "word",
+   "start": 4.354,
+   "end": 4.574
+  },
+  {
+   "text": "комочком.",
+   "type": "word",
+   "start": 4.644,
+   "end": 5.166
+  },
+  {
+   "text": "Розовым",
+   "type": "word",
+   "start": 5.283,
+   "end": 5.724
+  },
+  {
+   "text": "его",
+   "type": "word",
+   "start": 5.782,
+   "end": 5.909
+  },
+  {
+   "text": "делает",
+   "type": "word",
+   "start": 5.956,
+   "end": 6.258
+  },
+  {
+   "text": "еда.",
+   "type": "word",
+   "start": 6.339,
+   "end": 6.687
+  },
+  {
+   "text": "Фламинго",
+   "type": "word",
+   "start": 6.769,
+   "end": 7.175
+  },
+  {
+   "text": "цедят",
+   "type": "word",
+   "start": 7.233,
+   "end": 7.5
+  },
+  {
+   "text": "воду",
+   "type": "word",
+   "start": 7.558,
+   "end": 7.779
+  },
+  {
+   "text": "клювом",
+   "type": "word",
+   "start": 7.814,
+   "end": 8.162
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 8.243,
+   "end": 8.278
+  },
+  {
+   "text": "ловят",
+   "type": "word",
+   "start": 8.348,
+   "end": 8.591
+  },
+  {
+   "text": "крошечных",
+   "type": "word",
+   "start": 8.638,
+   "end": 9.125
+  },
+  {
+   "text": "рачков",
+   "type": "word",
+   "start": 9.172,
+   "end": 9.543
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 9.613,
+   "end": 9.659
+  },
+  {
+   "text": "водоросли.",
+   "type": "word",
+   "start": 9.718,
+   "end": 10.286
+  },
+  {
+   "text": "В",
+   "type": "word",
+   "start": 10.461,
+   "end": 10.519
+  },
+  {
+   "text": "них",
+   "type": "word",
+   "start": 10.588,
+   "end": 10.693
+  },
+  {
+   "text": "есть",
+   "type": "word",
+   "start": 10.762,
+   "end": 10.879
+  },
+  {
+   "text": "пигменты",
+   "type": "word",
+   "start": 10.925,
+   "end": 11.471
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 11.471,
+   "end": 11.471
+  },
+  {
+   "text": "каротиноиды,",
+   "type": "word",
+   "start": 11.668,
+   "end": 12.446
+  },
+  {
+   "text": "те",
+   "type": "word",
+   "start": 12.504,
+   "end": 12.632
+  },
+  {
+   "text": "же,",
+   "type": "word",
+   "start": 12.69,
+   "end": 12.771
+  },
+  {
+   "text": "что",
+   "type": "word",
+   "start": 12.794,
+   "end": 12.91
+  },
+  {
+   "text": "красят",
+   "type": "word",
+   "start": 12.956,
+   "end": 13.235
+  },
+  {
+   "text": "морковку.",
+   "type": "word",
+   "start": 13.282,
+   "end": 13.885
+  },
+  {
+   "text": "Печень",
+   "type": "word",
+   "start": 14.013,
+   "end": 14.338
+  },
+  {
+   "text": "превращает",
+   "type": "word",
+   "start": 14.361,
+   "end": 14.895
+  },
+  {
+   "text": "их",
+   "type": "word",
+   "start": 14.942,
+   "end": 15.011
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 15.046,
+   "end": 15.069
+  },
+  {
+   "text": "краску,",
+   "type": "word",
+   "start": 15.128,
+   "end": 15.615
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 15.65,
+   "end": 15.685
+  },
+  {
+   "text": "за",
+   "type": "word",
+   "start": 15.754,
+   "end": 15.824
+  },
+  {
+   "text": "несколько",
+   "type": "word",
+   "start": 15.859,
+   "end": 16.207
+  },
+  {
+   "text": "лет",
+   "type": "word",
+   "start": 16.254,
+   "end": 16.416
+  },
+  {
+   "text": "она",
+   "type": "word",
+   "start": 16.474,
+   "end": 16.614
+  },
+  {
+   "text": "оседает",
+   "type": "word",
+   "start": 16.672,
+   "end": 17.124
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 17.182,
+   "end": 17.206
+  },
+  {
+   "text": "перьях.",
+   "type": "word",
+   "start": 17.264,
+   "end": 17.647
+  },
+  {
+   "text": "Нет",
+   "type": "word",
+   "start": 17.821,
+   "end": 18.088
+  },
+  {
+   "text": "такой",
+   "type": "word",
+   "start": 18.134,
+   "end": 18.402
+  },
+  {
+   "text": "еды",
+   "type": "word",
+   "start": 18.448,
+   "end": 18.715
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 18.715,
+   "end": 18.715
+  },
+  {
+   "text": "птица",
+   "type": "word",
+   "start": 18.947,
+   "end": 19.354
+  },
+  {
+   "text": "бледнеет.",
+   "type": "word",
+   "start": 19.4,
+   "end": 20.073
+  },
+  {
+   "text": "Поэтому",
+   "type": "word",
+   "start": 20.248,
+   "end": 20.631
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 20.665,
+   "end": 20.689
+  },
+  {
+   "text": "зоопарках",
+   "type": "word",
+   "start": 20.747,
+   "end": 21.223
+  },
+  {
+   "text": "фламинго",
+   "type": "word",
+   "start": 21.269,
+   "end": 21.78
+  },
+  {
+   "text": "дают",
+   "type": "word",
+   "start": 21.826,
+   "end": 22.105
+  },
+  {
+   "text": "особый",
+   "type": "word",
+   "start": 22.163,
+   "end": 22.511
+  },
+  {
+   "text": "корм.",
+   "type": "word",
+   "start": 22.569,
+   "end": 22.929
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 23.08,
+   "end": 23.138
+  },
+  {
+   "text": "теперь",
+   "type": "word",
+   "start": 23.196,
+   "end": 23.522
+  },
+  {
+   "text": "поворот.",
+   "type": "word",
+   "start": 23.556,
+   "end": 24.114
+  },
+  {
+   "text": "Птенца",
+   "type": "word",
+   "start": 24.265,
+   "end": 24.671
+  },
+  {
+   "text": "кормят",
+   "type": "word",
+   "start": 24.741,
+   "end": 25.066
+  },
+  {
+   "text": "оба",
+   "type": "word",
+   "start": 25.159,
+   "end": 25.368
+  },
+  {
+   "text": "родителя",
+   "type": "word",
+   "start": 25.414,
+   "end": 25.867
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 25.867,
+   "end": 25.867
+  },
+  {
+   "text": "птичьим",
+   "type": "word",
+   "start": 26.087,
+   "end": 26.482
+  },
+  {
+   "text": "молоком",
+   "type": "word",
+   "start": 26.505,
+   "end": 26.889
+  },
+  {
+   "text": "прямо",
+   "type": "word",
+   "start": 26.947,
+   "end": 27.19
+  },
+  {
+   "text": "из",
+   "type": "word",
+   "start": 27.225,
+   "end": 27.295
+  },
+  {
+   "text": "горла.",
+   "type": "word",
+   "start": 27.365,
+   "end": 27.783
+  },
+  {
+   "text": "И",
+   "type": "word",
+   "start": 27.957,
+   "end": 28.015
+  },
+  {
+   "text": "вместе",
+   "type": "word",
+   "start": 28.061,
+   "end": 28.328
+  },
+  {
+   "text": "с",
+   "type": "word",
+   "start": 28.351,
+   "end": 28.375
+  },
+  {
+   "text": "молоком",
+   "type": "word",
+   "start": 28.421,
+   "end": 28.711
+  },
+  {
+   "text": "к",
+   "type": "word",
+   "start": 28.758,
+   "end": 28.781
+  },
+  {
+   "text": "малышу",
+   "type": "word",
+   "start": 28.839,
+   "end": 29.257
+  },
+  {
+   "text": "уходит",
+   "type": "word",
+   "start": 29.327,
+   "end": 29.733
+  },
+  {
+   "text": "их",
+   "type": "word",
+   "start": 29.826,
+   "end": 29.965
+  },
+  {
+   "text": "краска.",
+   "type": "word",
+   "start": 30.035,
+   "end": 30.592
+  },
+  {
+   "text": "Пока",
+   "type": "word",
+   "start": 30.72,
+   "end": 30.929
+  },
+  {
+   "text": "растят",
+   "type": "word",
+   "start": 30.975,
+   "end": 31.231
+  },
+  {
+   "text": "птенца,",
+   "type": "word",
+   "start": 31.266,
+   "end": 31.788
+  },
+  {
+   "text": "мама",
+   "type": "word",
+   "start": 31.881,
+   "end": 32.159
+  },
+  {
+   "text": "и",
+   "type": "word",
+   "start": 32.194,
+   "end": 32.218
+  },
+  {
+   "text": "папа",
+   "type": "word",
+   "start": 32.276,
+   "end": 32.496
+  },
+  {
+   "text": "заметно",
+   "type": "word",
+   "start": 32.554,
+   "end": 32.961
+  },
+  {
+   "text": "бледнеют.",
+   "type": "word",
+   "start": 32.995,
+   "end": 33.506
+  },
+  {
+   "text": "Бледный",
+   "type": "word",
+   "start": 33.68,
+   "end": 34.029
+  },
+  {
+   "text": "фламинго",
+   "type": "word",
+   "start": 34.064,
+   "end": 34.551
+  },
+  {
+   "text": "—",
+   "type": "word",
+   "start": 34.551,
+   "end": 34.551
+  },
+  {
+   "text": "это",
+   "type": "word",
+   "start": 34.76,
+   "end": 34.888
+  },
+  {
+   "text": "заботливый",
+   "type": "word",
+   "start": 34.934,
+   "end": 35.445
+  },
+  {
+   "text": "родитель.",
+   "type": "word",
+   "start": 35.48,
+   "end": 35.944
+  },
+  {
+   "text": "А",
+   "type": "word",
+   "start": 36.095,
+   "end": 36.153
+  },
+  {
+   "text": "ты",
+   "type": "word",
+   "start": 36.223,
+   "end": 36.304
+  },
+  {
+   "text": "знал?",
+   "type": "word",
+   "start": 36.351,
+   "end": 36.699
+  },
+  {
+   "text": "Пиши",
+   "type": "word",
+   "start": 36.815,
+   "end": 37.047
+  },
+  {
+   "text": "в",
+   "type": "word",
+   "start": 37.071,
+   "end": 37.094
+  },
+  {
+   "text": "комментариях!",
+   "type": "word",
+   "start": 37.14,
+   "end": 37.941
+  }
+ ]
+}
