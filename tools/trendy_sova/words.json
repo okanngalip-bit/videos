@@ -1,0 +1,766 @@
+{
+"words": [
+{
+"text": "Сова",
+"type": "word",
+"start": 0.08,
+"end": 0.36
+},
+{
+"text": "может",
+"type": "word",
+"start": 0.42,
+"end": 0.66
+},
+{
+"text": "повернуть",
+"type": "word",
+"start": 0.7,
+"end": 1.08
+},
+{
+"text": "голову",
+"type": "word",
+"start": 1.16,
+"end": 1.48
+},
+{
+"text": "на",
+"type": "word",
+"start": 1.54,
+"end": 1.64
+},
+{
+"text": "270",
+"type": "word",
+"start": 1.84,
+"end": 2.48
+},
+{
+"text": "градусов.",
+"type": "word",
+"start": 2.52,
+"end": 2.92
+},
+{
+"text": "Человек",
+"type": "word",
+"start": 3.02,
+"end": 3.38
+},
+{
+"text": "при",
+"type": "word",
+"start": 3.4,
+"end": 3.5
+},
+{
+"text": "таком",
+"type": "word",
+"start": 3.54,
+"end": 3.8
+},
+{
+"text": "повороте",
+"type": "word",
+"start": 3.84,
+"end": 4.26
+},
+{
+"text": "рисковал",
+"type": "word",
+"start": 4.3,
+"end": 4.7
+},
+{
+"text": "бы",
+"type": "word",
+"start": 4.74,
+"end": 4.86
+},
+{
+"text": "порвать",
+"type": "word",
+"start": 4.9,
+"end": 5.24
+},
+{
+"text": "сосуды",
+"type": "word",
+"start": 5.28,
+"end": 5.62
+},
+{
+"text": "в",
+"type": "word",
+"start": 5.66,
+"end": 5.68
+},
+{
+"text": "шее,",
+"type": "word",
+"start": 5.78,
+"end": 6.02
+},
+{
+"text": "а",
+"type": "word",
+"start": 6.18,
+"end": 6.22
+},
+{
+"text": "сове",
+"type": "word",
+"start": 6.3,
+"end": 6.54
+},
+{
+"text": "хоть",
+"type": "word",
+"start": 6.76,
+"end": 6.9
+},
+{
+"text": "бы",
+"type": "word",
+"start": 6.92,
+"end": 6.98
+},
+{
+"text": "что.",
+"type": "word",
+"start": 7.02,
+"end": 7.18
+},
+{
+"text": "Как?",
+"type": "word",
+"start": 7.44,
+"end": 7.62
+},
+{
+"text": "Сначала:",
+"type": "word",
+"start": 7.8,
+"end": 8.119
+},
+{
+"text": "зачем?",
+"type": "word",
+"start": 8.4,
+"end": 8.72
+},
+{
+"text": "Глаза",
+"type": "word",
+"start": 8.96,
+"end": 9.18
+},
+{
+"text": "у",
+"type": "word",
+"start": 9.22,
+"end": 9.26
+},
+{
+"text": "совы",
+"type": "word",
+"start": 9.32,
+"end": 9.5
+},
+{
+"text": "не",
+"type": "word",
+"start": 9.54,
+"end": 9.6
+},
+{
+"text": "шарики,",
+"type": "word",
+"start": 9.66,
+"end": 10.0
+},
+{
+"text": "а",
+"type": "word",
+"start": 10.26,
+"end": 10.3
+},
+{
+"text": "длинные",
+"type": "word",
+"start": 10.36,
+"end": 10.68
+},
+{
+"text": "трубки,",
+"type": "word",
+"start": 10.74,
+"end": 11.02
+},
+{
+"text": "намертво",
+"type": "word",
+"start": 11.28,
+"end": 11.66
+},
+{
+"text": "сидящие",
+"type": "word",
+"start": 11.7,
+"end": 12.14
+},
+{
+"text": "в",
+"type": "word",
+"start": 12.16,
+"end": 12.2
+},
+{
+"text": "черепе.",
+"type": "word",
+"start": 12.26,
+"end": 12.58
+},
+{
+"text": "Двигать",
+"type": "word",
+"start": 12.82,
+"end": 13.1
+},
+{
+"text": "глазами",
+"type": "word",
+"start": 13.14,
+"end": 13.46
+},
+{
+"text": "она",
+"type": "word",
+"start": 13.5,
+"end": 13.62
+},
+{
+"text": "не",
+"type": "word",
+"start": 13.66,
+"end": 13.72
+},
+{
+"text": "может.",
+"type": "word",
+"start": 13.78,
+"end": 14.06
+},
+{
+"text": "Вот",
+"type": "word",
+"start": 14.22,
+"end": 14.42
+},
+{
+"text": "и",
+"type": "word",
+"start": 14.54,
+"end": 14.64
+},
+{
+"text": "крутит",
+"type": "word",
+"start": 14.68,
+"end": 14.96
+},
+{
+"text": "всей",
+"type": "word",
+"start": 15.02,
+"end": 15.18
+},
+{
+"text": "головой.",
+"type": "word",
+"start": 15.24,
+"end": 15.6
+},
+{
+"text": "В",
+"type": "word",
+"start": 15.84,
+"end": 15.86
+},
+{
+"text": "2013",
+"type": "word",
+"start": 16.02,
+"end": 16.86
+},
+{
+"text": "году",
+"type": "word",
+"start": 16.88,
+"end": 17.12
+},
+{
+"text": "врачи",
+"type": "word",
+"start": 17.26,
+"end": 17.5
+},
+{
+"text": "из",
+"type": "word",
+"start": 17.54,
+"end": 17.6
+},
+{
+"text": "Университета",
+"type": "word",
+"start": 17.62,
+"end": 18.16
+},
+{
+"text": "Джонса",
+"type": "word",
+"start": 18.22,
+"end": 18.5
+},
+{
+"text": "Хопкинса",
+"type": "word",
+"start": 18.56,
+"end": 18.96
+},
+{
+"text": "изучили",
+"type": "word",
+"start": 19.02,
+"end": 19.4
+},
+{
+"text": "дюжину",
+"type": "word",
+"start": 19.46,
+"end": 19.8
+},
+{
+"text": "сов",
+"type": "word",
+"start": 19.86,
+"end": 20.08
+},
+{
+"text": "и",
+"type": "word",
+"start": 20.14,
+"end": 20.18
+},
+{
+"text": "нашли",
+"type": "word",
+"start": 20.22,
+"end": 20.5
+},
+{
+"text": "их",
+"type": "word",
+"start": 20.56,
+"end": 20.62
+},
+{
+"text": "секреты.",
+"type": "word",
+"start": 20.68,
+"end": 21.1
+},
+{
+"text": "В",
+"type": "word",
+"start": 21.28,
+"end": 21.3
+},
+{
+"text": "шее",
+"type": "word",
+"start": 21.4,
+"end": 21.68
+},
+{
+"text": "у",
+"type": "word",
+"start": 21.72,
+"end": 21.74
+},
+{
+"text": "совы",
+"type": "word",
+"start": 21.84,
+"end": 22.1
+},
+{
+"text": "четырнадцать",
+"type": "word",
+"start": 22.16,
+"end": 22.7
+},
+{
+"text": "позвонков,",
+"type": "word",
+"start": 22.74,
+"end": 23.18
+},
+{
+"text": "а",
+"type": "word",
+"start": 23.32,
+"end": 23.36
+},
+{
+"text": "у",
+"type": "word",
+"start": 23.4,
+"end": 23.42
+},
+{
+"text": "нас",
+"type": "word",
+"start": 23.48,
+"end": 23.62
+},
+{
+"text": "всего",
+"type": "word",
+"start": 23.66,
+"end": 23.9
+},
+{
+"text": "семь.",
+"type": "word",
+"start": 23.96,
+"end": 24.16
+},
+{
+"text": "Главная",
+"type": "word",
+"start": 24.46,
+"end": 24.8
+},
+{
+"text": "артерия",
+"type": "word",
+"start": 24.88,
+"end": 25.32
+},
+{
+"text": "идёт",
+"type": "word",
+"start": 25.38,
+"end": 25.6
+},
+{
+"text": "через",
+"type": "word",
+"start": 25.64,
+"end": 25.84
+},
+{
+"text": "отверстия",
+"type": "word",
+"start": 25.88,
+"end": 26.26
+},
+{
+"text": "в",
+"type": "word",
+"start": 26.3,
+"end": 26.34
+},
+{
+"text": "косточках,",
+"type": "word",
+"start": 26.38,
+"end": 26.82
+},
+{
+"text": "которые",
+"type": "word",
+"start": 26.92,
+"end": 27.18
+},
+{
+"text": "в",
+"type": "word",
+"start": 27.22,
+"end": 27.24
+},
+{
+"text": "десять",
+"type": "word",
+"start": 27.32,
+"end": 27.6
+},
+{
+"text": "раз",
+"type": "word",
+"start": 27.66,
+"end": 27.84
+},
+{
+"text": "шире",
+"type": "word",
+"start": 27.9,
+"end": 28.12
+},
+{
+"text": "её",
+"type": "word",
+"start": 28.16,
+"end": 28.32
+},
+{
+"text": "самой.",
+"type": "word",
+"start": 28.36,
+"end": 28.64
+},
+{
+"text": "Ей",
+"type": "word",
+"start": 29.06,
+"end": 29.2
+},
+{
+"text": "есть",
+"type": "word",
+"start": 29.3,
+"end": 29.44
+},
+{
+"text": "куда",
+"type": "word",
+"start": 29.48,
+"end": 29.64
+},
+{
+"text": "гнуться,",
+"type": "word",
+"start": 29.7,
+"end": 30.04
+},
+{
+"text": "а",
+"type": "word",
+"start": 30.34,
+"end": 30.38
+},
+{
+"text": "под",
+"type": "word",
+"start": 30.42,
+"end": 30.52
+},
+{
+"text": "челюстью",
+"type": "word",
+"start": 30.58,
+"end": 30.9
+},
+{
+"text": "сосуды",
+"type": "word",
+"start": 30.94,
+"end": 31.28
+},
+{
+"text": "раздуваются,",
+"type": "word",
+"start": 31.32,
+"end": 31.84
+},
+{
+"text": "как",
+"type": "word",
+"start": 31.92,
+"end": 32.06
+},
+{
+"text": "запасные",
+"type": "word",
+"start": 32.1,
+"end": 32.56
+},
+{
+"text": "баки",
+"type": "word",
+"start": 32.659,
+"end": 32.92
+},
+{
+"text": "с",
+"type": "word",
+"start": 32.96,
+"end": 33.02
+},
+{
+"text": "кровью.",
+"type": "word",
+"start": 33.06,
+"end": 33.4
+},
+{
+"text": "Похоже,",
+"type": "word",
+"start": 33.68,
+"end": 33.94
+},
+{
+"text": "пока",
+"type": "word",
+"start": 34.0,
+"end": 34.16
+},
+{
+"text": "голова",
+"type": "word",
+"start": 34.2,
+"end": 34.46
+},
+{
+"text": "повёрнута,",
+"type": "word",
+"start": 34.5,
+"end": 34.98
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 35.3,
+"end": 35.62
+},
+{
+"text": "и",
+"type": "word",
+"start": 35.66,
+"end": 35.72
+},
+{
+"text": "глаза",
+"type": "word",
+"start": 35.78,
+"end": 36.1
+},
+{
+"text": "берут",
+"type": "word",
+"start": 36.16,
+"end": 36.38
+},
+{
+"text": "кровь",
+"type": "word",
+"start": 36.42,
+"end": 36.64
+},
+{
+"text": "оттуда.",
+"type": "word",
+"start": 36.68,
+"end": 37.02
+},
+{
+"text": "Выходит,",
+"type": "word",
+"start": 37.36,
+"end": 37.74
+},
+{
+"text": "сова",
+"type": "word",
+"start": 37.84,
+"end": 38.08
+},
+{
+"text": "крутит",
+"type": "word",
+"start": 38.12,
+"end": 38.38
+},
+{
+"text": "головой",
+"type": "word",
+"start": 38.44,
+"end": 38.7
+},
+{
+"text": "со",
+"type": "word",
+"start": 38.74,
+"end": 38.82
+},
+{
+"text": "встроенной",
+"type": "word",
+"start": 38.84,
+"end": 39.18
+},
+{
+"text": "страховкой.",
+"type": "word",
+"start": 39.24,
+"end": 39.72
+},
+{
+"text": "А",
+"type": "word",
+"start": 39.86,
+"end": 39.88
+},
+{
+"text": "ты",
+"type": "word",
+"start": 39.92,
+"end": 39.98
+},
+{
+"text": "бы",
+"type": "word",
+"start": 40.0,
+"end": 40.08
+},
+{
+"text": "хотел",
+"type": "word",
+"start": 40.12,
+"end": 40.34
+},
+{
+"text": "так",
+"type": "word",
+"start": 40.38,
+"end": 40.5
+},
+{
+"text": "уметь?",
+"type": "word",
+"start": 40.54,
+"end": 40.76
+},
+{
+"text": "Пиши",
+"type": "word",
+"start": 40.92,
+"end": 41.1
+},
+{
+"text": "в",
+"type": "word",
+"start": 41.14,
+"end": 41.16
+},
+{
+"text": "комментариях.",
+"type": "word",
+"start": 41.2,
+"end": 41.76
+}
+]
+}
