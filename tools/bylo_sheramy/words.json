@@ -1,0 +1,646 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0,
+      "end": 0.081
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.139,
+      "end": 0.197
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.221,
+      "end": 0.441
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.464,
+      "end": 0.557
+    },
+    {
+      "text": "однажды",
+      "type": "word",
+      "start": 0.58,
+      "end": 0.859
+    },
+    {
+      "text": "целый",
+      "type": "word",
+      "start": 0.917,
+      "end": 1.126
+    },
+    {
+      "text": "батальон",
+      "type": "word",
+      "start": 1.161,
+      "end": 1.509
+    },
+    {
+      "text": "спас",
+      "type": "word",
+      "start": 1.544,
+      "end": 1.823
+    },
+    {
+      "text": "обычный",
+      "type": "word",
+      "start": 1.892,
+      "end": 2.264
+    },
+    {
+      "text": "голубь?",
+      "type": "word",
+      "start": 2.31,
+      "end": 2.752
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 2.833,
+      "end": 3.216
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 3.297,
+      "end": 3.506
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 3.529,
+      "end": 4.005
+    },
+    {
+      "text": "Франция,",
+      "type": "word",
+      "start": 4.098,
+      "end": 4.667
+    },
+    {
+      "text": "октябрь",
+      "type": "word",
+      "start": 4.841,
+      "end": 5.294
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 5.317,
+      "end": 5.654
+    },
+    {
+      "text": "девятьсот",
+      "type": "word",
+      "start": 5.677,
+      "end": 6.026
+    },
+    {
+      "text": "восемнадцатого",
+      "type": "word",
+      "start": 6.072,
+      "end": 6.629
+    },
+    {
+      "text": "года.",
+      "type": "word",
+      "start": 6.664,
+      "end": 6.978
+    },
+    {
+      "text": "Аргоннский",
+      "type": "word",
+      "start": 7.001,
+      "end": 7.535
+    },
+    {
+      "text": "лес.",
+      "type": "word",
+      "start": 7.581,
+      "end": 7.941
+    },
+    {
+      "text": "Американский",
+      "type": "word",
+      "start": 8.057,
+      "end": 8.522
+    },
+    {
+      "text": "батальон",
+      "type": "word",
+      "start": 8.545,
+      "end": 8.847
+    },
+    {
+      "text": "майора",
+      "type": "word",
+      "start": 8.893,
+      "end": 9.16
+    },
+    {
+      "text": "Уиттлси",
+      "type": "word",
+      "start": 9.183,
+      "end": 9.636
+    },
+    {
+      "text": "окружили",
+      "type": "word",
+      "start": 9.694,
+      "end": 10.147
+    },
+    {
+      "text": "немцы.",
+      "type": "word",
+      "start": 10.194,
+      "end": 10.635
+    },
+    {
+      "text": "Связи",
+      "type": "word",
+      "start": 10.751,
+      "end": 11.053
+    },
+    {
+      "text": "нет,",
+      "type": "word",
+      "start": 11.099,
+      "end": 11.308
+    },
+    {
+      "text": "только",
+      "type": "word",
+      "start": 11.331,
+      "end": 11.528
+    },
+    {
+      "text": "почтовые",
+      "type": "word",
+      "start": 11.563,
+      "end": 12.039
+    },
+    {
+      "text": "голуби.",
+      "type": "word",
+      "start": 12.085,
+      "end": 12.515
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 12.643,
+      "end": 12.701
+    },
+    {
+      "text": "тут",
+      "type": "word",
+      "start": 12.747,
+      "end": 12.875
+    },
+    {
+      "text": "по",
+      "type": "word",
+      "start": 12.91,
+      "end": 12.956
+    },
+    {
+      "text": "батальону",
+      "type": "word",
+      "start": 12.991,
+      "end": 13.386
+    },
+    {
+      "text": "начинает",
+      "type": "word",
+      "start": 13.421,
+      "end": 13.769
+    },
+    {
+      "text": "бить…",
+      "type": "word",
+      "start": 13.827,
+      "end": 14.14
+    },
+    {
+      "text": "своя",
+      "type": "word",
+      "start": 14.291,
+      "end": 14.605
+    },
+    {
+      "text": "же",
+      "type": "word",
+      "start": 14.686,
+      "end": 14.779
+    },
+    {
+      "text": "артиллерия!",
+      "type": "word",
+      "start": 14.837,
+      "end": 15.557
+    },
+    {
+      "text": "Остался",
+      "type": "word",
+      "start": 15.673,
+      "end": 16.045
+    },
+    {
+      "text": "последний",
+      "type": "word",
+      "start": 16.079,
+      "end": 16.474
+    },
+    {
+      "text": "голубь",
+      "type": "word",
+      "start": 16.521,
+      "end": 16.869
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 16.892,
+      "end": 16.938
+    },
+    {
+      "text": "Шер",
+      "type": "word",
+      "start": 17.055,
+      "end": 17.229
+    },
+    {
+      "text": "Ами́,",
+      "type": "word",
+      "start": 17.264,
+      "end": 17.565
+    },
+    {
+      "text": "по-французски",
+      "type": "word",
+      "start": 17.682,
+      "end": 18.169
+    },
+    {
+      "text": "«дорогой",
+      "type": "word",
+      "start": 18.192,
+      "end": 18.564
+    },
+    {
+      "text": "друг».",
+      "type": "word",
+      "start": 18.599,
+      "end": 18.901
+    },
+    {
+      "text": "В",
+      "type": "word",
+      "start": 19.017,
+      "end": 19.086
+    },
+    {
+      "text": "капсуле",
+      "type": "word",
+      "start": 19.156,
+      "end": 19.458
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 19.493,
+      "end": 19.539
+    },
+    {
+      "text": "лапке",
+      "type": "word",
+      "start": 19.586,
+      "end": 19.783
+    },
+    {
+      "text": "записка:",
+      "type": "word",
+      "start": 19.818,
+      "end": 20.224
+    },
+    {
+      "text": "«Ради",
+      "type": "word",
+      "start": 20.352,
+      "end": 20.688
+    },
+    {
+      "text": "всего",
+      "type": "word",
+      "start": 20.712,
+      "end": 20.932
+    },
+    {
+      "text": "святого,",
+      "type": "word",
+      "start": 20.967,
+      "end": 21.315
+    },
+    {
+      "text": "прекратите!»",
+      "type": "word",
+      "start": 21.362,
+      "end": 22.093
+    },
+    {
+      "text": "Голубь",
+      "type": "word",
+      "start": 22.209,
+      "end": 22.558
+    },
+    {
+      "text": "взлетает",
+      "type": "word",
+      "start": 22.604,
+      "end": 23.092
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 23.173,
+      "end": 23.219
+    },
+    {
+      "text": "немцы",
+      "type": "word",
+      "start": 23.335,
+      "end": 23.649
+    },
+    {
+      "text": "открывают",
+      "type": "word",
+      "start": 23.683,
+      "end": 24.067
+    },
+    {
+      "text": "огонь.",
+      "type": "word",
+      "start": 24.101,
+      "end": 24.368
+    },
+    {
+      "text": "Пуля",
+      "type": "word",
+      "start": 24.461,
+      "end": 24.693
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 24.717,
+      "end": 24.74
+    },
+    {
+      "text": "грудь,",
+      "type": "word",
+      "start": 24.786,
+      "end": 25.065
+    },
+    {
+      "text": "один",
+      "type": "word",
+      "start": 25.111,
+      "end": 25.402
+    },
+    {
+      "text": "глаз",
+      "type": "word",
+      "start": 25.437,
+      "end": 25.645
+    },
+    {
+      "text": "ослеп,",
+      "type": "word",
+      "start": 25.704,
+      "end": 26.11
+    },
+    {
+      "text": "лапка",
+      "type": "word",
+      "start": 26.18,
+      "end": 26.447
+    },
+    {
+      "text": "почти",
+      "type": "word",
+      "start": 26.481,
+      "end": 26.783
+    },
+    {
+      "text": "оторвана.",
+      "type": "word",
+      "start": 26.841,
+      "end": 27.341
+    },
+    {
+      "text": "Но",
+      "type": "word",
+      "start": 27.457,
+      "end": 27.561
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 27.596,
+      "end": 27.782
+    },
+    {
+      "text": "двадцать",
+      "type": "word",
+      "start": 27.805,
+      "end": 28.107
+    },
+    {
+      "text": "пять",
+      "type": "word",
+      "start": 28.142,
+      "end": 28.293
+    },
+    {
+      "text": "минут",
+      "type": "word",
+      "start": 28.327,
+      "end": 28.536
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 28.618,
+      "end": 28.734
+    },
+    {
+      "text": "долетел",
+      "type": "word",
+      "start": 28.78,
+      "end": 29.117
+    },
+    {
+      "text": "до",
+      "type": "word",
+      "start": 29.175,
+      "end": 29.233
+    },
+    {
+      "text": "штаба!",
+      "type": "word",
+      "start": 29.303,
+      "end": 29.697
+    },
+    {
+      "text": "Обстрел",
+      "type": "word",
+      "start": 29.813,
+      "end": 30.197
+    },
+    {
+      "text": "прекратили,",
+      "type": "word",
+      "start": 30.231,
+      "end": 30.765
+    },
+    {
+      "text": "спаслись",
+      "type": "word",
+      "start": 30.824,
+      "end": 31.218
+    },
+    {
+      "text": "сто",
+      "type": "word",
+      "start": 31.253,
+      "end": 31.392
+    },
+    {
+      "text": "девяносто",
+      "type": "word",
+      "start": 31.45,
+      "end": 31.799
+    },
+    {
+      "text": "четыре",
+      "type": "word",
+      "start": 31.845,
+      "end": 32.089
+    },
+    {
+      "text": "человека.",
+      "type": "word",
+      "start": 32.124,
+      "end": 32.6
+    },
+    {
+      "text": "Голубю",
+      "type": "word",
+      "start": 32.751,
+      "end": 33.122
+    },
+    {
+      "text": "дали",
+      "type": "word",
+      "start": 33.157,
+      "end": 33.331
+    },
+    {
+      "text": "французский",
+      "type": "word",
+      "start": 33.366,
+      "end": 33.807
+    },
+    {
+      "text": "военный",
+      "type": "word",
+      "start": 33.842,
+      "end": 34.144
+    },
+    {
+      "text": "крест,",
+      "type": "word",
+      "start": 34.179,
+      "end": 34.55
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 34.585,
+      "end": 34.643
+    },
+    {
+      "text": "сейчас",
+      "type": "word",
+      "start": 34.666,
+      "end": 34.899
+    },
+    {
+      "text": "он",
+      "type": "word",
+      "start": 34.957,
+      "end": 35.003
+    },
+    {
+      "text": "стоит",
+      "type": "word",
+      "start": 35.026,
+      "end": 35.2
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 35.235,
+      "end": 35.259
+    },
+    {
+      "text": "музее",
+      "type": "word",
+      "start": 35.293,
+      "end": 35.665
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 35.781,
+      "end": 35.851
+    },
+    {
+      "text": "Вашингтоне.",
+      "type": "word",
+      "start": 35.874,
+      "end": 36.524
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 36.64,
+      "end": 36.814
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 36.837,
+      "end": 37.081
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 37.116,
+      "end": 37.29
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 37.325,
+      "end": 37.801
+    }
+  ]
+}
