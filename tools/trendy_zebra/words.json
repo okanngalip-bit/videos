@@ -1,0 +1,598 @@
+{
+  "words": [
+    {
+      "text": "Зачем",
+      "type": "word",
+      "start": 0.12,
+      "end": 0.36
+    },
+    {
+      "text": "зебре",
+      "type": "word",
+      "start": 0.42,
+      "end": 0.64
+    },
+    {
+      "text": "полоски?",
+      "type": "word",
+      "start": 0.66,
+      "end": 1.06
+    },
+    {
+      "text": "Чтобы",
+      "type": "word",
+      "start": 1.38,
+      "end": 1.6
+    },
+    {
+      "text": "прятаться",
+      "type": "word",
+      "start": 1.64,
+      "end": 2
+    },
+    {
+      "text": "от",
+      "type": "word",
+      "start": 2.04,
+      "end": 2.12
+    },
+    {
+      "text": "львов.",
+      "type": "word",
+      "start": 2.16,
+      "end": 2.48
+    },
+    {
+      "text": "Нет,",
+      "type": "word",
+      "start": 2.74,
+      "end": 2.98
+    },
+    {
+      "text": "проверили.",
+      "type": "word",
+      "start": 3.18,
+      "end": 3.64
+    },
+    {
+      "text": "Издалека",
+      "type": "word",
+      "start": 3.88,
+      "end": 4.36
+    },
+    {
+      "text": "лев",
+      "type": "word",
+      "start": 4.4,
+      "end": 4.6
+    },
+    {
+      "text": "полосок",
+      "type": "word",
+      "start": 4.64,
+      "end": 4.98
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 5.02,
+      "end": 5.08
+    },
+    {
+      "text": "различает.",
+      "type": "word",
+      "start": 5.12,
+      "end": 5.68
+    },
+    {
+      "text": "Для",
+      "type": "word",
+      "start": 5.92,
+      "end": 6
+    },
+    {
+      "text": "него",
+      "type": "word",
+      "start": 6.04,
+      "end": 6.2
+    },
+    {
+      "text": "зебра",
+      "type": "word",
+      "start": 6.26,
+      "end": 6.52
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 6.82,
+      "end": 6.82
+    },
+    {
+      "text": "просто",
+      "type": "word",
+      "start": 6.84,
+      "end": 7.1
+    },
+    {
+      "text": "серая",
+      "type": "word",
+      "start": 7.16,
+      "end": 7.38
+    },
+    {
+      "text": "лошадка.",
+      "type": "word",
+      "start": 7.42,
+      "end": 7.84
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 8.08,
+      "end": 8.3
+    },
+    {
+      "text": "ученые",
+      "type": "word",
+      "start": 8.34,
+      "end": 8.66
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 8.7,
+      "end": 8.72
+    },
+    {
+      "text": "Англии",
+      "type": "word",
+      "start": 8.76,
+      "end": 9.02
+    },
+    {
+      "text": "пошли",
+      "type": "word",
+      "start": 9.06,
+      "end": 9.28
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 9.32,
+      "end": 9.38
+    },
+    {
+      "text": "хитрость",
+      "type": "word",
+      "start": 9.44,
+      "end": 9.88
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 9.92,
+      "end": 9.96
+    },
+    {
+      "text": "нарядили",
+      "type": "word",
+      "start": 10,
+      "end": 10.36
+    },
+    {
+      "text": "лошадей.",
+      "type": "word",
+      "start": 10.4,
+      "end": 10.82
+    },
+    {
+      "text": "На",
+      "type": "word",
+      "start": 11.1,
+      "end": 11.16
+    },
+    {
+      "text": "них",
+      "type": "word",
+      "start": 11.2,
+      "end": 11.32
+    },
+    {
+      "text": "надели",
+      "type": "word",
+      "start": 11.36,
+      "end": 11.64
+    },
+    {
+      "text": "попоны:",
+      "type": "word",
+      "start": 11.68,
+      "end": 12.06
+    },
+    {
+      "text": "черные,",
+      "type": "word",
+      "start": 12.36,
+      "end": 12.68
+    },
+    {
+      "text": "белые",
+      "type": "word",
+      "start": 12.76,
+      "end": 13.12
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 13.16,
+      "end": 13.2
+    },
+    {
+      "text": "полосатые.",
+      "type": "word",
+      "start": 13.26,
+      "end": 13.78
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 14.06,
+      "end": 14.12
+    },
+    {
+      "text": "стали",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.38
+    },
+    {
+      "text": "считать",
+      "type": "word",
+      "start": 14.4,
+      "end": 14.7
+    },
+    {
+      "text": "слепней.",
+      "type": "word",
+      "start": 14.74,
+      "end": 15.14
+    },
+    {
+      "text": "Слепни",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.7
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 15.74,
+      "end": 15.76
+    },
+    {
+      "text": "Африке",
+      "type": "word",
+      "start": 15.82,
+      "end": 16.1
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 16.32,
+      "end": 16.32
+    },
+    {
+      "text": "главная",
+      "type": "word",
+      "start": 16.36,
+      "end": 16.66
+    },
+    {
+      "text": "беда",
+      "type": "word",
+      "start": 16.68,
+      "end": 16.86
+    },
+    {
+      "text": "зебр.",
+      "type": "word",
+      "start": 16.9,
+      "end": 17.14
+    },
+    {
+      "text": "Кусают",
+      "type": "word",
+      "start": 17.32,
+      "end": 17.66
+    },
+    {
+      "text": "больно",
+      "type": "word",
+      "start": 17.7,
+      "end": 17.98
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 18,
+      "end": 18.06
+    },
+    {
+      "text": "разносят",
+      "type": "word",
+      "start": 18.1,
+      "end": 18.44
+    },
+    {
+      "text": "болезни.",
+      "type": "word",
+      "start": 18.48,
+      "end": 18.84
+    },
+    {
+      "text": "К",
+      "type": "word",
+      "start": 19.08,
+      "end": 19.12
+    },
+    {
+      "text": "черной",
+      "type": "word",
+      "start": 19.16,
+      "end": 19.44
+    },
+    {
+      "text": "попоне",
+      "type": "word",
+      "start": 19.48,
+      "end": 19.8
+    },
+    {
+      "text": "слепни",
+      "type": "word",
+      "start": 19.84,
+      "end": 20.12
+    },
+    {
+      "text": "садились",
+      "type": "word",
+      "start": 20.18,
+      "end": 20.54
+    },
+    {
+      "text": "спокойно,",
+      "type": "word",
+      "start": 20.58,
+      "end": 21.02
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 21.26,
+      "end": 21.28
+    },
+    {
+      "text": "над",
+      "type": "word",
+      "start": 21.3,
+      "end": 21.42
+    },
+    {
+      "text": "полосатой",
+      "type": "word",
+      "start": 21.46,
+      "end": 21.86
+    },
+    {
+      "text": "кружили,",
+      "type": "word",
+      "start": 21.9,
+      "end": 22.28
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 22.34,
+      "end": 22.4
+    },
+    {
+      "text": "успевали",
+      "type": "word",
+      "start": 22.42,
+      "end": 22.8
+    },
+    {
+      "text": "затормозить,",
+      "type": "word",
+      "start": 22.84,
+      "end": 23.36
+    },
+    {
+      "text": "промахивались",
+      "type": "word",
+      "start": 23.44,
+      "end": 24.04
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 24.08,
+      "end": 24.14
+    },
+    {
+      "text": "улетали.",
+      "type": "word",
+      "start": 24.18,
+      "end": 24.6
+    },
+    {
+      "text": "Полоски",
+      "type": "word",
+      "start": 24.92,
+      "end": 25.3
+    },
+    {
+      "text": "сбивают",
+      "type": "word",
+      "start": 25.34,
+      "end": 25.7
+    },
+    {
+      "text": "им",
+      "type": "word",
+      "start": 25.74,
+      "end": 25.82
+    },
+    {
+      "text": "прицел.",
+      "type": "word",
+      "start": 25.86,
+      "end": 26.22
+    },
+    {
+      "text": "Поворот.",
+      "type": "word",
+      "start": 26.34,
+      "end": 26.66
+    },
+    {
+      "text": "В",
+      "type": "word",
+      "start": 26.82,
+      "end": 26.84
+    },
+    {
+      "text": "Японии",
+      "type": "word",
+      "start": 26.92,
+      "end": 27.24
+    },
+    {
+      "text": "фермеры",
+      "type": "word",
+      "start": 27.3,
+      "end": 27.6
+    },
+    {
+      "text": "раскрасили",
+      "type": "word",
+      "start": 27.64,
+      "end": 28.14
+    },
+    {
+      "text": "коров",
+      "type": "word",
+      "start": 28.16,
+      "end": 28.38
+    },
+    {
+      "text": "под",
+      "type": "word",
+      "start": 28.42,
+      "end": 28.54
+    },
+    {
+      "text": "зебру,",
+      "type": "word",
+      "start": 28.58,
+      "end": 28.82
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 29.1,
+      "end": 29.14
+    },
+    {
+      "text": "кусать",
+      "type": "word",
+      "start": 29.18,
+      "end": 29.46
+    },
+    {
+      "text": "их",
+      "type": "word",
+      "start": 29.5,
+      "end": 29.56
+    },
+    {
+      "text": "стали",
+      "type": "word",
+      "start": 29.6,
+      "end": 29.82
+    },
+    {
+      "text": "вдвое",
+      "type": "word",
+      "start": 29.86,
+      "end": 30.18
+    },
+    {
+      "text": "реже.",
+      "type": "word",
+      "start": 30.22,
+      "end": 30.48
+    },
+    {
+      "text": "Ты",
+      "type": "word",
+      "start": 30.74,
+      "end": 30.78
+    },
+    {
+      "text": "бы",
+      "type": "word",
+      "start": 30.8,
+      "end": 30.86
+    },
+    {
+      "text": "надел",
+      "type": "word",
+      "start": 30.88,
+      "end": 31.1
+    },
+    {
+      "text": "полосатую",
+      "type": "word",
+      "start": 31.12,
+      "end": 31.48
+    },
+    {
+      "text": "футболку",
+      "type": "word",
+      "start": 31.5,
+      "end": 31.82
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 31.86,
+      "end": 31.92
+    },
+    {
+      "text": "дачу?",
+      "type": "word",
+      "start": 31.94,
+      "end": 32.2
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 32.38,
+      "end": 32.54
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 32.58,
+      "end": 32.6
+    },
+    {
+      "text": "комментариях.",
+      "type": "word",
+      "start": 32.64,
+      "end": 33.12
+    }
+  ]
+}
