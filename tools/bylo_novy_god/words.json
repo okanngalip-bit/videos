@@ -1,0 +1,658 @@
+{
+  "words": [
+    {
+      "text": "А",
+      "type": "word",
+      "start": 0,
+      "end": 0.081
+    },
+    {
+      "text": "вы",
+      "type": "word",
+      "start": 0.139,
+      "end": 0.186
+    },
+    {
+      "text": "знали,",
+      "type": "word",
+      "start": 0.209,
+      "end": 0.43
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 0.453,
+      "end": 0.557
+    },
+    {
+      "text": "при",
+      "type": "word",
+      "start": 0.604,
+      "end": 0.708
+    },
+    {
+      "text": "Петре",
+      "type": "word",
+      "start": 0.731,
+      "end": 0.929
+    },
+    {
+      "text": "Первом",
+      "type": "word",
+      "start": 0.964,
+      "end": 1.219
+    },
+    {
+      "text": "Новый",
+      "type": "word",
+      "start": 1.277,
+      "end": 1.486
+    },
+    {
+      "text": "год",
+      "type": "word",
+      "start": 1.533,
+      "end": 1.695
+    },
+    {
+      "text": "встречали...",
+      "type": "word",
+      "start": 1.73,
+      "end": 2.392
+    },
+    {
+      "text": "первого",
+      "type": "word",
+      "start": 2.67,
+      "end": 3.03
+    },
+    {
+      "text": "сентября?",
+      "type": "word",
+      "start": 3.053,
+      "end": 3.529
+    },
+    {
+      "text": "Нет?",
+      "type": "word",
+      "start": 3.564,
+      "end": 3.913
+    },
+    {
+      "text": "Тогда",
+      "type": "word",
+      "start": 3.982,
+      "end": 4.191
+    },
+    {
+      "text": "слушайте.",
+      "type": "word",
+      "start": 4.226,
+      "end": 4.69
+    },
+    {
+      "text": "Конец",
+      "type": "word",
+      "start": 4.899,
+      "end": 5.236
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 5.317,
+      "end": 5.654
+    },
+    {
+      "text": "шестьсот",
+      "type": "word",
+      "start": 5.677,
+      "end": 6.107
+    },
+    {
+      "text": "девяносто",
+      "type": "word",
+      "start": 6.177,
+      "end": 6.56
+    },
+    {
+      "text": "девятого",
+      "type": "word",
+      "start": 6.606,
+      "end": 6.931
+    },
+    {
+      "text": "года.",
+      "type": "word",
+      "start": 6.966,
+      "end": 7.303
+    },
+    {
+      "text": "На",
+      "type": "word",
+      "start": 7.361,
+      "end": 7.454
+    },
+    {
+      "text": "Руси",
+      "type": "word",
+      "start": 7.477,
+      "end": 7.744
+    },
+    {
+      "text": "идёт",
+      "type": "word",
+      "start": 7.802,
+      "end": 8.034
+    },
+    {
+      "text": "семь",
+      "type": "word",
+      "start": 8.081,
+      "end": 8.313
+    },
+    {
+      "text": "тысяч",
+      "type": "word",
+      "start": 8.336,
+      "end": 8.591
+    },
+    {
+      "text": "двести",
+      "type": "word",
+      "start": 8.661,
+      "end": 8.998
+    },
+    {
+      "text": "восьмой",
+      "type": "word",
+      "start": 9.033,
+      "end": 9.334
+    },
+    {
+      "text": "год:",
+      "type": "word",
+      "start": 9.381,
+      "end": 9.648
+    },
+    {
+      "text": "считают",
+      "type": "word",
+      "start": 9.729,
+      "end": 10.077
+    },
+    {
+      "text": "от",
+      "type": "word",
+      "start": 10.124,
+      "end": 10.17
+    },
+    {
+      "text": "сотворения",
+      "type": "word",
+      "start": 10.205,
+      "end": 10.6
+    },
+    {
+      "text": "мира.",
+      "type": "word",
+      "start": 10.646,
+      "end": 10.971
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 11.146,
+      "end": 11.204
+    },
+    {
+      "text": "Пётр",
+      "type": "word",
+      "start": 11.25,
+      "end": 11.471
+    },
+    {
+      "text": "недавно",
+      "type": "word",
+      "start": 11.529,
+      "end": 11.842
+    },
+    {
+      "text": "вернулся",
+      "type": "word",
+      "start": 11.865,
+      "end": 12.225
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 12.272,
+      "end": 12.341
+    },
+    {
+      "text": "Европы,",
+      "type": "word",
+      "start": 12.399,
+      "end": 12.713
+    },
+    {
+      "text": "где",
+      "type": "word",
+      "start": 12.736,
+      "end": 12.887
+    },
+    {
+      "text": "год",
+      "type": "word",
+      "start": 12.933,
+      "end": 13.084
+    },
+    {
+      "text": "начинается",
+      "type": "word",
+      "start": 13.131,
+      "end": 13.514
+    },
+    {
+      "text": "первого",
+      "type": "word",
+      "start": 13.56,
+      "end": 13.909
+    },
+    {
+      "text": "января.",
+      "type": "word",
+      "start": 13.932,
+      "end": 14.385
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 14.419,
+      "end": 14.454
+    },
+    {
+      "text": "царь",
+      "type": "word",
+      "start": 14.536,
+      "end": 14.733
+    },
+    {
+      "text": "издаёт",
+      "type": "word",
+      "start": 14.756,
+      "end": 15.081
+    },
+    {
+      "text": "указ:",
+      "type": "word",
+      "start": 15.116,
+      "end": 15.406
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 15.488,
+      "end": 15.511
+    },
+    {
+      "text": "первого",
+      "type": "word",
+      "start": 15.592,
+      "end": 15.94
+    },
+    {
+      "text": "января",
+      "type": "word",
+      "start": 15.964,
+      "end": 16.335
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 16.416,
+      "end": 16.498
+    },
+    {
+      "text": "новый,",
+      "type": "word",
+      "start": 16.614,
+      "end": 17.09
+    },
+    {
+      "text": "тысяча",
+      "type": "word",
+      "start": 17.206,
+      "end": 17.601
+    },
+    {
+      "text": "семисотый",
+      "type": "word",
+      "start": 17.624,
+      "end": 18.123
+    },
+    {
+      "text": "год!",
+      "type": "word",
+      "start": 18.181,
+      "end": 18.483
+    },
+    {
+      "text": "Ворота",
+      "type": "word",
+      "start": 18.518,
+      "end": 18.843
+    },
+    {
+      "text": "украсить",
+      "type": "word",
+      "start": 18.878,
+      "end": 19.214
+    },
+    {
+      "text": "ветками",
+      "type": "word",
+      "start": 19.249,
+      "end": 19.574
+    },
+    {
+      "text": "ели,",
+      "type": "word",
+      "start": 19.656,
+      "end": 19.934
+    },
+    {
+      "text": "сосны",
+      "type": "word",
+      "start": 19.992,
+      "end": 20.387
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 20.445,
+      "end": 20.48
+    },
+    {
+      "text": "можжевельника.",
+      "type": "word",
+      "start": 20.526,
+      "end": 21.13
+    },
+    {
+      "text": "Палить",
+      "type": "word",
+      "start": 21.165,
+      "end": 21.432
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 21.467,
+      "end": 21.513
+    },
+    {
+      "text": "пушек,",
+      "type": "word",
+      "start": 21.571,
+      "end": 21.873
+    },
+    {
+      "text": "пускать",
+      "type": "word",
+      "start": 21.896,
+      "end": 22.21
+    },
+    {
+      "text": "ракеты",
+      "type": "word",
+      "start": 22.245,
+      "end": 22.616
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 22.686,
+      "end": 22.732
+    },
+    {
+      "text": "жечь",
+      "type": "word",
+      "start": 22.848,
+      "end": 23.115
+    },
+    {
+      "text": "огни",
+      "type": "word",
+      "start": 23.15,
+      "end": 23.429
+    },
+    {
+      "text": "целую",
+      "type": "word",
+      "start": 23.522,
+      "end": 23.835
+    },
+    {
+      "text": "неделю.",
+      "type": "word",
+      "start": 23.893,
+      "end": 24.369
+    },
+    {
+      "text": "Бояре",
+      "type": "word",
+      "start": 24.427,
+      "end": 24.764
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 24.799,
+      "end": 24.822
+    },
+    {
+      "text": "шоке:",
+      "type": "word",
+      "start": 24.869,
+      "end": 25.205
+    },
+    {
+      "text": "праздник",
+      "type": "word",
+      "start": 25.252,
+      "end": 25.612
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 25.658,
+      "end": 25.716
+    },
+    {
+      "text": "зимой?!",
+      "type": "word",
+      "start": 25.832,
+      "end": 26.238
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 26.297,
+      "end": 26.355
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 26.401,
+      "end": 26.424
+    },
+    {
+      "text": "новогоднюю",
+      "type": "word",
+      "start": 26.471,
+      "end": 26.912
+    },
+    {
+      "text": "ночь",
+      "type": "word",
+      "start": 26.958,
+      "end": 27.156
+    },
+    {
+      "text": "над",
+      "type": "word",
+      "start": 27.202,
+      "end": 27.295
+    },
+    {
+      "text": "Красной",
+      "type": "word",
+      "start": 27.33,
+      "end": 27.597
+    },
+    {
+      "text": "площадью",
+      "type": "word",
+      "start": 27.632,
+      "end": 28.038
+    },
+    {
+      "text": "взлетает",
+      "type": "word",
+      "start": 28.084,
+      "end": 28.468
+    },
+    {
+      "text": "первая",
+      "type": "word",
+      "start": 28.514,
+      "end": 28.781
+    },
+    {
+      "text": "ракета.",
+      "type": "word",
+      "start": 28.828,
+      "end": 29.327
+    },
+    {
+      "text": "И",
+      "type": "word",
+      "start": 29.571,
+      "end": 29.617
+    },
+    {
+      "text": "знаете,",
+      "type": "word",
+      "start": 29.663,
+      "end": 29.919
+    },
+    {
+      "text": "кто",
+      "type": "word",
+      "start": 29.942,
+      "end": 30.058
+    },
+    {
+      "text": "её",
+      "type": "word",
+      "start": 30.105,
+      "end": 30.174
+    },
+    {
+      "text": "запустил?",
+      "type": "word",
+      "start": 30.209,
+      "end": 30.755
+    },
+    {
+      "text": "Сам",
+      "type": "word",
+      "start": 30.871,
+      "end": 31.068
+    },
+    {
+      "text": "царь!",
+      "type": "word",
+      "start": 31.15,
+      "end": 31.44
+    },
+    {
+      "text": "Так",
+      "type": "word",
+      "start": 31.509,
+      "end": 31.649
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 31.684,
+      "end": 31.776
+    },
+    {
+      "text": "завтрашний",
+      "type": "word",
+      "start": 31.823,
+      "end": 32.194
+    },
+    {
+      "text": "салют",
+      "type": "word",
+      "start": 32.229,
+      "end": 32.485
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 32.531,
+      "end": 32.601
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 32.717,
+      "end": 32.821
+    },
+    {
+      "text": "привет",
+      "type": "word",
+      "start": 32.856,
+      "end": 33.123
+    },
+    {
+      "text": "от",
+      "type": "word",
+      "start": 33.17,
+      "end": 33.216
+    },
+    {
+      "text": "Петра.",
+      "type": "word",
+      "start": 33.274,
+      "end": 33.669
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 33.704,
+      "end": 33.866
+    },
+    {
+      "text": "такое",
+      "type": "word",
+      "start": 33.889,
+      "end": 34.11
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 34.145,
+      "end": 34.307
+    },
+    {
+      "text": "дело.",
+      "type": "word",
+      "start": 34.342,
+      "end": 34.83
+    }
+  ]
+}
