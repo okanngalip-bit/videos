@@ -1,0 +1,586 @@
+{
+  "words": [
+    {
+      "text": "Кружка",
+      "type": "word",
+      "start": 0,
+      "end": 0.395
+    },
+    {
+      "text": "кипятка",
+      "type": "word",
+      "start": 0.441,
+      "end": 0.836
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 0.871,
+      "end": 0.917
+    },
+    {
+      "text": "морозе",
+      "type": "word",
+      "start": 0.964,
+      "end": 1.254
+    },
+    {
+      "text": "за",
+      "type": "word",
+      "start": 1.312,
+      "end": 1.382
+    },
+    {
+      "text": "секунду",
+      "type": "word",
+      "start": 1.416,
+      "end": 1.776
+    },
+    {
+      "text": "превращается",
+      "type": "word",
+      "start": 1.811,
+      "end": 2.403
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 2.438,
+      "end": 2.473
+    },
+    {
+      "text": "облако",
+      "type": "word",
+      "start": 2.531,
+      "end": 2.81
+    },
+    {
+      "text": "снега.",
+      "type": "word",
+      "start": 2.844,
+      "end": 3.309
+    },
+    {
+      "text": "Как",
+      "type": "word",
+      "start": 3.553,
+      "end": 3.738
+    },
+    {
+      "text": "так?",
+      "type": "word",
+      "start": 3.808,
+      "end": 4.122
+    },
+    {
+      "text": "Ниже",
+      "type": "word",
+      "start": 4.331,
+      "end": 4.586
+    },
+    {
+      "text": "минус",
+      "type": "word",
+      "start": 4.621,
+      "end": 4.841
+    },
+    {
+      "text": "тридцати",
+      "type": "word",
+      "start": 4.876,
+      "end": 5.224
+    },
+    {
+      "text": "воздух",
+      "type": "word",
+      "start": 5.271,
+      "end": 5.561
+    },
+    {
+      "text": "почти",
+      "type": "word",
+      "start": 5.608,
+      "end": 5.851
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 5.909,
+      "end": 5.968
+    },
+    {
+      "text": "держит",
+      "type": "word",
+      "start": 6.014,
+      "end": 6.281
+    },
+    {
+      "text": "пар.",
+      "type": "word",
+      "start": 6.351,
+      "end": 6.653
+    },
+    {
+      "text": "Кипяток",
+      "type": "word",
+      "start": 6.827,
+      "end": 7.198
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 7.245,
+      "end": 7.268
+    },
+    {
+      "text": "полёте",
+      "type": "word",
+      "start": 7.326,
+      "end": 7.639
+    },
+    {
+      "text": "рвётся",
+      "type": "word",
+      "start": 7.674,
+      "end": 8.011
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 8.057,
+      "end": 8.104
+    },
+    {
+      "text": "миллионы",
+      "type": "word",
+      "start": 8.15,
+      "end": 8.557
+    },
+    {
+      "text": "крошечных",
+      "type": "word",
+      "start": 8.603,
+      "end": 9.079
+    },
+    {
+      "text": "капель.",
+      "type": "word",
+      "start": 9.149,
+      "end": 9.567
+    },
+    {
+      "text": "Горячие",
+      "type": "word",
+      "start": 9.741,
+      "end": 10.136
+    },
+    {
+      "text": "капли",
+      "type": "word",
+      "start": 10.194,
+      "end": 10.449
+    },
+    {
+      "text": "мгновенно",
+      "type": "word",
+      "start": 10.484,
+      "end": 10.913
+    },
+    {
+      "text": "испаряются,",
+      "type": "word",
+      "start": 10.937,
+      "end": 11.54
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 11.575,
+      "end": 11.622
+    },
+    {
+      "text": "лишний",
+      "type": "word",
+      "start": 11.68,
+      "end": 11.935
+    },
+    {
+      "text": "пар",
+      "type": "word",
+      "start": 11.981,
+      "end": 12.202
+    },
+    {
+      "text": "тут",
+      "type": "word",
+      "start": 12.376,
+      "end": 12.574
+    },
+    {
+      "text": "же",
+      "type": "word",
+      "start": 12.632,
+      "end": 12.69
+    },
+    {
+      "text": "замерзает",
+      "type": "word",
+      "start": 12.748,
+      "end": 13.247
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 13.294,
+      "end": 13.352
+    },
+    {
+      "text": "пылинках.",
+      "type": "word",
+      "start": 13.398,
+      "end": 13.955
+    },
+    {
+      "text": "Получаются",
+      "type": "word",
+      "start": 14.13,
+      "end": 14.675
+    },
+    {
+      "text": "ледяные",
+      "type": "word",
+      "start": 14.71,
+      "end": 15.024
+    },
+    {
+      "text": "кристаллы,",
+      "type": "word",
+      "start": 15.07,
+      "end": 15.546
+    },
+    {
+      "text": "как",
+      "type": "word",
+      "start": 15.569,
+      "end": 15.697
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 15.755,
+      "end": 15.778
+    },
+    {
+      "text": "снежинке.",
+      "type": "word",
+      "start": 15.813,
+      "end": 16.486
+    },
+    {
+      "text": "Вот",
+      "type": "word",
+      "start": 16.637,
+      "end": 16.893
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 16.962,
+      "end": 16.986
+    },
+    {
+      "text": "облако!",
+      "type": "word",
+      "start": 17.102,
+      "end": 17.694
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 17.903,
+      "end": 17.972
+    },
+    {
+      "text": "теперь",
+      "type": "word",
+      "start": 18.031,
+      "end": 18.286
+    },
+    {
+      "text": "поворот:",
+      "type": "word",
+      "start": 18.309,
+      "end": 18.878
+    },
+    {
+      "text": "холодная",
+      "type": "word",
+      "start": 19.029,
+      "end": 19.4
+    },
+    {
+      "text": "вода",
+      "type": "word",
+      "start": 19.424,
+      "end": 19.609
+    },
+    {
+      "text": "так",
+      "type": "word",
+      "start": 19.656,
+      "end": 19.772
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 19.83,
+      "end": 19.888
+    },
+    {
+      "text": "сможет.",
+      "type": "word",
+      "start": 19.923,
+      "end": 20.376
+    },
+    {
+      "text": "Она",
+      "type": "word",
+      "start": 20.503,
+      "end": 20.712
+    },
+    {
+      "text": "испаряется",
+      "type": "word",
+      "start": 20.759,
+      "end": 21.293
+    },
+    {
+      "text": "слишком",
+      "type": "word",
+      "start": 21.316,
+      "end": 21.664
+    },
+    {
+      "text": "медленно",
+      "type": "word",
+      "start": 21.722,
+      "end": 22.198
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 22.407,
+      "end": 22.477
+    },
+    {
+      "text": "просто",
+      "type": "word",
+      "start": 22.547,
+      "end": 22.825
+    },
+    {
+      "text": "шлёпнется",
+      "type": "word",
+      "start": 22.895,
+      "end": 23.51
+    },
+    {
+      "text": "вниз",
+      "type": "word",
+      "start": 23.557,
+      "end": 23.812
+    },
+    {
+      "text": "каплями.",
+      "type": "word",
+      "start": 23.894,
+      "end": 24.451
+    },
+    {
+      "text": "Снег",
+      "type": "word",
+      "start": 24.625,
+      "end": 24.95
+    },
+    {
+      "text": "получается",
+      "type": "word",
+      "start": 25.008,
+      "end": 25.577
+    },
+    {
+      "text": "именно",
+      "type": "word",
+      "start": 25.693,
+      "end": 26.041
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 26.111,
+      "end": 26.227
+    },
+    {
+      "text": "кипятка!",
+      "type": "word",
+      "start": 26.296,
+      "end": 26.981
+    },
+    {
+      "text": "Только",
+      "type": "word",
+      "start": 27.156,
+      "end": 27.411
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 27.446,
+      "end": 27.504
+    },
+    {
+      "text": "повторяй:",
+      "type": "word",
+      "start": 27.539,
+      "end": 28.096
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 28.27,
+      "end": 28.317
+    },
+    {
+      "text": "одну",
+      "type": "word",
+      "start": 28.375,
+      "end": 28.572
+    },
+    {
+      "text": "зиму",
+      "type": "word",
+      "start": 28.618,
+      "end": 28.804
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 28.851,
+      "end": 28.874
+    },
+    {
+      "text": "сети",
+      "type": "word",
+      "start": 28.932,
+      "end": 29.245
+    },
+    {
+      "text": "насчитали",
+      "type": "word",
+      "start": 29.327,
+      "end": 29.779
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 29.826,
+      "end": 29.884
+    },
+    {
+      "text": "меньше",
+      "type": "word",
+      "start": 29.93,
+      "end": 30.186
+    },
+    {
+      "text": "пятидесяти",
+      "type": "word",
+      "start": 30.232,
+      "end": 30.755
+    },
+    {
+      "text": "обожжённых.",
+      "type": "word",
+      "start": 30.801,
+      "end": 31.498
+    },
+    {
+      "text": "Ветер",
+      "type": "word",
+      "start": 31.649,
+      "end": 31.962
+    },
+    {
+      "text": "швыряет",
+      "type": "word",
+      "start": 32.02,
+      "end": 32.357
+    },
+    {
+      "text": "кипяток",
+      "type": "word",
+      "start": 32.403,
+      "end": 32.74
+    },
+    {
+      "text": "обратно.",
+      "type": "word",
+      "start": 32.798,
+      "end": 33.274
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 33.448,
+      "end": 33.506
+    },
+    {
+      "text": "ты",
+      "type": "word",
+      "start": 33.553,
+      "end": 33.622
+    },
+    {
+      "text": "знал,",
+      "type": "word",
+      "start": 33.657,
+      "end": 33.831
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 33.855,
+      "end": 33.959
+    },
+    {
+      "text": "так",
+      "type": "word",
+      "start": 33.994,
+      "end": 34.098
+    },
+    {
+      "text": "бывает?",
+      "type": "word",
+      "start": 34.156,
+      "end": 34.493
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 34.516,
+      "end": 34.702
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 34.725,
+      "end": 34.749
+    },
+    {
+      "text": "комментариях!",
+      "type": "word",
+      "start": 34.795,
+      "end": 35.666
+    }
+  ]
+}
