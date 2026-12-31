@@ -1,0 +1,544 @@
+{
+  "words": [
+    {
+      "text": "Новогодняя",
+      "type": "word",
+      "start": 0,
+      "end": 0.522
+    },
+    {
+      "text": "ночь:",
+      "type": "word",
+      "start": 0.58,
+      "end": 0.917
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 1.045,
+      "end": 1.091
+    },
+    {
+      "text": "небе",
+      "type": "word",
+      "start": 1.173,
+      "end": 1.474
+    },
+    {
+      "text": "красный,",
+      "type": "word",
+      "start": 1.567,
+      "end": 2.009
+    },
+    {
+      "text": "зелёный,",
+      "type": "word",
+      "start": 2.055,
+      "end": 2.496
+    },
+    {
+      "text": "золотой",
+      "type": "word",
+      "start": 2.566,
+      "end": 2.902
+    },
+    {
+      "text": "салют.",
+      "type": "word",
+      "start": 2.937,
+      "end": 3.309
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 3.425,
+      "end": 3.471
+    },
+    {
+      "text": "вот",
+      "type": "word",
+      "start": 3.518,
+      "end": 3.622
+    },
+    {
+      "text": "яркий",
+      "type": "word",
+      "start": 3.704,
+      "end": 3.982
+    },
+    {
+      "text": "синий",
+      "type": "word",
+      "start": 4.029,
+      "end": 4.307
+    },
+    {
+      "text": "почти",
+      "type": "word",
+      "start": 4.365,
+      "end": 4.632
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 4.69,
+      "end": 4.737
+    },
+    {
+      "text": "встретишь.",
+      "type": "word",
+      "start": 4.76,
+      "end": 5.283
+    },
+    {
+      "text": "Почему?",
+      "type": "word",
+      "start": 5.329,
+      "end": 5.782
+    },
+    {
+      "text": "Цвет",
+      "type": "word",
+      "start": 5.956,
+      "end": 6.211
+    },
+    {
+      "text": "салюту",
+      "type": "word",
+      "start": 6.258,
+      "end": 6.536
+    },
+    {
+      "text": "дают",
+      "type": "word",
+      "start": 6.571,
+      "end": 6.769
+    },
+    {
+      "text": "металлы.",
+      "type": "word",
+      "start": 6.815,
+      "end": 7.291
+    },
+    {
+      "text": "Стронций",
+      "type": "word",
+      "start": 7.349,
+      "end": 7.709
+    },
+    {
+      "text": "горит",
+      "type": "word",
+      "start": 7.755,
+      "end": 7.953
+    },
+    {
+      "text": "красным,",
+      "type": "word",
+      "start": 7.988,
+      "end": 8.382
+    },
+    {
+      "text": "барий",
+      "type": "word",
+      "start": 8.429,
+      "end": 8.696
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 8.719,
+      "end": 8.789
+    },
+    {
+      "text": "зелёным,",
+      "type": "word",
+      "start": 8.835,
+      "end": 9.253
+    },
+    {
+      "text": "натрий",
+      "type": "word",
+      "start": 9.288,
+      "end": 9.625
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 9.659,
+      "end": 9.706
+    },
+    {
+      "text": "жёлтым.",
+      "type": "word",
+      "start": 9.787,
+      "end": 10.205
+    },
+    {
+      "text": "Жар",
+      "type": "word",
+      "start": 10.356,
+      "end": 10.623
+    },
+    {
+      "text": "раскачивает",
+      "type": "word",
+      "start": 10.739,
+      "end": 11.297
+    },
+    {
+      "text": "электроны",
+      "type": "word",
+      "start": 11.32,
+      "end": 11.691
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 11.714,
+      "end": 11.738
+    },
+    {
+      "text": "металле.",
+      "type": "word",
+      "start": 11.784,
+      "end": 12.191
+    },
+    {
+      "text": "Успокаиваясь,",
+      "type": "word",
+      "start": 12.307,
+      "end": 13.143
+    },
+    {
+      "text": "они",
+      "type": "word",
+      "start": 13.178,
+      "end": 13.387
+    },
+    {
+      "text": "отдают",
+      "type": "word",
+      "start": 13.433,
+      "end": 13.712
+    },
+    {
+      "text": "лишнюю",
+      "type": "word",
+      "start": 13.747,
+      "end": 13.99
+    },
+    {
+      "text": "энергию",
+      "type": "word",
+      "start": 14.014,
+      "end": 14.339
+    },
+    {
+      "text": "светом,",
+      "type": "word",
+      "start": 14.397,
+      "end": 14.85
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 14.908,
+      "end": 14.954
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 15.012,
+      "end": 15.047
+    },
+    {
+      "text": "каждого",
+      "type": "word",
+      "start": 15.093,
+      "end": 15.395
+    },
+    {
+      "text": "металла",
+      "type": "word",
+      "start": 15.442,
+      "end": 15.802
+    },
+    {
+      "text": "свой",
+      "type": "word",
+      "start": 15.836,
+      "end": 16.011
+    },
+    {
+      "text": "цвет.",
+      "type": "word",
+      "start": 16.069,
+      "end": 16.452
+    },
+    {
+      "text": "Синий",
+      "type": "word",
+      "start": 16.521,
+      "end": 16.835
+    },
+    {
+      "text": "даёт",
+      "type": "word",
+      "start": 16.881,
+      "end": 17.09
+    },
+    {
+      "text": "медь.",
+      "type": "word",
+      "start": 17.16,
+      "end": 17.404
+    },
+    {
+      "text": "Но",
+      "type": "word",
+      "start": 17.497,
+      "end": 17.659
+    },
+    {
+      "text": "она",
+      "type": "word",
+      "start": 17.706,
+      "end": 17.868
+    },
+    {
+      "text": "капризная:",
+      "type": "word",
+      "start": 17.926,
+      "end": 18.472
+    },
+    {
+      "text": "перегреешь",
+      "type": "word",
+      "start": 18.495,
+      "end": 19.122
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 19.203,
+      "end": 19.285
+    },
+    {
+      "text": "синий",
+      "type": "word",
+      "start": 19.401,
+      "end": 19.702
+    },
+    {
+      "text": "распадается,",
+      "type": "word",
+      "start": 19.772,
+      "end": 20.48
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 20.527,
+      "end": 20.573
+    },
+    {
+      "text": "вспышка",
+      "type": "word",
+      "start": 20.62,
+      "end": 20.98
+    },
+    {
+      "text": "белеет.",
+      "type": "word",
+      "start": 21.026,
+      "end": 21.479
+    },
+    {
+      "text": "Недогреешь",
+      "type": "word",
+      "start": 21.548,
+      "end": 22.175
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 22.222,
+      "end": 22.303
+    },
+    {
+      "text": "синий",
+      "type": "word",
+      "start": 22.373,
+      "end": 22.698
+    },
+    {
+      "text": "тусклый.",
+      "type": "word",
+      "start": 22.756,
+      "end": 23.244
+    },
+    {
+      "text": "Мастера",
+      "type": "word",
+      "start": 23.302,
+      "end": 23.696
+    },
+    {
+      "text": "ловят",
+      "type": "word",
+      "start": 23.778,
+      "end": 24.045
+    },
+    {
+      "text": "узкое",
+      "type": "word",
+      "start": 24.161,
+      "end": 24.497
+    },
+    {
+      "text": "окно",
+      "type": "word",
+      "start": 24.555,
+      "end": 24.822
+    },
+    {
+      "text": "жара.",
+      "type": "word",
+      "start": 24.881,
+      "end": 25.275
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 25.403,
+      "end": 25.461
+    },
+    {
+      "text": "ещё",
+      "type": "word",
+      "start": 25.519,
+      "end": 25.682
+    },
+    {
+      "text": "синий",
+      "type": "word",
+      "start": 25.751,
+      "end": 26.018
+    },
+    {
+      "text": "теряется",
+      "type": "word",
+      "start": 26.053,
+      "end": 26.436
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 26.471,
+      "end": 26.529
+    },
+    {
+      "text": "фоне",
+      "type": "word",
+      "start": 26.576,
+      "end": 26.761
+    },
+    {
+      "text": "ночного",
+      "type": "word",
+      "start": 26.808,
+      "end": 27.168
+    },
+    {
+      "text": "неба.",
+      "type": "word",
+      "start": 27.203,
+      "end": 27.539
+    },
+    {
+      "text": "Так",
+      "type": "word",
+      "start": 27.713,
+      "end": 27.864
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 27.899,
+      "end": 27.992
+    },
+    {
+      "text": "яркий",
+      "type": "word",
+      "start": 28.062,
+      "end": 28.305
+    },
+    {
+      "text": "синий",
+      "type": "word",
+      "start": 28.34,
+      "end": 28.538
+    },
+    {
+      "text": "салют",
+      "type": "word",
+      "start": 28.573,
+      "end": 28.84
+    },
+    {
+      "text": "—",
+      "type": "word",
+      "start": 28.874,
+      "end": 28.932
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 29.002,
+      "end": 29.13
+    },
+    {
+      "text": "высший",
+      "type": "word",
+      "start": 29.165,
+      "end": 29.408
+    },
+    {
+      "text": "пилотаж.",
+      "type": "word",
+      "start": 29.443,
+      "end": 29.873
+    },
+    {
+      "text": "Видел",
+      "type": "word",
+      "start": 29.896,
+      "end": 30.128
+    },
+    {
+      "text": "такой?",
+      "type": "word",
+      "start": 30.163,
+      "end": 30.453
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 30.477,
+      "end": 30.662
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 30.686,
+      "end": 30.709
+    },
+    {
+      "text": "комментариях!",
+      "type": "word",
+      "start": 30.755,
+      "end": 31.44
+    }
+  ]
+}
