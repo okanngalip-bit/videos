@@ -1,0 +1,724 @@
+{
+  "words": [
+    {
+      "text": "Почему",
+      "type": "word",
+      "start": 0.1,
+      "end": 0.36
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 0.38,
+      "end": 0.42
+    },
+    {
+      "text": "снежинки",
+      "type": "word",
+      "start": 0.48,
+      "end": 0.84
+    },
+    {
+      "text": "всегда",
+      "type": "word",
+      "start": 0.86,
+      "end": 1.12
+    },
+    {
+      "text": "шесть",
+      "type": "word",
+      "start": 1.16,
+      "end": 1.38
+    },
+    {
+      "text": "лучей?",
+      "type": "word",
+      "start": 1.42,
+      "end": 1.76
+    },
+    {
+      "text": "Не",
+      "type": "word",
+      "start": 1.96,
+      "end": 2.02
+    },
+    {
+      "text": "пять",
+      "type": "word",
+      "start": 2.1,
+      "end": 2.34
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 2.38,
+      "end": 2.42
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 2.46,
+      "end": 2.52
+    },
+    {
+      "text": "восемь.",
+      "type": "word",
+      "start": 2.56,
+      "end": 2.86
+    },
+    {
+      "text": "Ровно",
+      "type": "word",
+      "start": 3.16,
+      "end": 3.44
+    },
+    {
+      "text": "шесть.",
+      "type": "word",
+      "start": 3.5,
+      "end": 3.78
+    },
+    {
+      "text": "В",
+      "type": "word",
+      "start": 4.16,
+      "end": 4.2
+    },
+    {
+      "text": "1611",
+      "type": "word",
+      "start": 4.22,
+      "end": 5.58
+    },
+    {
+      "text": "году",
+      "type": "word",
+      "start": 5.6,
+      "end": 5.86
+    },
+    {
+      "text": "Иоганн",
+      "type": "word",
+      "start": 6.16,
+      "end": 6.52
+    },
+    {
+      "text": "Кеплер",
+      "type": "word",
+      "start": 6.62,
+      "end": 6.96
+    },
+    {
+      "text": "шел",
+      "type": "word",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 7.42,
+      "end": 7.62
+    },
+    {
+      "text": "мост",
+      "type": "word",
+      "start": 7.66,
+      "end": 7.84
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 7.88,
+      "end": 7.92
+    },
+    {
+      "text": "Праге,",
+      "type": "word",
+      "start": 7.96,
+      "end": 8.26
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 8.52,
+      "end": 8.56
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 8.6,
+      "end": 8.66
+    },
+    {
+      "text": "пальто",
+      "type": "word",
+      "start": 8.68,
+      "end": 8.9
+    },
+    {
+      "text": "ему",
+      "type": "word",
+      "start": 8.96,
+      "end": 9.08
+    },
+    {
+      "text": "упала",
+      "type": "word",
+      "start": 9.12,
+      "end": 9.38
+    },
+    {
+      "text": "снежинка.",
+      "type": "word",
+      "start": 9.42,
+      "end": 9.88
+    },
+    {
+      "text": "Он",
+      "type": "word",
+      "start": 10.22,
+      "end": 10.32
+    },
+    {
+      "text": "написал",
+      "type": "word",
+      "start": 10.34,
+      "end": 10.66
+    },
+    {
+      "text": "о",
+      "type": "word",
+      "start": 10.7,
+      "end": 10.74
+    },
+    {
+      "text": "ней",
+      "type": "word",
+      "start": 10.78,
+      "end": 10.9
+    },
+    {
+      "text": "целую",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.22
+    },
+    {
+      "text": "книжку",
+      "type": "word",
+      "start": 11.28,
+      "end": 11.64
+    },
+    {
+      "text": "\"Новогодний",
+      "type": "word",
+      "start": 11.92,
+      "end": 12.42
+    },
+    {
+      "text": "подарок",
+      "type": "word",
+      "start": 12.5,
+      "end": 12.84
+    },
+    {
+      "text": "другу\".",
+      "type": "word",
+      "start": 12.92,
+      "end": 13.18
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 13.54,
+      "end": 13.58
+    },
+    {
+      "text": "вот",
+      "type": "word",
+      "start": 13.62,
+      "end": 13.74
+    },
+    {
+      "text": "разгадать,",
+      "type": "word",
+      "start": 13.78,
+      "end": 14.14
+    },
+    {
+      "text": "почему",
+      "type": "word",
+      "start": 14.22,
+      "end": 14.52
+    },
+    {
+      "text": "лучей",
+      "type": "word",
+      "start": 14.56,
+      "end": 14.84
+    },
+    {
+      "text": "шесть,",
+      "type": "word",
+      "start": 14.9,
+      "end": 15.16
+    },
+    {
+      "text": "так",
+      "type": "word",
+      "start": 15.34,
+      "end": 15.48
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 15.52,
+      "end": 15.54
+    },
+    {
+      "text": "не",
+      "type": "word",
+      "start": 15.58,
+      "end": 15.66
+    },
+    {
+      "text": "смог.",
+      "type": "word",
+      "start": 15.72,
+      "end": 15.96
+    },
+    {
+      "text": "Ответ",
+      "type": "word",
+      "start": 16.18,
+      "end": 16.46
+    },
+    {
+      "text": "нашли",
+      "type": "word",
+      "start": 16.52,
+      "end": 16.74
+    },
+    {
+      "text": "через",
+      "type": "word",
+      "start": 16.8,
+      "end": 17
+    },
+    {
+      "text": "триста",
+      "type": "word",
+      "start": 17.04,
+      "end": 17.32
+    },
+    {
+      "text": "лет.",
+      "type": "word",
+      "start": 17.36,
+      "end": 17.54
+    },
+    {
+      "text": "Молекула",
+      "type": "word",
+      "start": 17.78,
+      "end": 18.14
+    },
+    {
+      "text": "воды",
+      "type": "word",
+      "start": 18.18,
+      "end": 18.42
+    },
+    {
+      "text": "-",
+      "type": "word",
+      "start": 18.68,
+      "end": 18.68
+    },
+    {
+      "text": "шарик",
+      "type": "word",
+      "start": 18.76,
+      "end": 19.1
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 19.28,
+      "end": 19.3
+    },
+    {
+      "text": "двумя",
+      "type": "word",
+      "start": 19.34,
+      "end": 19.6
+    },
+    {
+      "text": "ушками.",
+      "type": "word",
+      "start": 19.66,
+      "end": 19.98
+    },
+    {
+      "text": "На",
+      "type": "word",
+      "start": 20.18,
+      "end": 20.24
+    },
+    {
+      "text": "морозе",
+      "type": "word",
+      "start": 20.28,
+      "end": 20.62
+    },
+    {
+      "text": "молекулы",
+      "type": "word",
+      "start": 20.82,
+      "end": 21.18
+    },
+    {
+      "text": "сцепляются",
+      "type": "word",
+      "start": 21.22,
+      "end": 21.7
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 21.74,
+      "end": 21.76
+    },
+    {
+      "text": "шестиугольные",
+      "type": "word",
+      "start": 21.82,
+      "end": 22.5
+    },
+    {
+      "text": "соты,",
+      "type": "word",
+      "start": 22.6,
+      "end": 22.86
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 23.14,
+      "end": 23.18
+    },
+    {
+      "text": "снежинка",
+      "type": "word",
+      "start": 23.22,
+      "end": 23.62
+    },
+    {
+      "text": "растет",
+      "type": "word",
+      "start": 23.66,
+      "end": 24
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 24.04,
+      "end": 24.12
+    },
+    {
+      "text": "этих",
+      "type": "word",
+      "start": 24.16,
+      "end": 24.32
+    },
+    {
+      "text": "сот.",
+      "type": "word",
+      "start": 24.4,
+      "end": 24.6
+    },
+    {
+      "text": "Отсюда",
+      "type": "word",
+      "start": 24.84,
+      "end": 25.12
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 25.16,
+      "end": 25.22
+    },
+    {
+      "text": "шесть",
+      "type": "word",
+      "start": 25.28,
+      "end": 25.48
+    },
+    {
+      "text": "лучей,",
+      "type": "word",
+      "start": 25.54,
+      "end": 25.86
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 26.12,
+      "end": 26.16
+    },
+    {
+      "text": "одинаковые",
+      "type": "word",
+      "start": 26.2,
+      "end": 26.7
+    },
+    {
+      "text": "они",
+      "type": "word",
+      "start": 26.78,
+      "end": 26.92
+    },
+    {
+      "text": "потому,",
+      "type": "word",
+      "start": 26.96,
+      "end": 27.22
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 27.3,
+      "end": 27.4
+    },
+    {
+      "text": "растут",
+      "type": "word",
+      "start": 27.44,
+      "end": 27.78
+    },
+    {
+      "text": "вместе",
+      "type": "word",
+      "start": 27.84,
+      "end": 28.22
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 28.42,
+      "end": 28.46
+    },
+    {
+      "text": "одном",
+      "type": "word",
+      "start": 28.48,
+      "end": 28.76
+    },
+    {
+      "text": "облаке,",
+      "type": "word",
+      "start": 28.84,
+      "end": 29.14
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 29.36,
+      "end": 29.4
+    },
+    {
+      "text": "одном",
+      "type": "word",
+      "start": 29.44,
+      "end": 29.68
+    },
+    {
+      "text": "холоде.",
+      "type": "word",
+      "start": 29.78,
+      "end": 30.16
+    },
+    {
+      "text": "Японский",
+      "type": "word",
+      "start": 30.46,
+      "end": 30.82
+    },
+    {
+      "text": "ученый",
+      "type": "word",
+      "start": 30.88,
+      "end": 31.18
+    },
+    {
+      "text": "Накая",
+      "type": "word",
+      "start": 31.24,
+      "end": 31.64
+    },
+    {
+      "text": "называл",
+      "type": "word",
+      "start": 31.78,
+      "end": 32.08
+    },
+    {
+      "text": "снежинки",
+      "type": "word",
+      "start": 32.159,
+      "end": 32.56
+    },
+    {
+      "text": "письмами",
+      "type": "word",
+      "start": 32.64,
+      "end": 32.98
+    },
+    {
+      "text": "с",
+      "type": "word",
+      "start": 33.06,
+      "end": 33.08
+    },
+    {
+      "text": "неба.",
+      "type": "word",
+      "start": 33.14,
+      "end": 33.36
+    },
+    {
+      "text": "По",
+      "type": "word",
+      "start": 33.64,
+      "end": 33.7
+    },
+    {
+      "text": "узору",
+      "type": "word",
+      "start": 33.76,
+      "end": 34.04
+    },
+    {
+      "text": "видно",
+      "type": "word",
+      "start": 34.08,
+      "end": 34.34
+    },
+    {
+      "text": "погоду,",
+      "type": "word",
+      "start": 34.36,
+      "end": 34.7
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 34.76,
+      "end": 34.8
+    },
+    {
+      "text": "которой",
+      "type": "word",
+      "start": 34.84,
+      "end": 35.16
+    },
+    {
+      "text": "она",
+      "type": "word",
+      "start": 35.24,
+      "end": 35.38
+    },
+    {
+      "text": "росла.",
+      "type": "word",
+      "start": 35.42,
+      "end": 35.76
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 35.92,
+      "end": 35.96
+    },
+    {
+      "text": "ты",
+      "type": "word",
+      "start": 36,
+      "end": 36.06
+    },
+    {
+      "text": "вырезал",
+      "type": "word",
+      "start": 36.1,
+      "end": 36.38
+    },
+    {
+      "text": "снежинки",
+      "type": "word",
+      "start": 36.44,
+      "end": 36.8
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 36.84,
+      "end": 36.92
+    },
+    {
+      "text": "бумаги?",
+      "type": "word",
+      "start": 36.96,
+      "end": 37.32
+    },
+    {
+      "text": "Сколько",
+      "type": "word",
+      "start": 37.58,
+      "end": 37.82
+    },
+    {
+      "text": "у",
+      "type": "word",
+      "start": 37.86,
+      "end": 37.88
+    },
+    {
+      "text": "них",
+      "type": "word",
+      "start": 37.92,
+      "end": 38.04
+    },
+    {
+      "text": "было",
+      "type": "word",
+      "start": 38.08,
+      "end": 38.26
+    },
+    {
+      "text": "лучей?",
+      "type": "word",
+      "start": 38.3,
+      "end": 38.6
+    },
+    {
+      "text": "Пиши",
+      "type": "word",
+      "start": 38.76,
+      "end": 38.92
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 38.96,
+      "end": 38.98
+    },
+    {
+      "text": "комментариях.",
+      "type": "word",
+      "start": 39.02,
+      "end": 39.6
+    }
+  ]
+}
