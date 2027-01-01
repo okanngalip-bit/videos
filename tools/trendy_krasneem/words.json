@@ -1,0 +1,688 @@
+{
+"words": [
+{
+"text": "Скажи",
+"type": "word",
+"start": 0.0,
+"end": 0.305
+},
+{
+"text": "человеку:",
+"type": "word",
+"start": 0.381,
+"end": 0.952
+},
+{
+"text": "«Ты",
+"type": "word",
+"start": 1.067,
+"end": 1.181
+},
+{
+"text": "покраснел!»",
+"type": "word",
+"start": 1.219,
+"end": 2.031
+},
+{
+"text": "—",
+"type": "word",
+"start": 2.133,
+"end": 2.159
+},
+{
+"text": "и",
+"type": "word",
+"start": 2.184,
+"end": 2.21
+},
+{
+"text": "он",
+"type": "word",
+"start": 2.286,
+"end": 2.438
+},
+{
+"text": "покраснеет",
+"type": "word",
+"start": 2.514,
+"end": 3.048
+},
+{
+"text": "ещё",
+"type": "word",
+"start": 3.124,
+"end": 3.429
+},
+{
+"text": "сильнее.",
+"type": "word",
+"start": 3.505,
+"end": 4.152
+},
+{
+"text": "Почему",
+"type": "word",
+"start": 4.343,
+"end": 4.648
+},
+{
+"text": "мы",
+"type": "word",
+"start": 4.686,
+"end": 4.724
+},
+{
+"text": "вообще",
+"type": "word",
+"start": 4.8,
+"end": 5.105
+},
+{
+"text": "краснеем?",
+"type": "word",
+"start": 5.181,
+"end": 5.867
+},
+{
+"text": "Неловко,",
+"type": "word",
+"start": 6.019,
+"end": 6.781
+},
+{
+"text": "все",
+"type": "word",
+"start": 6.819,
+"end": 7.01
+},
+{
+"text": "смотрят",
+"type": "word",
+"start": 7.2,
+"end": 7.543
+},
+{
+"text": "—",
+"type": "word",
+"start": 7.771,
+"end": 7.81
+},
+{
+"text": "и",
+"type": "word",
+"start": 7.848,
+"end": 7.924
+},
+{
+"text": "мозг",
+"type": "word",
+"start": 8.0,
+"end": 8.305
+},
+{
+"text": "жмёт",
+"type": "word",
+"start": 8.381,
+"end": 8.686
+},
+{
+"text": "тревожную",
+"type": "word",
+"start": 8.724,
+"end": 9.143
+},
+{
+"text": "кнопку.",
+"type": "word",
+"start": 9.219,
+"end": 9.752
+},
+{
+"text": "В",
+"type": "word",
+"start": 9.905,
+"end": 9.943
+},
+{
+"text": "кровь",
+"type": "word",
+"start": 9.981,
+"end": 10.286
+},
+{
+"text": "летит",
+"type": "word",
+"start": 10.4,
+"end": 10.59
+},
+{
+"text": "адреналин.",
+"type": "word",
+"start": 10.667,
+"end": 11.39
+},
+{
+"text": "Сосуды",
+"type": "word",
+"start": 11.505,
+"end": 11.848
+},
+{
+"text": "на",
+"type": "word",
+"start": 11.886,
+"end": 11.924
+},
+{
+"text": "лице",
+"type": "word",
+"start": 11.962,
+"end": 12.19
+},
+{
+"text": "расширяются,",
+"type": "word",
+"start": 12.267,
+"end": 13.029
+},
+{
+"text": "и",
+"type": "word",
+"start": 13.067,
+"end": 13.105
+},
+{
+"text": "кровь",
+"type": "word",
+"start": 13.181,
+"end": 13.448
+},
+{
+"text": "приливает",
+"type": "word",
+"start": 13.486,
+"end": 13.867
+},
+{
+"text": "к",
+"type": "word",
+"start": 13.943,
+"end": 13.981
+},
+{
+"text": "щекам,",
+"type": "word",
+"start": 14.019,
+"end": 14.476
+},
+{
+"text": "ушам",
+"type": "word",
+"start": 14.552,
+"end": 14.933
+},
+{
+"text": "и",
+"type": "word",
+"start": 15.01,
+"end": 15.086
+},
+{
+"text": "шее.",
+"type": "word",
+"start": 15.162,
+"end": 15.581
+},
+{
+"text": "Сосудов",
+"type": "word",
+"start": 15.695,
+"end": 16.076
+},
+{
+"text": "там",
+"type": "word",
+"start": 16.127,
+"end": 16.229
+},
+{
+"text": "много,",
+"type": "word",
+"start": 16.267,
+"end": 16.762
+},
+{
+"text": "и",
+"type": "word",
+"start": 16.8,
+"end": 16.838
+},
+{
+"text": "лежат",
+"type": "word",
+"start": 16.914,
+"end": 17.143
+},
+{
+"text": "они",
+"type": "word",
+"start": 17.219,
+"end": 17.333
+},
+{
+"text": "близко",
+"type": "word",
+"start": 17.371,
+"end": 17.676
+},
+{
+"text": "к",
+"type": "word",
+"start": 17.752,
+"end": 17.79
+},
+{
+"text": "коже",
+"type": "word",
+"start": 17.829,
+"end": 18.133
+},
+{
+"text": "—",
+"type": "word",
+"start": 18.362,
+"end": 18.388
+},
+{
+"text": "вот",
+"type": "word",
+"start": 18.412,
+"end": 18.514
+},
+{
+"text": "и",
+"type": "word",
+"start": 18.59,
+"end": 18.629
+},
+{
+"text": "видно.",
+"type": "word",
+"start": 18.667,
+"end": 19.124
+},
+{
+"text": "Нарочно",
+"type": "word",
+"start": 19.276,
+"end": 19.733
+},
+{
+"text": "покраснеть",
+"type": "word",
+"start": 19.784,
+"end": 20.267
+},
+{
+"text": "нельзя,",
+"type": "word",
+"start": 20.305,
+"end": 20.876
+},
+{
+"text": "и",
+"type": "word",
+"start": 20.914,
+"end": 20.952
+},
+{
+"text": "остановить",
+"type": "word",
+"start": 21.029,
+"end": 21.41
+},
+{
+"text": "румянец",
+"type": "word",
+"start": 21.486,
+"end": 21.943
+},
+{
+"text": "тоже.",
+"type": "word",
+"start": 21.981,
+"end": 22.324
+},
+{
+"text": "Дарвин",
+"type": "word",
+"start": 22.629,
+"end": 22.933
+},
+{
+"text": "называл",
+"type": "word",
+"start": 23.01,
+"end": 23.314
+},
+{
+"text": "его",
+"type": "word",
+"start": 23.39,
+"end": 23.543
+},
+{
+"text": "самым",
+"type": "word",
+"start": 23.695,
+"end": 24.0
+},
+{
+"text": "человеческим",
+"type": "word",
+"start": 24.076,
+"end": 24.686
+},
+{
+"text": "из",
+"type": "word",
+"start": 24.762,
+"end": 24.838
+},
+{
+"text": "всех",
+"type": "word",
+"start": 24.914,
+"end": 25.143
+},
+{
+"text": "выражений.",
+"type": "word",
+"start": 25.181,
+"end": 25.752
+},
+{
+"text": "Но",
+"type": "word",
+"start": 25.981,
+"end": 26.057
+},
+{
+"text": "зачем",
+"type": "word",
+"start": 26.133,
+"end": 26.362
+},
+{
+"text": "он",
+"type": "word",
+"start": 26.438,
+"end": 26.514
+},
+{
+"text": "нужен?",
+"type": "word",
+"start": 26.59,
+"end": 27.048
+},
+{
+"text": "В",
+"type": "word",
+"start": 27.2,
+"end": 27.276
+},
+{
+"text": "Нидерландах",
+"type": "word",
+"start": 27.314,
+"end": 27.962
+},
+{
+"text": "людям",
+"type": "word",
+"start": 28.038,
+"end": 28.267
+},
+{
+"text": "показывали",
+"type": "word",
+"start": 28.343,
+"end": 28.724
+},
+{
+"text": "партнёра",
+"type": "word",
+"start": 28.8,
+"end": 29.181
+},
+{
+"text": "по",
+"type": "word",
+"start": 29.257,
+"end": 29.295
+},
+{
+"text": "игре,",
+"type": "word",
+"start": 29.333,
+"end": 29.714
+},
+{
+"text": "который",
+"type": "word",
+"start": 29.79,
+"end": 30.095
+},
+{
+"text": "их",
+"type": "word",
+"start": 30.171,
+"end": 30.248
+},
+{
+"text": "подвёл.",
+"type": "word",
+"start": 30.324,
+"end": 30.781
+},
+{
+"text": "Если",
+"type": "word",
+"start": 31.086,
+"end": 31.314
+},
+{
+"text": "на",
+"type": "word",
+"start": 31.39,
+"end": 31.467
+},
+{
+"text": "фото",
+"type": "word",
+"start": 31.505,
+"end": 31.771
+},
+{
+"text": "он",
+"type": "word",
+"start": 31.848,
+"end": 31.924
+},
+{
+"text": "краснел",
+"type": "word",
+"start": 32.038,
+"end": 32.381
+},
+{
+"text": "—",
+"type": "word",
+"start": 32.61,
+"end": 32.648
+},
+{
+"text": "ему",
+"type": "word",
+"start": 32.686,
+"end": 32.876
+},
+{
+"text": "доверяли",
+"type": "word",
+"start": 32.914,
+"end": 33.295
+},
+{
+"text": "больше.",
+"type": "word",
+"start": 33.371,
+"end": 33.905
+},
+{
+"text": "Румянец",
+"type": "word",
+"start": 34.057,
+"end": 34.59
+},
+{
+"text": "—",
+"type": "word",
+"start": 34.743,
+"end": 34.793
+},
+{
+"text": "это",
+"type": "word",
+"start": 34.845,
+"end": 35.048
+},
+{
+"text": "извинение",
+"type": "word",
+"start": 35.124,
+"end": 35.657
+},
+{
+"text": "без",
+"type": "word",
+"start": 35.733,
+"end": 35.886
+},
+{
+"text": "слов.",
+"type": "word",
+"start": 35.962,
+"end": 36.495
+},
+{
+"text": "А",
+"type": "word",
+"start": 36.648,
+"end": 36.686
+},
+{
+"text": "ты",
+"type": "word",
+"start": 36.724,
+"end": 36.876
+},
+{
+"text": "легко",
+"type": "word",
+"start": 37.105,
+"end": 37.333
+},
+{
+"text": "краснеешь?",
+"type": "word",
+"start": 37.448,
+"end": 37.943
+},
+{
+"text": "Да",
+"type": "word",
+"start": 38.248,
+"end": 38.4
+},
+{
+"text": "или",
+"type": "word",
+"start": 38.629,
+"end": 38.705
+},
+{
+"text": "нет?",
+"type": "word",
+"start": 38.781,
+"end": 39.162
+},
+{
+"text": "А",
+"type": "word",
+"start": 39.314,
+"end": 39.352
+},
+{
+"text": "скоро",
+"type": "word",
+"start": 39.39,
+"end": 39.695
+},
+{
+"text": "расскажем,",
+"type": "word",
+"start": 39.733,
+"end": 40.229
+},
+{
+"text": "почему",
+"type": "word",
+"start": 40.343,
+"end": 40.686
+},
+{
+"text": "мы",
+"type": "word",
+"start": 40.762,
+"end": 40.838
+},
+{
+"text": "забываем",
+"type": "word",
+"start": 40.876,
+"end": 41.295
+},
+{
+"text": "сны.",
+"type": "word",
+"start": 41.371,
+"end": 41.79
+},
+{
+"text": "Подпишись,",
+"type": "word",
+"start": 41.905,
+"end": 42.514
+},
+{
+"text": "чтобы",
+"type": "word",
+"start": 42.552,
+"end": 42.667
+},
+{
+"text": "не",
+"type": "word",
+"start": 42.743,
+"end": 42.819
+},
+{
+"text": "пропустить.",
+"type": "word",
+"start": 42.857,
+"end": 43.581
+}
+]
+}

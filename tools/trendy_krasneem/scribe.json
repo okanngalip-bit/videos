@@ -1,0 +1,686 @@
+[
+  {
+    "text": "Скажи",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "text": "человеку:",
+    "type": "word",
+    "start": 0.4,
+    "end": 1
+  },
+  {
+    "text": "«Ты",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.24
+  },
+  {
+    "text": "покраснел!»",
+    "type": "word",
+    "start": 1.28,
+    "end": 2.133
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.267
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 2.293,
+    "end": 2.32
+  },
+  {
+    "text": "он",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.56
+  },
+  {
+    "text": "покраснеет",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.2
+  },
+  {
+    "text": "ещё",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.6
+  },
+  {
+    "text": "сильнее.",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.36
+  },
+  {
+    "text": "Почему",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.88
+  },
+  {
+    "text": "мы",
+    "type": "word",
+    "start": 4.92,
+    "end": 4.96
+  },
+  {
+    "text": "вообще",
+    "type": "word",
+    "start": 5.04,
+    "end": 5.36
+  },
+  {
+    "text": "краснеем?",
+    "type": "word",
+    "start": 5.44,
+    "end": 6.16
+  },
+  {
+    "text": "Неловко,",
+    "type": "word",
+    "start": 6.32,
+    "end": 7.12
+  },
+  {
+    "text": "все",
+    "type": "word",
+    "start": 7.16,
+    "end": 7.36
+  },
+  {
+    "text": "смотрят",
+    "type": "word",
+    "start": 7.56,
+    "end": 7.92
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 8.16,
+    "end": 8.2
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.32
+  },
+  {
+    "text": "мозг",
+    "type": "word",
+    "start": 8.4,
+    "end": 8.72
+  },
+  {
+    "text": "жмёт",
+    "type": "word",
+    "start": 8.8,
+    "end": 9.12
+  },
+  {
+    "text": "тревожную",
+    "type": "word",
+    "start": 9.16,
+    "end": 9.6
+  },
+  {
+    "text": "кнопку.",
+    "type": "word",
+    "start": 9.68,
+    "end": 10.24
+  },
+  {
+    "text": "В",
+    "type": "word",
+    "start": 10.4,
+    "end": 10.44
+  },
+  {
+    "text": "кровь",
+    "type": "word",
+    "start": 10.48,
+    "end": 10.8
+  },
+  {
+    "text": "летит",
+    "type": "word",
+    "start": 10.92,
+    "end": 11.12
+  },
+  {
+    "text": "адреналин.",
+    "type": "word",
+    "start": 11.2,
+    "end": 11.96
+  },
+  {
+    "text": "Сосуды",
+    "type": "word",
+    "start": 12.08,
+    "end": 12.44
+  },
+  {
+    "text": "на",
+    "type": "word",
+    "start": 12.48,
+    "end": 12.52
+  },
+  {
+    "text": "лице",
+    "type": "word",
+    "start": 12.56,
+    "end": 12.8
+  },
+  {
+    "text": "расширяются,",
+    "type": "word",
+    "start": 12.88,
+    "end": 13.68
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 13.72,
+    "end": 13.76
+  },
+  {
+    "text": "кровь",
+    "type": "word",
+    "start": 13.84,
+    "end": 14.12
+  },
+  {
+    "text": "приливает",
+    "type": "word",
+    "start": 14.16,
+    "end": 14.56
+  },
+  {
+    "text": "к",
+    "type": "word",
+    "start": 14.64,
+    "end": 14.68
+  },
+  {
+    "text": "щекам,",
+    "type": "word",
+    "start": 14.72,
+    "end": 15.2
+  },
+  {
+    "text": "ушам",
+    "type": "word",
+    "start": 15.28,
+    "end": 15.68
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 15.76,
+    "end": 15.84
+  },
+  {
+    "text": "шее.",
+    "type": "word",
+    "start": 15.92,
+    "end": 16.36
+  },
+  {
+    "text": "Сосудов",
+    "type": "word",
+    "start": 16.48,
+    "end": 16.88
+  },
+  {
+    "text": "там",
+    "type": "word",
+    "start": 16.933,
+    "end": 17.04
+  },
+  {
+    "text": "много,",
+    "type": "word",
+    "start": 17.08,
+    "end": 17.6
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 17.64,
+    "end": 17.68
+  },
+  {
+    "text": "лежат",
+    "type": "word",
+    "start": 17.76,
+    "end": 18
+  },
+  {
+    "text": "они",
+    "type": "word",
+    "start": 18.08,
+    "end": 18.2
+  },
+  {
+    "text": "близко",
+    "type": "word",
+    "start": 18.24,
+    "end": 18.56
+  },
+  {
+    "text": "к",
+    "type": "word",
+    "start": 18.64,
+    "end": 18.68
+  },
+  {
+    "text": "коже",
+    "type": "word",
+    "start": 18.72,
+    "end": 19.04
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 19.28,
+    "end": 19.307
+  },
+  {
+    "text": "вот",
+    "type": "word",
+    "start": 19.333,
+    "end": 19.44
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 19.52,
+    "end": 19.56
+  },
+  {
+    "text": "видно.",
+    "type": "word",
+    "start": 19.6,
+    "end": 20.08
+  },
+  {
+    "text": "Нарочно",
+    "type": "word",
+    "start": 20.24,
+    "end": 20.72
+  },
+  {
+    "text": "покраснеть",
+    "type": "word",
+    "start": 20.773,
+    "end": 21.28
+  },
+  {
+    "text": "нельзя,",
+    "type": "word",
+    "start": 21.32,
+    "end": 21.92
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 21.96,
+    "end": 22
+  },
+  {
+    "text": "остановить",
+    "type": "word",
+    "start": 22.08,
+    "end": 22.48
+  },
+  {
+    "text": "румянец",
+    "type": "word",
+    "start": 22.56,
+    "end": 23.04
+  },
+  {
+    "text": "тоже.",
+    "type": "word",
+    "start": 23.08,
+    "end": 23.44
+  },
+  {
+    "text": "Дарвин",
+    "type": "word",
+    "start": 23.76,
+    "end": 24.08
+  },
+  {
+    "text": "называл",
+    "type": "word",
+    "start": 24.16,
+    "end": 24.48
+  },
+  {
+    "text": "его",
+    "type": "word",
+    "start": 24.56,
+    "end": 24.72
+  },
+  {
+    "text": "самым",
+    "type": "word",
+    "start": 24.88,
+    "end": 25.2
+  },
+  {
+    "text": "человеческим",
+    "type": "word",
+    "start": 25.28,
+    "end": 25.92
+  },
+  {
+    "text": "из",
+    "type": "word",
+    "start": 26,
+    "end": 26.08
+  },
+  {
+    "text": "всех",
+    "type": "word",
+    "start": 26.16,
+    "end": 26.4
+  },
+  {
+    "text": "выражений.",
+    "type": "word",
+    "start": 26.44,
+    "end": 27.04
+  },
+  {
+    "text": "Но",
+    "type": "word",
+    "start": 27.28,
+    "end": 27.36
+  },
+  {
+    "text": "зачем",
+    "type": "word",
+    "start": 27.44,
+    "end": 27.68
+  },
+  {
+    "text": "он",
+    "type": "word",
+    "start": 27.76,
+    "end": 27.84
+  },
+  {
+    "text": "нужен?",
+    "type": "word",
+    "start": 27.92,
+    "end": 28.4
+  },
+  {
+    "text": "В",
+    "type": "word",
+    "start": 28.56,
+    "end": 28.64
+  },
+  {
+    "text": "Нидерландах",
+    "type": "word",
+    "start": 28.68,
+    "end": 29.36
+  },
+  {
+    "text": "людям",
+    "type": "word",
+    "start": 29.44,
+    "end": 29.68
+  },
+  {
+    "text": "показывали",
+    "type": "word",
+    "start": 29.76,
+    "end": 30.16
+  },
+  {
+    "text": "партнёра",
+    "type": "word",
+    "start": 30.24,
+    "end": 30.64
+  },
+  {
+    "text": "по",
+    "type": "word",
+    "start": 30.72,
+    "end": 30.76
+  },
+  {
+    "text": "игре,",
+    "type": "word",
+    "start": 30.8,
+    "end": 31.2
+  },
+  {
+    "text": "который",
+    "type": "word",
+    "start": 31.28,
+    "end": 31.6
+  },
+  {
+    "text": "их",
+    "type": "word",
+    "start": 31.68,
+    "end": 31.76
+  },
+  {
+    "text": "подвёл.",
+    "type": "word",
+    "start": 31.84,
+    "end": 32.32
+  },
+  {
+    "text": "Если",
+    "type": "word",
+    "start": 32.64,
+    "end": 32.88
+  },
+  {
+    "text": "на",
+    "type": "word",
+    "start": 32.96,
+    "end": 33.04
+  },
+  {
+    "text": "фото",
+    "type": "word",
+    "start": 33.08,
+    "end": 33.36
+  },
+  {
+    "text": "он",
+    "type": "word",
+    "start": 33.44,
+    "end": 33.52
+  },
+  {
+    "text": "краснел",
+    "type": "word",
+    "start": 33.64,
+    "end": 34
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 34.24,
+    "end": 34.28
+  },
+  {
+    "text": "ему",
+    "type": "word",
+    "start": 34.32,
+    "end": 34.52
+  },
+  {
+    "text": "доверяли",
+    "type": "word",
+    "start": 34.56,
+    "end": 34.96
+  },
+  {
+    "text": "больше.",
+    "type": "word",
+    "start": 35.04,
+    "end": 35.6
+  },
+  {
+    "text": "Румянец",
+    "type": "word",
+    "start": 35.76,
+    "end": 36.32
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 36.48,
+    "end": 36.533
+  },
+  {
+    "text": "это",
+    "type": "word",
+    "start": 36.587,
+    "end": 36.8
+  },
+  {
+    "text": "извинение",
+    "type": "word",
+    "start": 36.88,
+    "end": 37.44
+  },
+  {
+    "text": "без",
+    "type": "word",
+    "start": 37.52,
+    "end": 37.68
+  },
+  {
+    "text": "слов.",
+    "type": "word",
+    "start": 37.76,
+    "end": 38.32
+  },
+  {
+    "text": "А",
+    "type": "word",
+    "start": 38.48,
+    "end": 38.52
+  },
+  {
+    "text": "ты",
+    "type": "word",
+    "start": 38.56,
+    "end": 38.72
+  },
+  {
+    "text": "легко",
+    "type": "word",
+    "start": 38.96,
+    "end": 39.2
+  },
+  {
+    "text": "краснеешь?",
+    "type": "word",
+    "start": 39.32,
+    "end": 39.84
+  },
+  {
+    "text": "Да",
+    "type": "word",
+    "start": 40.16,
+    "end": 40.32
+  },
+  {
+    "text": "или",
+    "type": "word",
+    "start": 40.56,
+    "end": 40.64
+  },
+  {
+    "text": "нет?",
+    "type": "word",
+    "start": 40.72,
+    "end": 41.12
+  },
+  {
+    "text": "А",
+    "type": "word",
+    "start": 41.28,
+    "end": 41.32
+  },
+  {
+    "text": "скоро",
+    "type": "word",
+    "start": 41.36,
+    "end": 41.68
+  },
+  {
+    "text": "расскажем,",
+    "type": "word",
+    "start": 41.72,
+    "end": 42.24
+  },
+  {
+    "text": "почему",
+    "type": "word",
+    "start": 42.36,
+    "end": 42.72
+  },
+  {
+    "text": "мы",
+    "type": "word",
+    "start": 42.8,
+    "end": 42.88
+  },
+  {
+    "text": "забываем",
+    "type": "word",
+    "start": 42.92,
+    "end": 43.36
+  },
+  {
+    "text": "сны.",
+    "type": "word",
+    "start": 43.44,
+    "end": 43.88
+  },
+  {
+    "text": "Подпишись,",
+    "type": "word",
+    "start": 44,
+    "end": 44.64
+  },
+  {
+    "text": "чтобы",
+    "type": "word",
+    "start": 44.68,
+    "end": 44.8
+  },
+  {
+    "text": "не",
+    "type": "word",
+    "start": 44.88,
+    "end": 44.96
+  },
+  {
+    "text": "пропустить.",
+    "type": "word",
+    "start": 45,
+    "end": 45.76
+  }
+]
