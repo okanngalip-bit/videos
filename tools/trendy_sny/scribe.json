@@ -1,0 +1,638 @@
+[
+  {
+    "text": "Каждую",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+  },
+  {
+    "text": "ночь",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.12
+  },
+  {
+    "text": "мозг",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.44
+  },
+  {
+    "text": "стирает",
+    "type": "word",
+    "start": 1.52,
+    "end": 2
+  },
+  {
+    "text": "твои",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.32
+  },
+  {
+    "text": "сны.",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.88
+  },
+  {
+    "text": "И,",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.2
+  },
+  {
+    "text": "похоже,",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.653
+  },
+  {
+    "text": "нарочно.",
+    "type": "word",
+    "start": 3.707,
+    "end": 4.4
+  },
+  {
+    "text": "Почему",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.96
+  },
+  {
+    "text": "мы",
+    "type": "word",
+    "start": 5,
+    "end": 5.04
+  },
+  {
+    "text": "забываем",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.6
+  },
+  {
+    "text": "сны?",
+    "type": "word",
+    "start": 5.68,
+    "end": 6
+  },
+  {
+    "text": "Ярче",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.72
+  },
+  {
+    "text": "всего",
+    "type": "word",
+    "start": 6.76,
+    "end": 7.2
+  },
+  {
+    "text": "мы",
+    "type": "word",
+    "start": 7.28,
+    "end": 7.36
+  },
+  {
+    "text": "видим",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.6
+  },
+  {
+    "text": "сны",
+    "type": "word",
+    "start": 7.68,
+    "end": 7.92
+  },
+  {
+    "text": "в",
+    "type": "word",
+    "start": 7.96,
+    "end": 8
+  },
+  {
+    "text": "быстрой",
+    "type": "word",
+    "start": 8.08,
+    "end": 8.4
+  },
+  {
+    "text": "фазе",
+    "type": "word",
+    "start": 8.48,
+    "end": 8.76
+  },
+  {
+    "text": "сна.",
+    "type": "word",
+    "start": 8.8,
+    "end": 9.28
+  },
+  {
+    "text": "В",
+    "type": "word",
+    "start": 9.44,
+    "end": 9.52
+  },
+  {
+    "text": "это",
+    "type": "word",
+    "start": 9.56,
+    "end": 9.68
+  },
+  {
+    "text": "время",
+    "type": "word",
+    "start": 9.8,
+    "end": 10
+  },
+  {
+    "text": "гиппокамп",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.8
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 10.96,
+    "end": 11
+  },
+  {
+    "text": "отдел,",
+    "type": "word",
+    "start": 11.04,
+    "end": 11.4
+  },
+  {
+    "text": "который",
+    "type": "word",
+    "start": 11.44,
+    "end": 11.68
+  },
+  {
+    "text": "записывает",
+    "type": "word",
+    "start": 11.733,
+    "end": 12.24
+  },
+  {
+    "text": "память",
+    "type": "word",
+    "start": 12.293,
+    "end": 12.48
+  },
+  {
+    "text": "надолго,",
+    "type": "word",
+    "start": 12.56,
+    "end": 13.16
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 13.28,
+    "end": 13.36
+  },
+  {
+    "text": "почти",
+    "type": "word",
+    "start": 13.44,
+    "end": 13.6
+  },
+  {
+    "text": "отдыхает.",
+    "type": "word",
+    "start": 13.68,
+    "end": 14.48
+  },
+  {
+    "text": "А",
+    "type": "word",
+    "start": 14.64,
+    "end": 14.72
+  },
+  {
+    "text": "норадреналина,",
+    "type": "word",
+    "start": 14.88,
+    "end": 15.76
+  },
+  {
+    "text": "который",
+    "type": "word",
+    "start": 15.8,
+    "end": 16.08
+  },
+  {
+    "text": "помогает",
+    "type": "word",
+    "start": 16.12,
+    "end": 16.48
+  },
+  {
+    "text": "запоминать,",
+    "type": "word",
+    "start": 16.52,
+    "end": 17.2
+  },
+  {
+    "text": "совсем",
+    "type": "word",
+    "start": 17.32,
+    "end": 17.6
+  },
+  {
+    "text": "мало.",
+    "type": "word",
+    "start": 17.68,
+    "end": 18.16
+  },
+  {
+    "text": "Проснулся",
+    "type": "word",
+    "start": 18.32,
+    "end": 18.8
+  },
+  {
+    "text": "прямо",
+    "type": "word",
+    "start": 18.88,
+    "end": 19.04
+  },
+  {
+    "text": "во",
+    "type": "word",
+    "start": 19.08,
+    "end": 19.12
+  },
+  {
+    "text": "сне",
+    "type": "word",
+    "start": 19.2,
+    "end": 19.44
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 19.76,
+    "end": 19.787
+  },
+  {
+    "text": "помнишь.",
+    "type": "word",
+    "start": 19.813,
+    "end": 20.24
+  },
+  {
+    "text": "Пошевелился",
+    "type": "word",
+    "start": 20.48,
+    "end": 21.12
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 21.44,
+    "end": 21.547
+  },
+  {
+    "text": "растаял.",
+    "type": "word",
+    "start": 21.653,
+    "end": 22.08
+  },
+  {
+    "text": "А",
+    "type": "word",
+    "start": 22.32,
+    "end": 22.4
+  },
+  {
+    "text": "в",
+    "type": "word",
+    "start": 22.44,
+    "end": 22.48
+  },
+  {
+    "text": "две",
+    "type": "word",
+    "start": 22.52,
+    "end": 22.6
+  },
+  {
+    "text": "тысячи",
+    "type": "word",
+    "start": 22.64,
+    "end": 22.96
+  },
+  {
+    "text": "девятнадцатом",
+    "type": "word",
+    "start": 23.04,
+    "end": 23.52
+  },
+  {
+    "text": "году",
+    "type": "word",
+    "start": 23.6,
+    "end": 23.92
+  },
+  {
+    "text": "учёные",
+    "type": "word",
+    "start": 24.08,
+    "end": 24.48
+  },
+  {
+    "text": "нашли",
+    "type": "word",
+    "start": 24.56,
+    "end": 24.8
+  },
+  {
+    "text": "у",
+    "type": "word",
+    "start": 24.84,
+    "end": 24.88
+  },
+  {
+    "text": "мышей",
+    "type": "word",
+    "start": 24.96,
+    "end": 25.28
+  },
+  {
+    "text": "клетки-ластики:",
+    "type": "word",
+    "start": 25.36,
+    "end": 26.72
+  },
+  {
+    "text": "они",
+    "type": "word",
+    "start": 26.8,
+    "end": 26.96
+  },
+  {
+    "text": "работают",
+    "type": "word",
+    "start": 27.12,
+    "end": 27.36
+  },
+  {
+    "text": "в",
+    "type": "word",
+    "start": 27.44,
+    "end": 27.52
+  },
+  {
+    "text": "быстром",
+    "type": "word",
+    "start": 27.56,
+    "end": 27.84
+  },
+  {
+    "text": "сне",
+    "type": "word",
+    "start": 27.92,
+    "end": 28.16
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 28.32,
+    "end": 28.4
+  },
+  {
+    "text": "помогают",
+    "type": "word",
+    "start": 28.44,
+    "end": 28.88
+  },
+  {
+    "text": "забывать.",
+    "type": "word",
+    "start": 28.92,
+    "end": 29.6
+  },
+  {
+    "text": "Выключили",
+    "type": "word",
+    "start": 29.76,
+    "end": 30.24
+  },
+  {
+    "text": "их",
+    "type": "word",
+    "start": 30.32,
+    "end": 30.48
+  },
+  {
+    "text": "—",
+    "type": "word",
+    "start": 30.72,
+    "end": 30.747
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 30.773,
+    "end": 30.8
+  },
+  {
+    "text": "мыши",
+    "type": "word",
+    "start": 30.88,
+    "end": 31.2
+  },
+  {
+    "text": "стали",
+    "type": "word",
+    "start": 31.28,
+    "end": 31.52
+  },
+  {
+    "text": "помнить",
+    "type": "word",
+    "start": 31.6,
+    "end": 31.92
+  },
+  {
+    "text": "лучше.",
+    "type": "word",
+    "start": 32.04,
+    "end": 32.52
+  },
+  {
+    "text": "Хочешь",
+    "type": "word",
+    "start": 32.72,
+    "end": 33.04
+  },
+  {
+    "text": "запомнить",
+    "type": "word",
+    "start": 33.093,
+    "end": 33.44
+  },
+  {
+    "text": "сон?",
+    "type": "word",
+    "start": 33.56,
+    "end": 33.76
+  },
+  {
+    "text": "Не",
+    "type": "word",
+    "start": 34.08,
+    "end": 34.16
+  },
+  {
+    "text": "шевелись",
+    "type": "word",
+    "start": 34.24,
+    "end": 34.72
+  },
+  {
+    "text": "и",
+    "type": "word",
+    "start": 34.88,
+    "end": 34.96
+  },
+  {
+    "text": "сразу",
+    "type": "word",
+    "start": 35.04,
+    "end": 35.36
+  },
+  {
+    "text": "запиши.",
+    "type": "word",
+    "start": 35.4,
+    "end": 35.92
+  },
+  {
+    "text": "А",
+    "type": "word",
+    "start": 36.24,
+    "end": 36.32
+  },
+  {
+    "text": "ты",
+    "type": "word",
+    "start": 36.4,
+    "end": 36.56
+  },
+  {
+    "text": "помнишь",
+    "type": "word",
+    "start": 36.8,
+    "end": 37.093
+  },
+  {
+    "text": "свои",
+    "type": "word",
+    "start": 37.12,
+    "end": 37.32
+  },
+  {
+    "text": "сны?",
+    "type": "word",
+    "start": 37.36,
+    "end": 37.68
+  },
+  {
+    "text": "Да",
+    "type": "word",
+    "start": 38.08,
+    "end": 38.24
+  },
+  {
+    "text": "или",
+    "type": "word",
+    "start": 38.4,
+    "end": 38.56
+  },
+  {
+    "text": "нет?",
+    "type": "word",
+    "start": 38.68,
+    "end": 38.88
+  },
+  {
+    "text": "Скоро",
+    "type": "word",
+    "start": 39.28,
+    "end": 39.52
+  },
+  {
+    "text": "расскажем,",
+    "type": "word",
+    "start": 39.6,
+    "end": 40.16
+  },
+  {
+    "text": "почему",
+    "type": "word",
+    "start": 40.24,
+    "end": 40.533
+  },
+  {
+    "text": "во",
+    "type": "word",
+    "start": 40.587,
+    "end": 40.64
+  },
+  {
+    "text": "сне",
+    "type": "word",
+    "start": 40.72,
+    "end": 40.96
+  },
+  {
+    "text": "не",
+    "type": "word",
+    "start": 41.04,
+    "end": 41.2
+  },
+  {
+    "text": "получается",
+    "type": "word",
+    "start": 41.28,
+    "end": 41.76
+  },
+  {
+    "text": "читать.",
+    "type": "word",
+    "start": 41.84,
+    "end": 42.32
+  },
+  {
+    "text": "Подпишись,",
+    "type": "word",
+    "start": 42.56,
+    "end": 43.16
+  },
+  {
+    "text": "чтобы",
+    "type": "word",
+    "start": 43.2,
+    "end": 43.36
+  },
+  {
+    "text": "не",
+    "type": "word",
+    "start": 43.44,
+    "end": 43.48
+  },
+  {
+    "text": "пропустить.",
+    "type": "word",
+    "start": 43.52,
+    "end": 44.32
+  }
+]
