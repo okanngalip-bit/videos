@@ -1,0 +1,1036 @@
+{
+  "words": [
+    {
+      "text": "Собственные",
+      "type": "word",
+      "start": 0.32,
+      "end": 0.9
+    },
+    {
+      "text": "тени",
+      "type": "word",
+      "start": 0.98,
+      "end": 1.3
+    },
+    {
+      "text": "тащили",
+      "type": "word",
+      "start": 1.36,
+      "end": 1.78
+    },
+    {
+      "text": "ребят",
+      "type": "word",
+      "start": 1.82,
+      "end": 2.08
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 2.12,
+      "end": 2.16
+    },
+    {
+      "text": "темноту,",
+      "type": "word",
+      "start": 2.22,
+      "end": 2.68
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 3.36,
+      "end": 3.42
+    },
+    {
+      "text": "выключить",
+      "type": "word",
+      "start": 3.46,
+      "end": 3.92
+    },
+    {
+      "text": "свет",
+      "type": "word",
+      "start": 3.98,
+      "end": 4.24
+    },
+    {
+      "text": "значило",
+      "type": "word",
+      "start": 4.52,
+      "end": 4.9
+    },
+    {
+      "text": "впустить",
+      "type": "word",
+      "start": 4.94,
+      "end": 5.4
+    },
+    {
+      "text": "его.",
+      "type": "word",
+      "start": 5.48,
+      "end": 5.66
+    },
+    {
+      "text": "Собственные",
+      "type": "word",
+      "start": 7.14,
+      "end": 7.72
+    },
+    {
+      "text": "тени",
+      "type": "word",
+      "start": 7.78,
+      "end": 8.08
+    },
+    {
+      "text": "тащили",
+      "type": "word",
+      "start": 8.14,
+      "end": 8.56
+    },
+    {
+      "text": "ребят",
+      "type": "word",
+      "start": 8.6,
+      "end": 8.88
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 8.92,
+      "end": 8.94
+    },
+    {
+      "text": "темноту,",
+      "type": "word",
+      "start": 9,
+      "end": 9.46
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 10.02,
+      "end": 10.06
+    },
+    {
+      "text": "выключить",
+      "type": "word",
+      "start": 10.12,
+      "end": 10.56
+    },
+    {
+      "text": "свет",
+      "type": "word",
+      "start": 10.62,
+      "end": 10.9
+    },
+    {
+      "text": "значило",
+      "type": "word",
+      "start": 11.14,
+      "end": 11.52
+    },
+    {
+      "text": "впустить",
+      "type": "word",
+      "start": 11.56,
+      "end": 12.02
+    },
+    {
+      "text": "его.",
+      "type": "word",
+      "start": 12.1,
+      "end": 12.3
+    },
+    {
+      "text": "Ну",
+      "type": "word",
+      "start": 13.66,
+      "end": 13.76
+    },
+    {
+      "text": "что,",
+      "type": "word",
+      "start": 13.86,
+      "end": 14.06
+    },
+    {
+      "text": "Гоша?",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.52
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 15.14,
+      "end": 15.54
+    },
+    {
+      "text": "или",
+      "type": "word",
+      "start": 16.059,
+      "end": 16.219
+    },
+    {
+      "text": "друзья?",
+      "type": "word",
+      "start": 16.28,
+      "end": 16.78
+    },
+    {
+      "text": "Ну",
+      "type": "word",
+      "start": 18.14,
+      "end": 18.26
+    },
+    {
+      "text": "что,",
+      "type": "word",
+      "start": 18.34,
+      "end": 18.52
+    },
+    {
+      "text": "Гоша?",
+      "type": "word",
+      "start": 18.62,
+      "end": 19
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 19.6,
+      "end": 20
+    },
+    {
+      "text": "или",
+      "type": "word",
+      "start": 20.58,
+      "end": 20.74
+    },
+    {
+      "text": "друзья?",
+      "type": "word",
+      "start": 20.8,
+      "end": 21.26
+    },
+    {
+      "text": "Ни",
+      "type": "word",
+      "start": 22.62,
+      "end": 22.74
+    },
+    {
+      "text": "то,",
+      "type": "word",
+      "start": 22.8,
+      "end": 22.98
+    },
+    {
+      "text": "ни",
+      "type": "word",
+      "start": 23.34,
+      "end": 23.44
+    },
+    {
+      "text": "другое!",
+      "type": "word",
+      "start": 23.5,
+      "end": 24.02
+    },
+    {
+      "text": "Ни",
+      "type": "word",
+      "start": 25.46,
+      "end": 25.56
+    },
+    {
+      "text": "то,",
+      "type": "word",
+      "start": 25.62,
+      "end": 25.82
+    },
+    {
+      "text": "ни",
+      "type": "word",
+      "start": 26.24,
+      "end": 26.34
+    },
+    {
+      "text": "другое!",
+      "type": "word",
+      "start": 26.4,
+      "end": 26.92
+    },
+    {
+      "text": "Гоша",
+      "type": "word",
+      "start": 28.44,
+      "end": 28.7
+    },
+    {
+      "text": "рывком",
+      "type": "word",
+      "start": 28.74,
+      "end": 29.12
+    },
+    {
+      "text": "задрал",
+      "type": "word",
+      "start": 29.16,
+      "end": 29.44
+    },
+    {
+      "text": "прожектор",
+      "type": "word",
+      "start": 29.48,
+      "end": 29.88
+    },
+    {
+      "text": "вверх,",
+      "type": "word",
+      "start": 29.94,
+      "end": 30.24
+    },
+    {
+      "text": "прямо",
+      "type": "word",
+      "start": 30.66,
+      "end": 30.96
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 30.98,
+      "end": 31.02
+    },
+    {
+      "text": "потолок.",
+      "type": "word",
+      "start": 31.04,
+      "end": 31.5
+    },
+    {
+      "text": "Гоша",
+      "type": "word",
+      "start": 32.9,
+      "end": 33.14
+    },
+    {
+      "text": "рывком",
+      "type": "word",
+      "start": 33.18,
+      "end": 33.56
+    },
+    {
+      "text": "задрал",
+      "type": "word",
+      "start": 33.6,
+      "end": 33.9
+    },
+    {
+      "text": "прожектор",
+      "type": "word",
+      "start": 33.92,
+      "end": 34.34
+    },
+    {
+      "text": "вверх,",
+      "type": "word",
+      "start": 34.42,
+      "end": 34.72
+    },
+    {
+      "text": "прямо",
+      "type": "word",
+      "start": 35.22,
+      "end": 35.54
+    },
+    {
+      "text": "в",
+      "type": "word",
+      "start": 35.58,
+      "end": 35.6
+    },
+    {
+      "text": "потолок.",
+      "type": "word",
+      "start": 35.64,
+      "end": 36.08
+    },
+    {
+      "text": "Тени,",
+      "type": "word",
+      "start": 37.36,
+      "end": 37.76
+    },
+    {
+      "text": "они",
+      "type": "word",
+      "start": 38.24,
+      "end": 38.38
+    },
+    {
+      "text": "стали",
+      "type": "word",
+      "start": 38.44,
+      "end": 38.64
+    },
+    {
+      "text": "совсем",
+      "type": "word",
+      "start": 38.7,
+      "end": 39.02
+    },
+    {
+      "text": "короткие.",
+      "type": "word",
+      "start": 39.06,
+      "end": 39.62
+    },
+    {
+      "text": "Тени,",
+      "type": "word",
+      "start": 41.02,
+      "end": 41.42
+    },
+    {
+      "text": "они",
+      "type": "word",
+      "start": 41.88,
+      "end": 42.02
+    },
+    {
+      "text": "стали",
+      "type": "word",
+      "start": 42.1,
+      "end": 42.3
+    },
+    {
+      "text": "совсем",
+      "type": "word",
+      "start": 42.36,
+      "end": 42.68
+    },
+    {
+      "text": "короткие.",
+      "type": "word",
+      "start": 42.72,
+      "end": 43.3
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 44.84,
+      "end": 45.1
+    },
+    {
+      "text": "падал",
+      "type": "word",
+      "start": 45.2,
+      "end": 45.48
+    },
+    {
+      "text": "сверху,",
+      "type": "word",
+      "start": 45.56,
+      "end": 45.98
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 46.54,
+      "end": 46.6
+    },
+    {
+      "text": "тени",
+      "type": "word",
+      "start": 46.68,
+      "end": 46.94
+    },
+    {
+      "text": "спрятались",
+      "type": "word",
+      "start": 47,
+      "end": 47.48
+    },
+    {
+      "text": "под",
+      "type": "word",
+      "start": 47.52,
+      "end": 47.68
+    },
+    {
+      "text": "ноги.",
+      "type": "word",
+      "start": 47.72,
+      "end": 48
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 49.42,
+      "end": 49.7
+    },
+    {
+      "text": "падал",
+      "type": "word",
+      "start": 49.78,
+      "end": 50.08
+    },
+    {
+      "text": "сверху,",
+      "type": "word",
+      "start": 50.16,
+      "end": 50.58
+    },
+    {
+      "text": "и",
+      "type": "word",
+      "start": 51.14,
+      "end": 51.2
+    },
+    {
+      "text": "тени",
+      "type": "word",
+      "start": 51.28,
+      "end": 51.56
+    },
+    {
+      "text": "спрятались",
+      "type": "word",
+      "start": 51.62,
+      "end": 52.14
+    },
+    {
+      "text": "под",
+      "type": "word",
+      "start": 52.18,
+      "end": 52.32
+    },
+    {
+      "text": "ноги.",
+      "type": "word",
+      "start": 52.36,
+      "end": 52.64
+    },
+    {
+      "text": "Отпустило.",
+      "type": "word",
+      "start": 53.88,
+      "end": 54.48
+    },
+    {
+      "text": "Ноги",
+      "type": "word",
+      "start": 55.06,
+      "end": 55.3
+    },
+    {
+      "text": "снова",
+      "type": "word",
+      "start": 55.38,
+      "end": 55.64
+    },
+    {
+      "text": "мои.",
+      "type": "word",
+      "start": 55.7,
+      "end": 56.02
+    },
+    {
+      "text": "Отпустило.",
+      "type": "word",
+      "start": 57.38,
+      "end": 58.08
+    },
+    {
+      "text": "Ноги",
+      "type": "word",
+      "start": 58.64,
+      "end": 58.88
+    },
+    {
+      "text": "снова",
+      "type": "word",
+      "start": 58.94,
+      "end": 59.2
+    },
+    {
+      "text": "мои.",
+      "type": "word",
+      "start": 59.24,
+      "end": 59.54
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 61.02,
+      "end": 61.06
+    },
+    {
+      "text": "ты",
+      "type": "word",
+      "start": 61.16,
+      "end": 61.26
+    },
+    {
+      "text": "бы",
+      "type": "word",
+      "start": 61.3,
+      "end": 61.54
+    },
+    {
+      "text": "выключил",
+      "type": "word",
+      "start": 61.6,
+      "end": 62.02
+    },
+    {
+      "text": "свет,",
+      "type": "word",
+      "start": 62.08,
+      "end": 62.34
+    },
+    {
+      "text": "да",
+      "type": "word",
+      "start": 62.88,
+      "end": 63.02
+    },
+    {
+      "text": "или",
+      "type": "word",
+      "start": 63.22,
+      "end": 63.38
+    },
+    {
+      "text": "нет?",
+      "type": "word",
+      "start": 63.44,
+      "end": 63.64
+    },
+    {
+      "text": "А",
+      "type": "word",
+      "start": 64.879,
+      "end": 64.92
+    },
+    {
+      "text": "ты",
+      "type": "word",
+      "start": 64.98,
+      "end": 65.099
+    },
+    {
+      "text": "бы",
+      "type": "word",
+      "start": 65.14,
+      "end": 65.379
+    },
+    {
+      "text": "выключил",
+      "type": "word",
+      "start": 65.44,
+      "end": 65.86
+    },
+    {
+      "text": "свет,",
+      "type": "word",
+      "start": 65.92,
+      "end": 66.16
+    },
+    {
+      "text": "да",
+      "type": "word",
+      "start": 66.8,
+      "end": 66.92
+    },
+    {
+      "text": "или",
+      "type": "word",
+      "start": 67.14,
+      "end": 67.3
+    },
+    {
+      "text": "нет?",
+      "type": "word",
+      "start": 67.36,
+      "end": 67.6
+    },
+    {
+      "text": "Ребята,",
+      "type": "word",
+      "start": 68.9,
+      "end": 69.44
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 69.98,
+      "end": 70.22
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 70.28,
+      "end": 70.42
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 70.46,
+      "end": 70.54
+    },
+    {
+      "text": "потолке?",
+      "type": "word",
+      "start": 70.58,
+      "end": 71.18
+    },
+    {
+      "text": "Ребята,",
+      "type": "word",
+      "start": 72.6,
+      "end": 73.16
+    },
+    {
+      "text": "что",
+      "type": "word",
+      "start": 73.68,
+      "end": 74.02
+    },
+    {
+      "text": "это",
+      "type": "word",
+      "start": 74.06,
+      "end": 74.2
+    },
+    {
+      "text": "на",
+      "type": "word",
+      "start": 74.24,
+      "end": 74.32
+    },
+    {
+      "text": "потолке?",
+      "type": "word",
+      "start": 74.34,
+      "end": 74.88
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 76.44,
+      "end": 76.72
+    },
+    {
+      "text": "впервые",
+      "type": "word",
+      "start": 76.8,
+      "end": 77.32
+    },
+    {
+      "text": "дотянулся",
+      "type": "word",
+      "start": 77.34,
+      "end": 77.88
+    },
+    {
+      "text": "до",
+      "type": "word",
+      "start": 77.92,
+      "end": 78
+    },
+    {
+      "text": "потолка,",
+      "type": "word",
+      "start": 78.04,
+      "end": 78.54
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 79.1,
+      "end": 79.14
+    },
+    {
+      "text": "там",
+      "type": "word",
+      "start": 79.22,
+      "end": 79.42
+    },
+    {
+      "text": "были",
+      "type": "word",
+      "start": 79.46,
+      "end": 79.66
+    },
+    {
+      "text": "глаза,",
+      "type": "word",
+      "start": 79.7,
+      "end": 80.1
+    },
+    {
+      "text": "десятки",
+      "type": "word",
+      "start": 80.68,
+      "end": 81.26
+    },
+    {
+      "text": "глаз.",
+      "type": "word",
+      "start": 81.32,
+      "end": 81.68
+    },
+    {
+      "text": "Свет",
+      "type": "word",
+      "start": 83.12,
+      "end": 83.4
+    },
+    {
+      "text": "впервые",
+      "type": "word",
+      "start": 83.46,
+      "end": 83.96
+    },
+    {
+      "text": "дотянулся",
+      "type": "word",
+      "start": 84,
+      "end": 84.54
+    },
+    {
+      "text": "до",
+      "type": "word",
+      "start": 84.56,
+      "end": 84.64
+    },
+    {
+      "text": "потолка,",
+      "type": "word",
+      "start": 84.68,
+      "end": 85.16
+    },
+    {
+      "text": "а",
+      "type": "word",
+      "start": 85.8,
+      "end": 85.84
+    },
+    {
+      "text": "там",
+      "type": "word",
+      "start": 85.94,
+      "end": 86.1
+    },
+    {
+      "text": "были",
+      "type": "word",
+      "start": 86.14,
+      "end": 86.32
+    },
+    {
+      "text": "глаза,",
+      "type": "word",
+      "start": 86.36,
+      "end": 86.74
+    },
+    {
+      "text": "десятки",
+      "type": "word",
+      "start": 87.34,
+      "end": 87.88
+    },
+    {
+      "text": "глаз.",
+      "type": "word",
+      "start": 87.92,
+      "end": 88.28
+    },
+    {
+      "text": "Спасибо,",
+      "type": "word",
+      "start": 89.72,
+      "end": 90.3
+    },
+    {
+      "text": "Гоша.",
+      "type": "word",
+      "start": 90.38,
+      "end": 90.76
+    },
+    {
+      "text": "Теперь",
+      "type": "word",
+      "start": 91.34,
+      "end": 91.64
+    },
+    {
+      "text": "им",
+      "type": "word",
+      "start": 91.68,
+      "end": 91.78
+    },
+    {
+      "text": "видно,",
+      "type": "word",
+      "start": 91.82,
+      "end": 92.16
+    },
+    {
+      "text": "куда",
+      "type": "word",
+      "start": 92.24,
+      "end": 92.48
+    },
+    {
+      "text": "прыгать.",
+      "type": "word",
+      "start": 92.5,
+      "end": 92.94
+    },
+    {
+      "text": "Спасибо,",
+      "type": "word",
+      "start": 94.4,
+      "end": 94.98
+    },
+    {
+      "text": "Гоша.",
+      "type": "word",
+      "start": 95.06,
+      "end": 95.44
+    },
+    {
+      "text": "Теперь",
+      "type": "word",
+      "start": 96,
+      "end": 96.3
+    },
+    {
+      "text": "им",
+      "type": "word",
+      "start": 96.34,
+      "end": 96.46
+    },
+    {
+      "text": "видно,",
+      "type": "word",
+      "start": 96.5,
+      "end": 96.8
+    },
+    {
+      "text": "куда",
+      "type": "word",
+      "start": 96.88,
+      "end": 97.12
+    },
+    {
+      "text": "прыгать.",
+      "type": "word",
+      "start": 97.16,
+      "end": 97.58
+    },
+    {
+      "text": "Это",
+      "type": "word",
+      "start": 99.14,
+      "end": 99.32
+    },
+    {
+      "text": "тени",
+      "type": "word",
+      "start": 99.4,
+      "end": 99.68
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 99.7,
+      "end": 99.8
+    },
+    {
+      "text": "подвала.",
+      "type": "word",
+      "start": 99.86,
+      "end": 100.36
+    },
+    {
+      "text": "Они",
+      "type": "word",
+      "start": 100.96,
+      "end": 101.12
+    },
+    {
+      "text": "отрываются",
+      "type": "word",
+      "start": 101.16,
+      "end": 101.64
+    },
+    {
+      "text": "от",
+      "type": "word",
+      "start": 101.68,
+      "end": 101.76
+    },
+    {
+      "text": "потолка!",
+      "type": "word",
+      "start": 101.78,
+      "end": 102.32
+    },
+    {
+      "text": "Это",
+      "type": "word",
+      "start": 103.74,
+      "end": 103.96
+    },
+    {
+      "text": "тени",
+      "type": "word",
+      "start": 104.02,
+      "end": 104.28
+    },
+    {
+      "text": "из",
+      "type": "word",
+      "start": 104.32,
+      "end": 104.44
+    },
+    {
+      "text": "подвала.",
+      "type": "word",
+      "start": 104.48,
+      "end": 104.98
+    },
+    {
+      "text": "Они",
+      "type": "word",
+      "start": 105.52,
+      "end": 105.66
+    },
+    {
+      "text": "отрываются",
+      "type": "word",
+      "start": 105.7,
+      "end": 106.16
+    },
+    {
+      "text": "от",
+      "type": "word",
+      "start": 106.18,
+      "end": 106.26
+    },
+    {
+      "text": "потолка!",
+      "type": "word",
+      "start": 106.3,
+      "end": 106.8
+    }
+  ]
+}
